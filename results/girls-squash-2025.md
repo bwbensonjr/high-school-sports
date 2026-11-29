@@ -1,6 +1,6 @@
 # Girls Squash - 2025 Season
 
-Generated: 2026-11-28 15:46
+Generated: 2026-11-29 15:49
 
 ## Upcoming Games
 

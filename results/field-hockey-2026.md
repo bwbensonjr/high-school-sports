@@ -1,6 +1,6 @@
 # Field Hockey - 2026 Season
 
-Generated: 2026-11-28 15:46
+Generated: 2026-11-29 15:49
 
 ## Upcoming Games
 
@@ -14,16 +14,6 @@ Generated: 2026-11-28 15:46
 | 2026-11-22 | Phillips Andover | 4 | Deerfield | 0 | +2.9 | +4.0 |
 | 2026-11-22 | Berkshire | 1 | Middlesex | 2 | -2.1 | -1.0 |
 | 2026-11-22 | King (Conn.) | 0 | New Hampton | 1 | -1.2 | -1.0 |
-| 2026-11-21 | Lincoln-Sudbury | 2 | Franklin | 3 | +0.8 | -1.0 |
-| 2026-11-21 | Somerset Berkley | 5 | Nashoba | 4 | +0.8 | +1.0 |
-| 2026-11-21 | Uxbridge | 3 | Watertown | 1 | +1.7 | +2.0 |
-| 2026-11-21 | Cohasset | 2 | Dennis-Yarmouth | 1 | +0.3 | +1.0 |
-| 2026-11-21 | Berkshire | 1 | Governor’s Academy | 0 | -1.6 | +1.0 |
-| 2026-11-21 | Phillips Andover | 5 | Milton Academy | 2 | +4.7 | +3.0 |
-| 2026-11-21 | Sacred Heart (Conn.) | 2 | Deerfield | 3 | +0.6 | -1.0 |
-| 2026-11-21 | Middlesex | 4 | Brooks | 1 | +1.6 | +3.0 |
-| 2026-11-21 | King (Conn.) | 1 | Frederick Gunn (Conn.) | 0 | +0.5 | +1.0 |
-| 2026-11-21 | Portsmouth Abbey | 2 | New Hampton | 3 | -0.2 | -1.0 |
 
 ## Current Elo Ratings
 
