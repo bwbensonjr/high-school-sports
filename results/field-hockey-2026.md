@@ -1,6 +1,6 @@
 # Field Hockey - 2026 Season
 
-Generated: 2026-11-29 15:49
+Generated: 2026-11-30 19:39
 
 ## Upcoming Games
 
@@ -9,11 +9,8 @@ Generated: 2026-11-29 15:49
 
 ## Recent Games
 
-| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
-|------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-11-22 | Phillips Andover | 4 | Deerfield | 0 | +2.9 | +4.0 |
-| 2026-11-22 | Berkshire | 1 | Middlesex | 2 | -2.1 | -1.0 |
-| 2026-11-22 | King (Conn.) | 0 | New Hampton | 1 | -1.2 | -1.0 |
+*No games in the last 7 days*
+
 
 ## Current Elo Ratings
 
@@ -151,8 +148,8 @@ Generated: 2026-11-29 15:49
 | 130 | Marshfield | 1503.1 |
 | 131 | Westfield | 1502.4 |
 | 132 | Tahanto | 1501.8 |
-| 133 | Hamden Hall Country Day | 1501.0 |
-| 134 | Ciciro-North Syracuse (N.Y.) | 1501.0 |
+| 133 | Ciciro-North Syracuse (N.Y.) | 1501.0 |
+| 134 | Hamden Hall Country Day | 1501.0 |
 | 135 | Tabor | 1500.8 |
 | 136 | Marblehead | 1499.7 |
 | 137 | Beaver Country Day | 1498.9 |
@@ -580,8 +577,8 @@ Non-MIAA opponents and teams without a known division.
 | Choate | 1509.5 | 126 | non-member |
 | Lawrence | 1506.7 | 127 | unknown |
 | Loomis Chaffee (Conn.) | 1503.8 | 129 | non-member |
-| Hamden Hall Country Day | 1501.0 | 133 | non-member |
-| Ciciro-North Syracuse (N.Y.) | 1501.0 | 134 | non-member |
+| Ciciro-North Syracuse (N.Y.) | 1501.0 | 133 | non-member |
+| Hamden Hall Country Day | 1501.0 | 134 | non-member |
 | Tabor | 1500.8 | 135 | non-member |
 | Beaver Country Day | 1498.9 | 137 | non-member |
 | Milton Academy | 1498.4 | 138 | non-member |

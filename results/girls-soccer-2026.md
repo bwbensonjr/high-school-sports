@@ -1,6 +1,6 @@
 # Girls Soccer - 2026 Season
 
-Generated: 2026-11-29 15:49
+Generated: 2026-11-30 19:39
 
 ## Upcoming Games
 
@@ -9,12 +9,8 @@ Generated: 2026-11-29 15:49
 
 ## Recent Games
 
-| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
-|------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-11-22 | St. Andrew’s | 3 | Tilton | 0 | +1.1 | +3.0 |
-| 2026-11-22 | Greens Farms | 3 | Brewster Academy | 0 | +0.5 | +3.0 |
-| 2026-11-22 | Dexter Southfield | 3 | Lawrence Academy | 1 | +0.7 | +2.0 |
-| 2026-11-22 | Austin Prep | 1 | Worcester Academy | 0 | +1.3 | +1.0 |
+*No games in the last 7 days*
+
 
 ## Current Elo Ratings
 
@@ -221,20 +217,20 @@ Generated: 2026-11-29 15:49
 | 199 | Monty Tech | 1506.8 |
 | 200 | Berwick | 1503.9 |
 | 201 | Nashoba Valley Tech | 1503.7 |
-| 202 | Boston Prep | 1501.7 |
-| 203 | Poughkeepsie Day (N.Y.) | 1501.7 |
-| 204 | Barrington (R.I.) | 1501.7 |
-| 205 | Bridgton Academy | 1501.7 |
-| 206 | Kent | 1501.7 |
-| 207 | Newman School | 1501.7 |
-| 208 | Miss Hall’s | 1501.7 |
-| 209 | Housatonic Regional (Conn.) | 1501.7 |
-| 210 | King (Conn.) | 1501.7 |
-| 211 | Pioneer Valley Chinese Immersion | 1501.7 |
-| 212 | Kingswood-Oxford | 1501.7 |
-| 213 | La Salle (R.I.) | 1501.7 |
-| 214 | South Shore Christian | 1501.7 |
-| 215 | Neighborhood House Charter | 1501.7 |
+| 202 | Neighborhood House Charter | 1501.7 |
+| 203 | Barrington (R.I.) | 1501.7 |
+| 204 | King (Conn.) | 1501.7 |
+| 205 | Miss Hall’s | 1501.7 |
+| 206 | Bridgton Academy | 1501.7 |
+| 207 | South Shore Christian | 1501.7 |
+| 208 | Kent | 1501.7 |
+| 209 | Newman School | 1501.7 |
+| 210 | Pioneer Valley Chinese Immersion | 1501.7 |
+| 211 | Housatonic Regional (Conn.) | 1501.7 |
+| 212 | Boston Prep | 1501.7 |
+| 213 | Poughkeepsie Day (N.Y.) | 1501.7 |
+| 214 | La Salle (R.I.) | 1501.7 |
+| 215 | Kingswood-Oxford | 1501.7 |
 | 216 | Millis | 1501.5 |
 | 217 | Tantasqua | 1500.2 |
 | 218 | Agnes Irwin (Pa.) | 1498.6 |
@@ -764,9 +760,9 @@ Generated: 2026-11-29 15:49
 | 14 | Pioneer Valley Regional | 1513.1 | 192 |
 | 15 | Drury | 1507.4 | 198 |
 | 16 | Nashoba Valley Tech | 1503.7 | 201 |
-| 17 | Boston Prep | 1501.7 | 202 |
-| 18 | Pioneer Valley Chinese Immersion | 1501.7 | 211 |
-| 19 | Neighborhood House Charter | 1501.7 | 215 |
+| 17 | Neighborhood House Charter | 1501.7 | 202 |
+| 18 | Pioneer Valley Chinese Immersion | 1501.7 | 210 |
+| 19 | Boston Prep | 1501.7 | 212 |
 | 20 | Rising Tide Charter | 1481.0 | 235 |
 | 21 | Mahar | 1465.8 | 237 |
 | 22 | Gateway | 1458.9 | 241 |
@@ -859,17 +855,17 @@ Non-MIAA opponents and teams without a known division.
 | Beaver Country Day | 1508.6 | 196 | non-member |
 | Holland (Burke) | 1507.6 | 197 | unknown |
 | Berwick | 1503.9 | 200 | non-member |
-| Poughkeepsie Day (N.Y.) | 1501.7 | 203 | non-member |
-| Barrington (R.I.) | 1501.7 | 204 | non-member |
-| Bridgton Academy | 1501.7 | 205 | non-member |
-| Kent | 1501.7 | 206 | non-member |
-| Newman School | 1501.7 | 207 | non-member |
-| Miss Hall’s | 1501.7 | 208 | unknown |
-| Housatonic Regional (Conn.) | 1501.7 | 209 | non-member |
-| King (Conn.) | 1501.7 | 210 | non-member |
-| Kingswood-Oxford | 1501.7 | 212 | non-member |
-| La Salle (R.I.) | 1501.7 | 213 | non-member |
-| South Shore Christian | 1501.7 | 214 | non-member |
+| Barrington (R.I.) | 1501.7 | 203 | non-member |
+| King (Conn.) | 1501.7 | 204 | non-member |
+| Miss Hall’s | 1501.7 | 205 | unknown |
+| Bridgton Academy | 1501.7 | 206 | non-member |
+| South Shore Christian | 1501.7 | 207 | non-member |
+| Kent | 1501.7 | 208 | non-member |
+| Newman School | 1501.7 | 209 | non-member |
+| Housatonic Regional (Conn.) | 1501.7 | 211 | non-member |
+| Poughkeepsie Day (N.Y.) | 1501.7 | 213 | non-member |
+| La Salle (R.I.) | 1501.7 | 214 | non-member |
+| Kingswood-Oxford | 1501.7 | 215 | non-member |
 | Agnes Irwin (Pa.) | 1498.6 | 218 | unknown |
 | Hope (R.I.) | 1498.2 | 219 | non-member |
 | Bishop Guertin (N.H.) | 1497.7 | 220 | non-member |

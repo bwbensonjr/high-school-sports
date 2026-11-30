@@ -1,6 +1,6 @@
 # Girls Volleyball - 2026 Season
 
-Generated: 2026-11-29 15:49
+Generated: 2026-11-30 19:39
 
 ## Upcoming Games
 
@@ -9,12 +9,8 @@ Generated: 2026-11-29 15:49
 
 ## Recent Games
 
-| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
-|------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-11-22 | Loomis Chaffee (Conn.) | 1 | King (Conn.) | 3 | -1.5 | -2.0 |
-| 2026-11-22 | Groton | 3 | Worcester Academy | 2 | +0.5 | +1.0 |
-| 2026-11-22 | Hamden Hall Country Day | 3 | St. Luke’s | 1 | +0.9 | +2.0 |
-| 2026-11-22 | Covenant Christian | 2 | Albany Academy | 3 | +0.3 | -1.0 |
+*No games in the last 7 days*
+
 
 ## Current Elo Ratings
 
@@ -196,10 +192,10 @@ Generated: 2026-11-29 15:49
 | 174 | Chicopee Comprehensive | 1508.0 |
 | 175 | Algonquin | 1507.0 |
 | 176 | Chicopee | 1504.7 |
-| 177 | Trinity Christian | 1501.7 |
+| 177 | Dublin | 1501.7 |
 | 178 | South Shore Christian | 1501.7 |
-| 179 | Dublin | 1501.7 |
-| 180 | Fellowship Christian | 1501.7 |
+| 179 | Fellowship Christian | 1501.7 |
+| 180 | Trinity Christian | 1501.7 |
 | 181 | Northfield Mt. Hermon | 1501.7 |
 | 182 | Quincy | 1499.4 |
 | 183 | Beaver Country Day | 1494.8 |
@@ -239,8 +235,8 @@ Generated: 2026-11-29 15:49
 | 217 | Winchendon | 1457.9 |
 | 218 | Commerce | 1457.0 |
 | 219 | Wahconah | 1454.9 |
-| 220 | Gann Academy | 1453.9 |
-| 221 | Hotchkiss | 1453.9 |
+| 220 | Hotchkiss | 1453.9 |
+| 221 | Gann Academy | 1453.9 |
 | 222 | Whitman-Hanson | 1449.8 |
 | 223 | Newman School | 1445.9 |
 | 224 | Taconic | 1445.5 |
@@ -810,10 +806,10 @@ Non-MIAA opponents and teams without a known division.
 | Austin Prep | 1519.6 | 168 | non-member |
 | Hoosac School | 1515.5 | 170 | non-member |
 | Phillips Andover | 1513.8 | 171 | non-member |
-| Trinity Christian | 1501.7 | 177 | non-member |
+| Dublin | 1501.7 | 177 | non-member |
 | South Shore Christian | 1501.7 | 178 | non-member |
-| Dublin | 1501.7 | 179 | non-member |
-| Fellowship Christian | 1501.7 | 180 | non-member |
+| Fellowship Christian | 1501.7 | 179 | non-member |
+| Trinity Christian | 1501.7 | 180 | non-member |
 | Northfield Mt. Hermon | 1501.7 | 181 | non-member |
 | Beaver Country Day | 1494.8 | 183 | non-member |
 | Thayer | 1492.4 | 186 | non-member |
@@ -831,8 +827,8 @@ Non-MIAA opponents and teams without a known division.
 | Forman | 1463.8 | 210 | non-member |
 | Frederick Gunn (Conn.) | 1460.4 | 215 | non-member |
 | Winchendon | 1457.9 | 217 | non-member |
-| Gann Academy | 1453.9 | 220 | non-member |
-| Hotchkiss | 1453.9 | 221 | non-member |
+| Hotchkiss | 1453.9 | 220 | non-member |
+| Gann Academy | 1453.9 | 221 | non-member |
 | Newman School | 1445.9 | 223 | non-member |
 | Suffield Academy | 1445.1 | 225 | non-member |
 | Dana Hall | 1434.0 | 229 | non-member |

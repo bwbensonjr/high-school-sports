@@ -1,11 +1,12 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-11-29 15:49
+Generated: 2026-11-30 19:39
 
 ## Upcoming Games
 
-*No upcoming games scheduled*
-
+| Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
+|------|------|-----------|-----------|------------|------------------|
+| 2026-12-10 | TBD | Danvers | Winthrop | 42.2% | -2.2 |
 
 ## Recent Games
 
@@ -61,62 +62,63 @@ Generated: 2026-11-29 15:49
 | 43 | Needham | 1508.8 |
 | 44 | Holliston | 1505.9 |
 | 45 | Canton | 1503.5 |
-| 46 | Essex Tech | 1501.7 |
-| 47 | North Reading | 1501.7 |
-| 48 | Amesbury | 1497.6 |
-| 49 | Nauset | 1495.0 |
-| 50 | Chelmsford | 1493.9 |
-| 51 | Greater New Bedford | 1490.9 |
-| 52 | Scituate | 1483.3 |
-| 53 | Milton | 1483.0 |
-| 54 | Dighton-Rehoboth | 1478.6 |
-| 55 | Taunton | 1476.7 |
-| 56 | Hanover | 1475.2 |
-| 57 | Charlestown | 1474.6 |
-| 58 | Marblehead | 1474.5 |
-| 59 | North Quincy/Quincy | 1474.1 |
-| 60 | O’Bryant | 1473.0 |
-| 61 | Joseph Case | 1469.1 |
-| 62 | Fairhaven | 1466.0 |
-| 63 | Beverly | 1463.7 |
-| 64 | Whitman-Hanson | 1462.1 |
-| 65 | Wareham | 1462.0 |
-| 66 | Bishop Fenwick | 1461.2 |
-| 67 | Martha’s Vineyard | 1455.6 |
-| 68 | Stoughton | 1453.1 |
-| 69 | Tri-County | 1452.7 |
-| 70 | Medfield | 1451.9 |
-| 71 | Salem | 1446.5 |
-| 72 | Dedham | 1446.0 |
-| 73 | Silver Lake | 1443.1 |
-| 74 | West Bridgewater | 1438.8 |
-| 75 | Millis | 1436.8 |
-| 76 | Milford | 1436.6 |
-| 77 | East Boston | 1434.7 |
-| 78 | Swampscott | 1431.7 |
-| 79 | CASH | 1431.2 |
-| 80 | Madison Park | 1428.8 |
-| 81 | New Mission | 1428.6 |
-| 82 | Bishop Stang | 1428.2 |
-| 83 | TechBoston | 1424.9 |
-| 84 | St. John Paul II | 1424.7 |
-| 85 | Hingham | 1423.5 |
-| 86 | Hamilton-Wenham | 1422.3 |
-| 87 | North Attleborough | 1418.2 |
-| 88 | Mansfield | 1417.9 |
-| 89 | Attleboro | 1401.5 |
-| 90 | Pentucket | 1401.3 |
-| 91 | Brookline | 1398.7 |
-| 92 | Danvers | 1396.8 |
-| 93 | Apponequet | 1394.6 |
-| 94 | Walpole | 1394.5 |
-| 95 | Lynnfield | 1392.8 |
-| 96 | Ursuline | 1383.8 |
-| 97 | Framingham | 1371.7 |
-| 98 | Fontbonne | 1348.9 |
-| 99 | Weymouth | 1314.5 |
-| 100 | North Andover | 1282.7 |
-| 101 | Cristo Rey | 1215.5 |
+| 46 | North Reading | 1501.7 |
+| 47 | Essex Tech | 1501.7 |
+| 48 | Winthrop | 1501.7 |
+| 49 | Amesbury | 1497.6 |
+| 50 | Nauset | 1495.0 |
+| 51 | Chelmsford | 1493.9 |
+| 52 | Greater New Bedford | 1490.9 |
+| 53 | Scituate | 1483.3 |
+| 54 | Milton | 1483.0 |
+| 55 | Dighton-Rehoboth | 1478.6 |
+| 56 | Taunton | 1476.7 |
+| 57 | Hanover | 1475.2 |
+| 58 | Charlestown | 1474.6 |
+| 59 | Marblehead | 1474.5 |
+| 60 | North Quincy/Quincy | 1474.1 |
+| 61 | O’Bryant | 1473.0 |
+| 62 | Joseph Case | 1469.1 |
+| 63 | Fairhaven | 1466.0 |
+| 64 | Beverly | 1463.7 |
+| 65 | Whitman-Hanson | 1462.1 |
+| 66 | Wareham | 1462.0 |
+| 67 | Bishop Fenwick | 1461.2 |
+| 68 | Martha’s Vineyard | 1455.6 |
+| 69 | Stoughton | 1453.1 |
+| 70 | Tri-County | 1452.7 |
+| 71 | Medfield | 1451.9 |
+| 72 | Salem | 1446.5 |
+| 73 | Dedham | 1446.0 |
+| 74 | Silver Lake | 1443.1 |
+| 75 | West Bridgewater | 1438.8 |
+| 76 | Millis | 1436.8 |
+| 77 | Milford | 1436.6 |
+| 78 | East Boston | 1434.7 |
+| 79 | Swampscott | 1431.7 |
+| 80 | CASH | 1431.2 |
+| 81 | Madison Park | 1428.8 |
+| 82 | New Mission | 1428.6 |
+| 83 | Bishop Stang | 1428.2 |
+| 84 | TechBoston | 1424.9 |
+| 85 | St. John Paul II | 1424.7 |
+| 86 | Hingham | 1423.5 |
+| 87 | Hamilton-Wenham | 1422.3 |
+| 88 | North Attleborough | 1418.2 |
+| 89 | Mansfield | 1417.9 |
+| 90 | Attleboro | 1401.5 |
+| 91 | Pentucket | 1401.3 |
+| 92 | Brookline | 1398.7 |
+| 93 | Danvers | 1396.8 |
+| 94 | Apponequet | 1394.6 |
+| 95 | Walpole | 1394.5 |
+| 96 | Lynnfield | 1392.8 |
+| 97 | Ursuline | 1383.8 |
+| 98 | Framingham | 1371.7 |
+| 99 | Fontbonne | 1348.9 |
+| 100 | Weymouth | 1314.5 |
+| 101 | North Andover | 1282.7 |
+| 102 | Cristo Rey | 1215.5 |
 
 ## Elo Ratings by Division
 
@@ -133,11 +135,11 @@ Generated: 2026-11-29 15:49
 | 6 | Franklin | 1522.7 | 40 |
 | 7 | Natick | 1522.2 | 41 |
 | 8 | Needham | 1508.8 | 43 |
-| 9 | Taunton | 1476.7 | 55 |
-| 10 | Attleboro | 1401.5 | 89 |
-| 11 | Brookline | 1398.7 | 91 |
-| 12 | Framingham | 1371.7 | 97 |
-| 13 | Weymouth | 1314.5 | 99 |
+| 9 | Taunton | 1476.7 | 56 |
+| 10 | Attleboro | 1401.5 | 90 |
+| 11 | Brookline | 1398.7 | 92 |
+| 12 | Framingham | 1371.7 | 98 |
+| 13 | Weymouth | 1314.5 | 100 |
 
 ### Division 2
 
@@ -153,11 +155,11 @@ Generated: 2026-11-29 15:49
 | 8 | Malden Catholic | 1547.6 | 33 |
 | 9 | Marshfield | 1538.1 | 37 |
 | 10 | Billerica | 1516.8 | 42 |
-| 11 | Essex Tech | 1501.7 | 46 |
-| 12 | Chelmsford | 1493.9 | 50 |
-| 13 | North Quincy/Quincy | 1474.1 | 59 |
-| 14 | Beverly | 1463.7 | 63 |
-| 15 | North Andover | 1282.7 | 100 |
+| 11 | Essex Tech | 1501.7 | 47 |
+| 12 | Chelmsford | 1493.9 | 51 |
+| 13 | North Quincy/Quincy | 1474.1 | 60 |
+| 14 | Beverly | 1463.7 | 64 |
+| 15 | North Andover | 1282.7 | 101 |
 
 ### Division 3
 
@@ -170,17 +172,17 @@ Generated: 2026-11-29 15:49
 | 5 | Somerset Berkley | 1551.0 | 32 |
 | 6 | Southeastern | 1533.2 | 38 |
 | 7 | Canton | 1503.5 | 45 |
-| 8 | Greater New Bedford | 1490.9 | 51 |
-| 9 | Milton | 1483.0 | 53 |
-| 10 | Marblehead | 1474.5 | 58 |
-| 11 | Whitman-Hanson | 1462.1 | 64 |
-| 12 | Stoughton | 1453.1 | 68 |
-| 13 | Silver Lake | 1443.1 | 73 |
-| 14 | Milford | 1436.6 | 76 |
-| 15 | Hingham | 1423.5 | 85 |
-| 16 | North Attleborough | 1418.2 | 87 |
-| 17 | Mansfield | 1417.9 | 88 |
-| 18 | Walpole | 1394.5 | 94 |
+| 8 | Greater New Bedford | 1490.9 | 52 |
+| 9 | Milton | 1483.0 | 54 |
+| 10 | Marblehead | 1474.5 | 59 |
+| 11 | Whitman-Hanson | 1462.1 | 65 |
+| 12 | Stoughton | 1453.1 | 69 |
+| 13 | Silver Lake | 1443.1 | 74 |
+| 14 | Milford | 1436.6 | 77 |
+| 15 | Hingham | 1423.5 | 86 |
+| 16 | North Attleborough | 1418.2 | 88 |
+| 17 | Mansfield | 1417.9 | 89 |
+| 18 | Walpole | 1394.5 | 95 |
 
 ### Division 4
 
@@ -197,23 +199,23 @@ Generated: 2026-11-29 15:49
 | 9 | Archbishop Williams | 1544.7 | 34 |
 | 10 | Arlington Catholic | 1532.4 | 39 |
 | 11 | Holliston | 1505.9 | 44 |
-| 12 | Nauset | 1495.0 | 49 |
-| 13 | Scituate | 1483.3 | 52 |
-| 14 | Hanover | 1475.2 | 56 |
-| 15 | O’Bryant | 1473.0 | 60 |
-| 16 | Bishop Fenwick | 1461.2 | 66 |
-| 17 | Medfield | 1451.9 | 70 |
-| 18 | Salem | 1446.5 | 71 |
-| 19 | Dedham | 1446.0 | 72 |
-| 20 | Swampscott | 1431.7 | 78 |
-| 21 | Madison Park | 1428.8 | 80 |
-| 22 | Bishop Stang | 1428.2 | 82 |
-| 23 | St. John Paul II | 1424.7 | 84 |
-| 24 | Danvers | 1396.8 | 92 |
-| 25 | Apponequet | 1394.6 | 93 |
-| 26 | Ursuline | 1383.8 | 96 |
-| 27 | Fontbonne | 1348.9 | 98 |
-| 28 | Cristo Rey | 1215.5 | 101 |
+| 12 | Nauset | 1495.0 | 50 |
+| 13 | Scituate | 1483.3 | 53 |
+| 14 | Hanover | 1475.2 | 57 |
+| 15 | O’Bryant | 1473.0 | 61 |
+| 16 | Bishop Fenwick | 1461.2 | 67 |
+| 17 | Medfield | 1451.9 | 71 |
+| 18 | Salem | 1446.5 | 72 |
+| 19 | Dedham | 1446.0 | 73 |
+| 20 | Swampscott | 1431.7 | 79 |
+| 21 | Madison Park | 1428.8 | 81 |
+| 22 | Bishop Stang | 1428.2 | 83 |
+| 23 | St. John Paul II | 1424.7 | 85 |
+| 24 | Danvers | 1396.8 | 93 |
+| 25 | Apponequet | 1394.6 | 94 |
+| 26 | Ursuline | 1383.8 | 97 |
+| 27 | Fontbonne | 1348.9 | 99 |
+| 28 | Cristo Rey | 1215.5 | 102 |
 
 ### Division 5
 
@@ -228,23 +230,24 @@ Generated: 2026-11-29 15:49
 | 7 | Manchester Essex | 1571.7 | 21 |
 | 8 | Brighton | 1568.2 | 23 |
 | 9 | Triton | 1542.0 | 35 |
-| 10 | North Reading | 1501.7 | 47 |
-| 11 | Amesbury | 1497.6 | 48 |
-| 12 | Dighton-Rehoboth | 1478.6 | 54 |
-| 13 | Charlestown | 1474.6 | 57 |
-| 14 | Joseph Case | 1469.1 | 61 |
-| 15 | Fairhaven | 1466.0 | 62 |
-| 16 | Wareham | 1462.0 | 65 |
-| 17 | Martha’s Vineyard | 1455.6 | 67 |
-| 18 | Tri-County | 1452.7 | 69 |
-| 19 | West Bridgewater | 1438.8 | 74 |
-| 20 | Millis | 1436.8 | 75 |
-| 21 | East Boston | 1434.7 | 77 |
-| 22 | New Mission | 1428.6 | 81 |
-| 23 | TechBoston | 1424.9 | 83 |
-| 24 | Hamilton-Wenham | 1422.3 | 86 |
-| 25 | Pentucket | 1401.3 | 90 |
-| 26 | Lynnfield | 1392.8 | 95 |
+| 10 | North Reading | 1501.7 | 46 |
+| 11 | Winthrop | 1501.7 | 48 |
+| 12 | Amesbury | 1497.6 | 49 |
+| 13 | Dighton-Rehoboth | 1478.6 | 55 |
+| 14 | Charlestown | 1474.6 | 58 |
+| 15 | Joseph Case | 1469.1 | 62 |
+| 16 | Fairhaven | 1466.0 | 63 |
+| 17 | Wareham | 1462.0 | 66 |
+| 18 | Martha’s Vineyard | 1455.6 | 68 |
+| 19 | Tri-County | 1452.7 | 70 |
+| 20 | West Bridgewater | 1438.8 | 75 |
+| 21 | Millis | 1436.8 | 76 |
+| 22 | East Boston | 1434.7 | 78 |
+| 23 | New Mission | 1428.6 | 82 |
+| 24 | TechBoston | 1424.9 | 84 |
+| 25 | Hamilton-Wenham | 1422.3 | 87 |
+| 26 | Pentucket | 1401.3 | 91 |
+| 27 | Lynnfield | 1392.8 | 96 |
 
 ### Other teams
 
@@ -252,4 +255,4 @@ Non-MIAA opponents and teams without a known division.
 
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
-| CASH | 1431.2 | 79 | unknown |
+| CASH | 1431.2 | 80 | unknown |

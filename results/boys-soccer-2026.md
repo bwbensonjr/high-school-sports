@@ -1,6 +1,6 @@
 # Boys Soccer - 2026 Season
 
-Generated: 2026-11-29 15:49
+Generated: 2026-11-30 19:39
 
 ## Upcoming Games
 
@@ -9,13 +9,8 @@ Generated: 2026-11-29 15:49
 
 ## Recent Games
 
-| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
-|------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-11-22 | Loomis Chaffee (Conn.) | 2 | Brooks | 1 | -0.5 | +1.0 |
-| 2026-11-22 | Belmont Hill | 0 | Hotchkiss | 5 | +0.9 | -5.0 |
-| 2026-11-22 | Middlesex | 3 | Thayer | 1 | +0.8 | +2.0 |
-| 2026-11-22 | Wheeler (R.I.) | 1 | Tilton | 0 | -0.4 | +1.0 |
-| 2026-11-22 | Christian Heritage | 0 | Hyde | 2 | -1.2 | -2.0 |
+*No games in the last 7 days*
+
 
 ## Current Elo Ratings
 
