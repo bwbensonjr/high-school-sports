@@ -1,6 +1,6 @@
 # Girls Soccer - 2026 Season
 
-Generated: 2026-11-30 19:39
+Generated: 2026-12-02 03:23
 
 ## Upcoming Games
 
@@ -217,20 +217,20 @@ Generated: 2026-11-30 19:39
 | 199 | Monty Tech | 1506.8 |
 | 200 | Berwick | 1503.9 |
 | 201 | Nashoba Valley Tech | 1503.7 |
-| 202 | Neighborhood House Charter | 1501.7 |
-| 203 | Barrington (R.I.) | 1501.7 |
-| 204 | King (Conn.) | 1501.7 |
-| 205 | Miss Hall’s | 1501.7 |
-| 206 | Bridgton Academy | 1501.7 |
-| 207 | South Shore Christian | 1501.7 |
-| 208 | Kent | 1501.7 |
-| 209 | Newman School | 1501.7 |
-| 210 | Pioneer Valley Chinese Immersion | 1501.7 |
-| 211 | Housatonic Regional (Conn.) | 1501.7 |
-| 212 | Boston Prep | 1501.7 |
-| 213 | Poughkeepsie Day (N.Y.) | 1501.7 |
-| 214 | La Salle (R.I.) | 1501.7 |
-| 215 | Kingswood-Oxford | 1501.7 |
+| 202 | King (Conn.) | 1501.7 |
+| 203 | Boston Prep | 1501.7 |
+| 204 | Bridgton Academy | 1501.7 |
+| 205 | Barrington (R.I.) | 1501.7 |
+| 206 | Newman School | 1501.7 |
+| 207 | Pioneer Valley Chinese Immersion | 1501.7 |
+| 208 | Housatonic Regional (Conn.) | 1501.7 |
+| 209 | Neighborhood House Charter | 1501.7 |
+| 210 | Kingswood-Oxford | 1501.7 |
+| 211 | La Salle (R.I.) | 1501.7 |
+| 212 | Kent | 1501.7 |
+| 213 | Miss Hall’s | 1501.7 |
+| 214 | South Shore Christian | 1501.7 |
+| 215 | Poughkeepsie Day (N.Y.) | 1501.7 |
 | 216 | Millis | 1501.5 |
 | 217 | Tantasqua | 1500.2 |
 | 218 | Agnes Irwin (Pa.) | 1498.6 |
@@ -760,9 +760,9 @@ Generated: 2026-11-30 19:39
 | 14 | Pioneer Valley Regional | 1513.1 | 192 |
 | 15 | Drury | 1507.4 | 198 |
 | 16 | Nashoba Valley Tech | 1503.7 | 201 |
-| 17 | Neighborhood House Charter | 1501.7 | 202 |
-| 18 | Pioneer Valley Chinese Immersion | 1501.7 | 210 |
-| 19 | Boston Prep | 1501.7 | 212 |
+| 17 | Boston Prep | 1501.7 | 203 |
+| 18 | Pioneer Valley Chinese Immersion | 1501.7 | 207 |
+| 19 | Neighborhood House Charter | 1501.7 | 209 |
 | 20 | Rising Tide Charter | 1481.0 | 235 |
 | 21 | Mahar | 1465.8 | 237 |
 | 22 | Gateway | 1458.9 | 241 |
@@ -855,17 +855,17 @@ Non-MIAA opponents and teams without a known division.
 | Beaver Country Day | 1508.6 | 196 | non-member |
 | Holland (Burke) | 1507.6 | 197 | unknown |
 | Berwick | 1503.9 | 200 | non-member |
-| Barrington (R.I.) | 1501.7 | 203 | non-member |
-| King (Conn.) | 1501.7 | 204 | non-member |
-| Miss Hall’s | 1501.7 | 205 | unknown |
-| Bridgton Academy | 1501.7 | 206 | non-member |
-| South Shore Christian | 1501.7 | 207 | non-member |
-| Kent | 1501.7 | 208 | non-member |
-| Newman School | 1501.7 | 209 | non-member |
-| Housatonic Regional (Conn.) | 1501.7 | 211 | non-member |
-| Poughkeepsie Day (N.Y.) | 1501.7 | 213 | non-member |
-| La Salle (R.I.) | 1501.7 | 214 | non-member |
-| Kingswood-Oxford | 1501.7 | 215 | non-member |
+| King (Conn.) | 1501.7 | 202 | non-member |
+| Bridgton Academy | 1501.7 | 204 | non-member |
+| Barrington (R.I.) | 1501.7 | 205 | non-member |
+| Newman School | 1501.7 | 206 | non-member |
+| Housatonic Regional (Conn.) | 1501.7 | 208 | non-member |
+| Kingswood-Oxford | 1501.7 | 210 | non-member |
+| La Salle (R.I.) | 1501.7 | 211 | non-member |
+| Kent | 1501.7 | 212 | non-member |
+| Miss Hall’s | 1501.7 | 213 | unknown |
+| South Shore Christian | 1501.7 | 214 | non-member |
+| Poughkeepsie Day (N.Y.) | 1501.7 | 215 | non-member |
 | Agnes Irwin (Pa.) | 1498.6 | 218 | unknown |
 | Hope (R.I.) | 1498.2 | 219 | non-member |
 | Bishop Guertin (N.H.) | 1497.7 | 220 | non-member |

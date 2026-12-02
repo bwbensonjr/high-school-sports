@@ -1,6 +1,6 @@
 # Girls Volleyball - 2026 Season
 
-Generated: 2026-11-30 19:39
+Generated: 2026-12-02 03:23
 
 ## Upcoming Games
 
@@ -193,9 +193,9 @@ Generated: 2026-11-30 19:39
 | 175 | Algonquin | 1507.0 |
 | 176 | Chicopee | 1504.7 |
 | 177 | Dublin | 1501.7 |
-| 178 | South Shore Christian | 1501.7 |
+| 178 | Trinity Christian | 1501.7 |
 | 179 | Fellowship Christian | 1501.7 |
-| 180 | Trinity Christian | 1501.7 |
+| 180 | South Shore Christian | 1501.7 |
 | 181 | Northfield Mt. Hermon | 1501.7 |
 | 182 | Quincy | 1499.4 |
 | 183 | Beaver Country Day | 1494.8 |
@@ -807,9 +807,9 @@ Non-MIAA opponents and teams without a known division.
 | Hoosac School | 1515.5 | 170 | non-member |
 | Phillips Andover | 1513.8 | 171 | non-member |
 | Dublin | 1501.7 | 177 | non-member |
-| South Shore Christian | 1501.7 | 178 | non-member |
+| Trinity Christian | 1501.7 | 178 | non-member |
 | Fellowship Christian | 1501.7 | 179 | non-member |
-| Trinity Christian | 1501.7 | 180 | non-member |
+| South Shore Christian | 1501.7 | 180 | non-member |
 | Northfield Mt. Hermon | 1501.7 | 181 | non-member |
 | Beaver Country Day | 1494.8 | 183 | non-member |
 | Thayer | 1492.4 | 186 | non-member |
