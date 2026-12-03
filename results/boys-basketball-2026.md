@@ -1,6 +1,6 @@
 # Boys Basketball - 2026 Season
 
-Generated: 2026-12-02 03:23
+Generated: 2026-12-03 08:05
 
 ## Upcoming Games
 
@@ -239,11 +239,11 @@ Generated: 2026-12-02 03:23
 | 221 | Greater New Bedford | 1502.8 |
 | 222 | N.Y. Military Academy | 1502.5 |
 | 223 | Frederick Gunn (Conn.) | 1502.1 |
-| 224 | Waring | 1501.7 |
+| 224 | Marie Philip | 1501.7 |
 | 225 | Ruth Batson Academy | 1501.7 |
-| 226 | International School | 1501.7 |
-| 227 | Bishop Connolly | 1501.7 |
-| 228 | Marie Philip | 1501.7 |
+| 226 | Bishop Connolly | 1501.7 |
+| 227 | Waring | 1501.7 |
+| 228 | International School | 1501.7 |
 | 229 | Athol | 1501.6 |
 | 230 | Pelham (N.H.) | 1501.3 |
 | 231 | Mt. Hope (R.I.) | 1500.8 |
@@ -933,10 +933,10 @@ Non-MIAA opponents and teams without a known division.
 | Dexter Southfield | 1505.2 | 217 | non-member |
 | N.Y. Military Academy | 1502.5 | 222 | non-member |
 | Frederick Gunn (Conn.) | 1502.1 | 223 | non-member |
-| Waring | 1501.7 | 224 | non-member |
-| International School | 1501.7 | 226 | non-member |
-| Bishop Connolly | 1501.7 | 227 | non-member |
-| Marie Philip | 1501.7 | 228 | non-member |
+| Marie Philip | 1501.7 | 224 | non-member |
+| Bishop Connolly | 1501.7 | 226 | non-member |
+| Waring | 1501.7 | 227 | non-member |
+| International School | 1501.7 | 228 | non-member |
 | Pelham (N.H.) | 1501.3 | 230 | non-member |
 | Mt. Hope (R.I.) | 1500.8 | 231 | non-member |
 | Kimball Union | 1497.3 | 235 | non-member |

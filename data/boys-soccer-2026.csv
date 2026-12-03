@@ -2629,8 +2629,8 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-10-31,155276,FINAL,Tilton,4391,7.0,1.0,Austin Prep,4020,0.0,0.0,Independent,Independent,,,0,,,,
 2026-10-31,156164,FINAL,Dennis-Yarmouth,4111,0.0,0.0,Ashland,4015,3.0,1.0,Cape & Islands,Tri-Valley,,,0,,,,
 2026-10-31,158672,FINAL,Bishop Stang,4045,2.0,0.0,Fairhaven,4133,5.0,1.0,Catholic Central,South Coast,,,0,,,,
-2026-11-01,130618,FINAL,Concord-Carlisle,4097,0,0,Oliver Ames,4302,3,1,Dual County,Hockomock,3:30 P.M.,,0,,,,
-2026-11-01,130722,FINAL,Mansfield,4230,4,1,Braintree,4051,2,0,Hockomock,Bay State,5:00 P.M.,,0,,,,
+2026-11-01,130618,FINAL,Concord-Carlisle,4097,0.0,0.0,Oliver Ames,4302,3.0,1.0,Dual County,Hockomock,3:30 P.M.,,0,,,,
+2026-11-01,130722,FINAL,Mansfield,4230,4.0,1.0,Braintree,4051,2.0,0.0,Hockomock,Bay State,5:00 P.M.,,0,,,,
 2026-11-02,129729,FINAL,Arlington,4013,1,1,Lexington,4209,0,0,Middlesex,Middlesex,4:30 P.M.,,0,,,,
 2026-11-02,129755,FINAL,North Quincy,4287,0,0,Brighton,4055,5,1,Patriot,Boston City,4:00 P.M.,,0,,,,
 2026-11-02,129914,FINAL,Quincy,4326,3,1,New Mission,4494,2,0,Patriot,Boston City,4:00 P.M.,,0,,,,
@@ -2940,8 +2940,8 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-11-21,167066,FINAL,Berwick,4037,0,0,Tilton,4391,1,1,EIL,Independent,12:00 P.M.,,0,NEPSAC Class C,Semifinals,,
 2026-11-21,167067,FINAL,MacDuffie,4224,2,0,Wheeler (R.I.),4426,3,1,Independent,EIL,1:30 P.M.,,0,NEPSAC Class C,Semifinals,,
 2026-11-21,167070,FINAL,Christian Heritage,4641,1,1,Brimmer & May,4056,0,0,Independent,MBIL,,,0,NEPSAC Class D,Semifinals,,
-2026-11-22,167095,FINAL,Loomis Chaffee (Conn.),4215,2.0,1.0,Brooks,4060,1.0,0.0,Independent,ISL,2:00 P.M.,,1,NEPSAC Open,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
-2026-11-22,167098,FINAL,Belmont Hill,4035,0.0,0.0,Hotchkiss,4181,5.0,1.0,ISL,Independent,1:30 P.M.,,0,NEPSAC Class A,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
-2026-11-22,167100,FINAL,Middlesex,4248,3.0,1.0,Thayer,4390,1.0,0.0,ISL,ISL,11:30 A.M.,,0,NEPSAC Class B,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
-2026-11-22,167101,FINAL,Wheeler (R.I.),4426,1.0,1.0,Tilton,4391,0.0,0.0,EIL,Independent,9:00 A.M.,,0,NEPSAC Class C,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
-2026-11-22,167102,FINAL,Christian Heritage,4641,0.0,0.0,Hyde,4186,2.0,1.0,Independent,Independent,9:00 A.M.,,0,NEPSAC Class D,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
+2026-11-22,167095,FINAL,Loomis Chaffee (Conn.),4215,2,1,Brooks,4060,1,0,Independent,ISL,2:00 P.M.,,1,NEPSAC Open,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
+2026-11-22,167098,FINAL,Belmont Hill,4035,0,0,Hotchkiss,4181,5,1,ISL,Independent,1:30 P.M.,,0,NEPSAC Class A,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
+2026-11-22,167100,FINAL,Middlesex,4248,3,1,Thayer,4390,1,0,ISL,ISL,11:30 A.M.,,0,NEPSAC Class B,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
+2026-11-22,167101,FINAL,Wheeler (R.I.),4426,1,1,Tilton,4391,0,0,EIL,Independent,9:00 A.M.,,0,NEPSAC Class C,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."
+2026-11-22,167102,FINAL,Christian Heritage,4641,0,0,Hyde,4186,2,1,Independent,Independent,9:00 A.M.,,0,NEPSAC Class D,Final,"Westminster School, Simsbury, Conn.","Westminster School, Simsbury, Conn."

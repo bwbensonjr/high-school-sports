@@ -1802,7 +1802,7 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-10-31,144785,FINAL,Nantucket,4265,1.0,1.0,Martha’s Vineyard,4235,0.0,0.0,Cape & Islands,Cape & Islands,1:00 P.M.,,0,,,,
 2026-10-31,155255,FINAL,Franklin County Tech,4145,1.0,0.0,West Springfield,4417,4.0,1.0,County,Suburban,,,0,,,,
 2026-10-31,155256,FINAL,Frontier,4146,1.0,0.0,East Longmeadow,4127,2.0,1.0,Suburban,Valley League,,,0,,,,
-2026-11-01,155863,FINAL,Swampscott,4383,0,0,Gloucester,4150,4,1,Northeastern,Northeastern,,,0,,,,
+2026-11-01,155863,FINAL,Swampscott,4383,0.0,0.0,Gloucester,4150,4.0,1.0,Northeastern,Northeastern,,,0,,,,
 2026-11-02,155864,FINAL,Blackstone Valley,4046,3,1,Franklin County Tech,4145,0,0,CMAC,County,2:30 P.M.,,0,,,,
 2026-11-04,156282,FINAL,Malden Catholic,4228,2,1,Methuen,4246,1,0,Catholic Conference,Merrimack Valley,6:00 P.M.,,0,MIAA Division 1,Preliminary,,
 2026-11-04,156333,FINAL,Mansfield,4230,2,1,Masconomet,4236,1,0,Hockomock,Northeastern,6:30 P.M.,,0,MIAA Division 2,First round,,
@@ -1957,6 +1957,6 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-11-21,167052,FINAL,Middlesex,4248,4,1,Brooks,4060,1,0,ISL,ISL,1:00 P.M.,,0,NEPSAC Class B,Semifinals,,
 2026-11-21,167054,FINAL,King (Conn.),4199,1,1,Frederick Gunn (Conn.),4161,0,0,Independent,Independent,1:30 P.M.,,0,NEPSAC Class C,Semifinals,,
 2026-11-21,167056,FINAL,Portsmouth Abbey,4320,2,0,New Hampton,4275,3,1,EIL,Independent,2:00 P.M.,,0,NEPSAC Class C,Semifinals,,
-2026-11-22,167080,FINAL,Phillips Andover,4310,4.0,1.0,Deerfield,4110,0.0,0.0,Independent,Independent,1:30 P.M.,,0,NEPSAC Class A,Final,"Pomfret School, Pomfret, Conn.","Pomfret School, Pomfret, Conn."
-2026-11-22,167081,FINAL,Berkshire,4036,1.0,0.0,Middlesex,4248,2.0,1.0,Independent,ISL,10:00 A.M.,,0,NEPSAC Class B,Final,"Pomfret School, Pomfret, Conn.","Pomfret School, Pomfret, Conn."
-2026-11-22,167084,FINAL,King (Conn.),4199,0.0,0.0,New Hampton,4275,1.0,1.0,Independent,Independent,11:45 P.M.,,0,NEPSAC Class C,Final,"Pomfret School, Pomfret, Conn.","Pomfret School, Pomfret, Conn."
+2026-11-22,167080,FINAL,Phillips Andover,4310,4,1,Deerfield,4110,0,0,Independent,Independent,1:30 P.M.,,0,NEPSAC Class A,Final,"Pomfret School, Pomfret, Conn.","Pomfret School, Pomfret, Conn."
+2026-11-22,167081,FINAL,Berkshire,4036,1,0,Middlesex,4248,2,1,Independent,ISL,10:00 A.M.,,0,NEPSAC Class B,Final,"Pomfret School, Pomfret, Conn.","Pomfret School, Pomfret, Conn."
+2026-11-22,167084,FINAL,King (Conn.),4199,0,0,New Hampton,4275,1,1,Independent,Independent,11:45 P.M.,,0,NEPSAC Class C,Final,"Pomfret School, Pomfret, Conn.","Pomfret School, Pomfret, Conn."
