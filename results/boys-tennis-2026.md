@@ -1,6 +1,6 @@
 # Boys Tennis - 2026 Season
 
-Generated: 2026-12-03 08:05
+Generated: 2026-12-04 15:15
 
 ## Upcoming Games
 
@@ -134,8 +134,8 @@ Generated: 2026-12-03 08:05
 | 116 | Pioneer Valley Christian | 1507.0 |
 | 117 | Chicopee | 1503.1 |
 | 118 | Fellowship Christian | 1500.0 |
-| 119 | Greater Lawrence | 1500.0 |
-| 120 | Greater Lowell | 1500.0 |
+| 119 | Greater Lowell | 1500.0 |
+| 120 | Greater Lawrence | 1500.0 |
 | 121 | Pittsfield | 1500.0 |
 | 122 | Diman | 1488.7 |
 | 123 | Millbury | 1487.5 |
@@ -148,8 +148,8 @@ Generated: 2026-12-03 08:05
 | 130 | Quaboag | 1460.2 |
 | 131 | Lynnfield | 1458.4 |
 | 132 | Hampden Charter East | 1457.3 |
-| 133 | Agawam | 1455.4 |
-| 134 | Governor’s Academy | 1455.4 |
+| 133 | Governor’s Academy | 1455.4 |
+| 134 | Agawam | 1455.4 |
 | 135 | Lynn English | 1452.9 |
 | 136 | Bancroft | 1449.5 |
 | 137 | Billerica | 1448.8 |
@@ -292,7 +292,7 @@ Generated: 2026-12-03 08:05
 | 28 | Brookline | 1534.8 | 106 |
 | 29 | Wachusett | 1517.3 | 112 |
 | 30 | Beverly | 1508.8 | 113 |
-| 31 | Greater Lawrence | 1500.0 | 119 |
+| 31 | Greater Lawrence | 1500.0 | 120 |
 | 32 | Diman | 1488.7 | 122 |
 | 33 | Franklin | 1469.5 | 126 |
 | 34 | Plymouth North | 1426.1 | 146 |
@@ -351,7 +351,7 @@ Generated: 2026-12-03 08:05
 | 27 | St. Mary’s | 1546.3 | 101 |
 | 28 | Marshfield | 1508.4 | 114 |
 | 29 | Worcester South | 1466.3 | 129 |
-| 30 | Agawam | 1455.4 | 133 |
+| 30 | Agawam | 1455.4 | 134 |
 | 31 | Lynn English | 1452.9 | 135 |
 | 32 | Billerica | 1448.8 | 137 |
 | 33 | Quincy | 1440.4 | 142 |
@@ -509,10 +509,10 @@ Non-MIAA opponents and teams without a known division.
 | Cushing | 1530.7 | 108 | non-member |
 | Worcester Academy | 1507.8 | 115 | non-member |
 | Fellowship Christian | 1500.0 | 118 | non-member |
-| Greater Lowell | 1500.0 | 120 | unknown |
+| Greater Lowell | 1500.0 | 119 | unknown |
 | Austin Prep | 1476.8 | 124 | non-member |
 | Beaver Country Day | 1468.8 | 127 | non-member |
-| Governor’s Academy | 1455.4 | 134 | non-member |
+| Governor’s Academy | 1455.4 | 133 | non-member |
 | Bancroft | 1449.5 | 136 | non-member |
 | Cardinal Spellman | 1446.2 | 140 | unknown |
 | Gould | 1441.1 | 141 | non-member |

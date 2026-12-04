@@ -1,6 +1,6 @@
 # Boys Lacrosse - 2026 Season
 
-Generated: 2026-12-03 08:05
+Generated: 2026-12-04 15:15
 
 ## Upcoming Games
 
@@ -161,10 +161,10 @@ Generated: 2026-12-03 08:05
 | 143 | Melrose | 1508.7 |
 | 144 | Xaverian | 1501.7 |
 | 145 | St. Anthony’s (N.Y.) | 1500.0 |
-| 146 | Mashpee | 1500.0 |
+| 146 | Bourne | 1500.0 |
 | 147 | Everett | 1500.0 |
 | 148 | Latin Academy | 1500.0 |
-| 149 | Bourne | 1500.0 |
+| 149 | Mashpee | 1500.0 |
 | 150 | Bancroft | 1499.6 |
 | 151 | Wilmington | 1497.2 |
 | 152 | Arlington | 1493.4 |
@@ -505,8 +505,8 @@ Generated: 2026-12-03 08:05
 | 14 | Hoosac Valley | 1567.5 | 111 |
 | 15 | Sandwich | 1559.0 | 119 |
 | 16 | Monson | 1557.7 | 120 |
-| 17 | Mashpee | 1500.0 | 146 |
-| 18 | Bourne | 1500.0 | 149 |
+| 17 | Bourne | 1500.0 | 146 |
+| 18 | Mashpee | 1500.0 | 149 |
 | 19 | Nipmuc | 1492.8 | 153 |
 | 20 | South Hadley | 1463.1 | 166 |
 | 21 | Dennis-Yarmouth | 1462.3 | 168 |

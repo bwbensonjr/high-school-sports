@@ -42,55 +42,55 @@ Central Catholic,1524.5773088457775,4081,40,1,assigned,7
 Seekonk,1522.844681615947,4344,41,5,assigned,9
 King Philip,1521.1632342626629,4197,42,2,assigned,5
 Amesbury,1505.9391096939491,4007,43,5,assigned,10
-Bellingham,1501.65,4033,44,5,assigned,11
-Concord-Carlisle,1501.65,4097,45,2,assigned,6
-Melrose,1501.65,4244,46,3,assigned,11
-Mashpee,1501.65,4237,47,5,assigned,12
-Chelsea,1501.65,4086,48,3,assigned,12
-Revere,1501.65,4329,49,2,assigned,7
-Lincoln-Sudbury,1501.65,4211,50,2,assigned,8
-Westford,1501.65,4421,51,2,assigned,9
-Randolph,1501.65,4327,52,5,assigned,13
-Woburn,1501.65,4438,53,2,assigned,10
-Newton South,1501.65,4280,54,1,assigned,8
-Middleborough,1501.65,4247,55,4,assigned,12
-Lynn Classical,1501.65,4220,56,3,assigned,13
-Norwell,1501.65,4296,57,5,assigned,14
-Andover,1501.65,4009,58,1,assigned,9
-Weston,1501.65,4423,59,4,assigned,13
-Abington,1501.65,4002,60,5,assigned,15
-Arlington,1501.65,4013,61,1,assigned,10
+Revere,1501.65,4329,44,2,assigned,6
+Lincoln-Sudbury,1501.65,4211,45,2,assigned,7
+Norwell,1501.65,4296,46,5,assigned,11
+Westford,1501.65,4421,47,2,assigned,8
+Abington,1501.65,4002,48,5,assigned,12
+Hull,1501.65,4184,49,5,assigned,13
+Concord-Carlisle,1501.65,4097,50,2,assigned,9
+Andover,1501.65,4009,51,1,assigned,8
+Watertown,1501.65,4409,52,4,assigned,12
+Belmont,1501.65,4034,53,2,assigned,10
+Weston,1501.65,4423,54,4,assigned,13
+Wayland,1501.65,4411,55,4,assigned,14
+Essex Tech,1501.65,4745,56,2,assigned,11
+Bedford,1501.65,4031,57,3,assigned,11
+Reading,1501.65,4328,58,3,assigned,12
+Malden,1501.65,4227,59,2,assigned,12
+Stoneham,1501.65,4380,60,5,assigned,14
+Rockland,1501.65,4331,61,5,assigned,15
 Wilmington,1501.65,4432,62,5,assigned,16
-Malden,1501.65,4227,63,2,assigned,11
-Watertown,1501.65,4409,64,4,assigned,14
-Hull,1501.65,4184,65,5,assigned,17
-Belmont,1501.65,4034,66,2,assigned,12
-Dedham,1501.65,4108,67,4,assigned,15
-Bourne,1501.65,4050,68,5,assigned,18
-Carver,1501.65,4077,69,5,assigned,19
-Wayland,1501.65,4411,70,4,assigned,16
-Burlington,1501.65,4065,71,3,assigned,14
-North Reading,1501.65,4288,72,5,assigned,20
-Essex Tech,1501.65,4745,73,2,assigned,13
-Lexington,1501.65,4209,74,1,assigned,11
-Westwood,1501.65,4424,75,3,assigned,15
-Reading,1501.65,4328,76,3,assigned,16
-Lynn English,1501.65,4221,77,2,assigned,14
-Nantucket,1501.65,4265,78,5,assigned,21
-Ashland,1501.65,4015,79,3,assigned,17
-Medway,1501.65,4243,80,5,assigned,22
-Sandwich,1501.65,4340,81,5,assigned,23
+North Reading,1501.65,4288,63,5,assigned,17
+Somerville,1501.65,4351,64,3,assigned,13
+Dedham,1501.65,4108,65,4,assigned,15
+Lexington,1501.65,4209,66,1,assigned,9
+Burlington,1501.65,4065,67,3,assigned,14
+Randolph,1501.65,4327,68,5,assigned,18
+Chelsea,1501.65,4086,69,3,assigned,15
+Monomoy,1501.65,4706,70,,unknown,
+Lynn English,1501.65,4221,71,2,assigned,13
+Melrose,1501.65,4244,72,3,assigned,16
+Bellingham,1501.65,4033,73,5,assigned,19
+Sandwich,1501.65,4340,74,5,assigned,20
+Wakefield,1501.65,4402,75,4,assigned,16
+Westwood,1501.65,4424,76,3,assigned,17
+Ashland,1501.65,4015,77,3,assigned,18
+Middleborough,1501.65,4247,78,4,assigned,17
+Waltham,1501.65,4405,79,2,assigned,14
+Boston Latin,1501.65,4049,80,1,assigned,10
+Medway,1501.65,4243,81,5,assigned,21
 Hopkinton,1501.65,4180,82,2,assigned,15
-Waltham,1501.65,4405,83,2,assigned,16
-Cambridge,1501.65,4067,84,1,assigned,12
-Boston Latin,1501.65,4049,85,1,assigned,13
-Bedford,1501.65,4031,86,3,assigned,18
-Monomoy,1501.65,4706,87,,unknown,
-Somerville,1501.65,4351,88,3,assigned,19
-Wakefield,1501.65,4402,89,4,assigned,17
-Rockland,1501.65,4331,90,5,assigned,24
-Winchester,1501.65,4434,91,2,assigned,17
-Stoneham,1501.65,4380,92,5,assigned,25
+Nantucket,1501.65,4265,83,5,assigned,22
+Lynn Classical,1501.65,4220,84,3,assigned,19
+Woburn,1501.65,4438,85,2,assigned,16
+Mashpee,1501.65,4237,86,5,assigned,23
+Winchester,1501.65,4434,87,2,assigned,17
+Cambridge,1501.65,4067,88,1,assigned,11
+Arlington,1501.65,4013,89,1,assigned,12
+Newton South,1501.65,4280,90,1,assigned,13
+Carver,1501.65,4077,91,5,assigned,24
+Bourne,1501.65,4050,92,5,assigned,25
 Somerset Berkley,1498.343857493282,4350,93,3,assigned,20
 Nauset,1485.1845615012053,4271,94,4,assigned,18
 Pentucket,1481.3996209876088,4309,95,5,assigned,26

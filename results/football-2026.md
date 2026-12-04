@@ -1,6 +1,6 @@
 # Football - 2026 Season
 
-Generated: 2026-12-03 08:05
+Generated: 2026-12-04 15:15
 
 ## Upcoming Games
 
@@ -20,96 +20,6 @@ Generated: 2026-12-03 08:05
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
 | 2026-11-27 | Bedford | 42 | Burlington | 8 | +10.9 | +34.0 |
-| 2026-11-26 | Oxford | 19 | Millbury/Sutton | 21 | +6.8 | -2.0 |
-| 2026-11-26 | Smith Vocational | 8 | Franklin County Tech | 53 | -5.2 | -45.0 |
-| 2026-11-26 | Cape Cod Tech | 50 | Upper Cape | 6 | +37.9 | +44.0 |
-| 2026-11-26 | Archbishop Williams | 21 | Cardinal Spellman | 0 | +38.4 | +21.0 |
-| 2026-11-26 | North Reading | 10 | Lynnfield | 7 | +4.3 | +3.0 |
-| 2026-11-26 | Saugus | 8 | Peabody | 35 | -40.5 | -27.0 |
-| 2026-11-26 | East Bridgewater | 28 | West Bridgewater | 22 | -23.8 | +6.0 |
-| 2026-11-26 | Salem | 7 | Beverly | 40 | +10.0 | -33.0 |
-| 2026-11-26 | Cohasset | 51 | Hull | 20 | +25.8 | +31.0 |
-| 2026-11-26 | Norton | 21 | Bellingham | 12 | +4.5 | +9.0 |
-| 2026-11-26 | Old Rochester | 27 | Apponequet | 7 | +8.9 | +20.0 |
-| 2026-11-26 | Tyngsborough | 18 | Groton-Dunstable/NM | 13 | +17.4 | +5.0 |
-| 2026-11-26 | Barnstable | 21 | Falmouth | 0 | +28.8 | +21.0 |
-| 2026-11-26 | Hanover | 33 | Norwell | 14 | -27.6 | +19.0 |
-| 2026-11-26 | Marlborough | 17 | Hudson | 36 | -28.8 | -19.0 |
-| 2026-11-26 | Uxbridge | 14 | Northbridge | 36 | -27.8 | -22.0 |
-| 2026-11-26 | Medfield | 21 | Dover-Sherborn | 12 | +22.2 | +9.0 |
-| 2026-11-26 | South Hadley | 45 | Holyoke | 0 | +23.0 | +45.0 |
-| 2026-11-26 | Nipmuc/Hopedale | 18 | Blackstone Valley | 28 | -35.7 | -10.0 |
-| 2026-11-26 | Gardner | 8 | Quabbin | 20 | +20.7 | -12.0 |
-| 2026-11-26 | Pathfinder | 13 | Belchertown | 36 | -12.0 | -23.0 |
-| 2026-11-26 | Ware | 34 | Quaboag | 0 | +35.5 | +34.0 |
-| 2026-11-26 | Tewksbury | 34 | Wilmington | 7 | +46.0 | +27.0 |
-| 2026-11-26 | Blackstone-Millville | 20 | Smithfield (R.I.) | 7 | +16.2 | +13.0 |
-| 2026-11-26 | Sandwich | 23 | Mashpee | 20 | -2.7 | +3.0 |
-| 2026-11-26 | Seekonk | 35 | Dighton-Rehoboth/Bristol Aggie | 24 | -9.2 | +11.0 |
-| 2026-11-26 | Boston Latin | 13 | English High | 19 | -8.5 | -6.0 |
-| 2026-11-26 | Swampscott | 13 | Marblehead | 7 | +30.6 | +6.0 |
-| 2026-11-26 | Southeastern | 20 | South Shore Voc-Tech | 37 | -24.0 | -17.0 |
-| 2026-11-26 | Plymouth North | 13 | Plymouth South | 34 | -6.6 | -21.0 |
-| 2026-11-26 | Weston | 17 | Wayland | 24 | -10.8 | -7.0 |
-| 2026-11-26 | Triton/Ipswich | 13 | Pentucket/G'town | 21 | -10.0 | -8.0 |
-| 2026-11-26 | Dennis-Yarmouth | 17 | Nauset | 14 | +1.5 | +3.0 |
-| 2026-11-26 | Algonquin | 13 | Westborough | 21 | +0.3 | -8.0 |
-| 2026-11-26 | Winchester | 41 | Woburn | 14 | +13.3 | +27.0 |
-| 2026-11-26 | Quincy | 20 | North Quincy | 13 | -13.7 | +7.0 |
-| 2026-11-26 | Chelmsford | 8 | Billerica | 29 | -11.2 | -21.0 |
-| 2026-11-26 | Southbridge | 0 | Bartlett | 40 | -40.9 | -40.0 |
-| 2026-11-26 | Maynard/AMSA | 0 | West Boylston | 26 | -3.6 | -26.0 |
-| 2026-11-26 | Mahar | 33 | Athol | 6 | +14.0 | +27.0 |
-| 2026-11-26 | Millis | 6 | Medway | 40 | -20.3 | -34.0 |
-| 2026-11-26 | Bourne | 6 | Wareham | 38 | -12.7 | -32.0 |
-| 2026-11-26 | Narragansett | 45 | Murdock | 21 | +9.0 | +24.0 |
-| 2026-11-26 | Northeast | 28 | Shawsheen | 49 | -24.5 | -21.0 |
-| 2026-11-26 | Brockton | 22 | Bridgewater-Raynham | 40 | -12.3 | -18.0 |
-| 2026-11-26 | Catholic Memorial | 41 | BC High | 7 | +32.5 | +34.0 |
-| 2026-11-26 | Malden | 26 | Medford | 6 | +18.4 | +20.0 |
-| 2026-11-26 | Blue Hills | 7 | Bristol-Plymouth | 28 | +14.3 | -21.0 |
-| 2026-11-26 | Diman | 41 | Greater New Bedford | 14 | +26.3 | +27.0 |
-| 2026-11-26 | Waltham | 13 | Everett | 20 | -16.4 | -7.0 |
-| 2026-11-26 | Milton | 52 | Braintree | 0 | +46.7 | +52.0 |
-| 2026-11-26 | King Philip | 24 | Franklin | 0 | +25.0 | +24.0 |
-| 2026-11-26 | Walpole | 21 | Weymouth | 7 | +24.5 | +14.0 |
-| 2026-11-26 | Arlington | 40 | Arlington Catholic | 16 | +11.7 | +24.0 |
-| 2026-11-26 | Needham | 30 | Wellesley | 14 | +0.4 | +16.0 |
-| 2026-11-26 | Dracut | 21 | Methuen | 29 | -25.3 | -8.0 |
-| 2026-11-26 | North Andover | 0 | Andover | 35 | -14.2 | -35.0 |
-| 2026-11-26 | Westford | 28 | Acton-Boxborough | 7 | +21.5 | +21.0 |
-| 2026-11-26 | Leominster | 37 | Fitchburg | 0 | +27.1 | +37.0 |
-| 2026-11-26 | Newton South | 7 | Lincoln-Sudbury | 42 | -34.8 | -35.0 |
-| 2026-11-26 | North Attleborough | 35 | Attleboro | 21 | +28.0 | +14.0 |
-| 2026-11-26 | Shrewsbury | 7 | Wachusett | 48 | -13.6 | -41.0 |
-| 2026-11-26 | Central Catholic | 40 | Lawrence | 0 | +39.2 | +40.0 |
-| 2026-11-26 | Natick | 42 | Framingham | 20 | +10.2 | +22.0 |
-| 2026-11-26 | Haverhill | 27 | Lowell | 22 | +19.1 | +5.0 |
-| 2026-11-26 | Newton North | 30 | Brookline | 0 | +30.5 | +30.0 |
-| 2026-11-26 | Shepherd Hill | 28 | Tantasqua | 22 | -0.5 | +6.0 |
-| 2026-11-26 | Somerset Berkley | 0 | Joseph Case | 41 | -30.9 | -41.0 |
-| 2026-11-26 | Newburyport | 18 | Amesbury | 30 | -26.9 | -12.0 |
-| 2026-11-26 | Winthrop | 20 | Revere | 7 | +14.9 | +13.0 |
-| 2026-11-26 | Middleborough | 36 | Carver | 7 | +21.0 | +29.0 |
-| 2026-11-26 | Clinton | 0 | Nashoba | 28 | -6.2 | -28.0 |
-| 2026-11-26 | Hopkinton | 8 | Ashland | 14 | -29.5 | -6.0 |
-| 2026-11-26 | Auburn | 0 | Grafton | 35 | +0.7 | -35.0 |
-| 2026-11-26 | Holliston | 12 | Westwood | 42 | -9.9 | -30.0 |
-| 2026-11-26 | Melrose | 49 | Wakefield | 6 | +25.7 | +43.0 |
-| 2026-11-26 | Abington | 30 | Whitman-Hanson | 12 | +39.8 | +18.0 |
-| 2026-11-26 | Northampton | 20 | Easthampton | 56 | -21.5 | -36.0 |
-| 2026-11-26 | Pembroke | 8 | Silver Lake | 12 | -14.8 | -4.0 |
-| 2026-11-26 | Agawam | 14 | West Springfield | 38 | +1.2 | -24.0 |
-| 2026-11-26 | Longmeadow | 7 | East Longmeadow | 24 | -2.3 | -17.0 |
-| 2026-11-26 | Foxborough | 14 | Mansfield | 24 | -8.9 | -10.0 |
-| 2026-11-26 | Oliver Ames | 28 | Norwood | 29 | -2.5 | -1.0 |
-| 2026-11-26 | Fairhaven | 28 | Dartmouth | 7 | +24.9 | +21.0 |
-| 2026-11-26 | Scituate | 35 | Hingham | 21 | +27.3 | +14.0 |
-| 2026-11-26 | Reading | 35 | Stoneham | 16 | +21.6 | +19.0 |
-| 2026-11-26 | Doherty | 34 | Burncoat | 22 | +15.3 | +12.0 |
-| 2026-11-26 | Marshfield | 37 | Duxbury | 20 | +8.8 | +17.0 |
-| 2026-11-26 | Lynn English | 20 | Lynn Classical | 7 | +1.7 | +13.0 |
-| 2026-11-26 | Gloucester | 7 | Danvers | 0 | -2.2 | +7.0 |
 
 ## Current Elo Ratings
 
