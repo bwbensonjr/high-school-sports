@@ -1,13 +1,11 @@
 # Football - 2026 Season
 
-Generated: 2026-12-04 15:15
+Generated: 2026-12-05 15:53
 
 ## Upcoming Games
 
 | Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
 |------|------|-----------|-----------|------------|------------------|
-| 2026-12-04 | 7:00 P.M. | Rockland | Amesbury | 14.6% | -17.6 |
-| 2026-12-04 | 7:00 P.M. | Lee | Nashoba Valley Tech | 66.3% | +6.7 |
 | 2026-12-05 | 11:30 A.M. | St. John’s Prep | St. John’s (Shrewsbury) | 73.8% | +10.3 |
 | 2026-12-05 | 3:00 P.M. | Mansfield | Marshfield | 60.3% | +4.2 |
 | 2026-12-05 | 11:00 A.M. | Shawsheen | Foxborough | 81.2% | +14.5 |
@@ -17,9 +15,8 @@ Generated: 2026-12-04 15:15
 
 ## Recent Games
 
-| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
-|------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-11-27 | Bedford | 42 | Burlington | 8 | +10.9 | +34.0 |
+*No games in the last 7 days*
+
 
 ## Current Elo Ratings
 
