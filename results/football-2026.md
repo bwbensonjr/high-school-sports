@@ -1,15 +1,11 @@
 # Football - 2026 Season
 
-Generated: 2026-12-05 15:53
+Generated: 2026-12-06 15:55
 
 ## Upcoming Games
 
 | Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
 |------|------|-----------|-----------|------------|------------------|
-| 2026-12-05 | 11:30 A.M. | St. John’s Prep | St. John’s (Shrewsbury) | 73.8% | +10.3 |
-| 2026-12-05 | 3:00 P.M. | Mansfield | Marshfield | 60.3% | +4.2 |
-| 2026-12-05 | 11:00 A.M. | Shawsheen | Foxborough | 81.2% | +14.5 |
-| 2026-12-05 | 3:00 P.M. | Norwell | Abington | 53.7% | +1.5 |
 | 2026-12-06 | 11:30 A.M. | Catholic Memorial | Billerica | 49.6% | -0.2 |
 | 2026-12-06 | 3:00 P.M. | Tewksbury | Walpole | 72.0% | +9.4 |
 
@@ -37,46 +33,46 @@ Generated: 2026-12-05 15:53
 | 13 | Catholic Memorial | 2050.1 |
 | 14 | Tabor | 2034.5 |
 | 15 | King Philip | 1985.0 |
-| 16 | Nashoba Valley Tech | 1982.0 |
-| 17 | Walpole | 1981.6 |
-| 18 | Foxborough | 1958.7 |
-| 19 | Norwell | 1947.7 |
-| 20 | Wachusett | 1947.3 |
-| 21 | Williston Northampton | 1934.3 |
-| 22 | Bridgewater-Raynham | 1925.2 |
-| 23 | Abington | 1921.7 |
-| 24 | Xaverian | 1921.2 |
-| 25 | Duxbury | 1918.9 |
-| 26 | Swampscott | 1903.0 |
-| 27 | Watertown | 1901.5 |
-| 28 | Old Rochester | 1898.2 |
-| 29 | Barnstable | 1897.5 |
-| 30 | Gloucester | 1896.1 |
-| 31 | Brunswick | 1894.4 |
-| 32 | Melrose | 1893.5 |
-| 33 | Norton | 1891.5 |
-| 34 | BB&N | 1890.8 |
-| 35 | Lawrence Academy | 1884.2 |
-| 36 | Cohasset | 1881.3 |
-| 37 | Choate | 1871.4 |
-| 38 | Northbridge | 1869.6 |
-| 39 | Milton | 1869.2 |
-| 40 | Lynn Tech | 1865.1 |
-| 41 | North Reading | 1860.3 |
-| 42 | Reading | 1852.3 |
-| 43 | Fairhaven | 1839.7 |
-| 44 | Central Catholic | 1837.5 |
-| 45 | Milford | 1837.1 |
-| 46 | Shepherd Hill | 1834.2 |
-| 47 | Blackstone Valley | 1831.4 |
-| 48 | Andover | 1831.4 |
-| 49 | North Attleborough | 1828.6 |
-| 50 | Danvers | 1821.2 |
-| 51 | Milton Academy | 1820.6 |
-| 52 | Westford | 1819.9 |
-| 53 | New Bedford | 1817.6 |
-| 54 | Cape Cod Tech | 1809.9 |
-| 55 | Worcester South | 1796.6 |
+| 16 | Walpole | 1981.6 |
+| 17 | Foxborough | 1958.7 |
+| 18 | Norwell | 1947.7 |
+| 19 | Wachusett | 1947.3 |
+| 20 | Williston Northampton | 1934.3 |
+| 21 | Bridgewater-Raynham | 1925.2 |
+| 22 | Abington | 1921.7 |
+| 23 | Xaverian | 1921.2 |
+| 24 | Duxbury | 1918.9 |
+| 25 | Swampscott | 1903.0 |
+| 26 | Watertown | 1901.5 |
+| 27 | Old Rochester | 1898.2 |
+| 28 | Barnstable | 1897.5 |
+| 29 | Gloucester | 1896.1 |
+| 30 | Brunswick | 1894.4 |
+| 31 | Melrose | 1893.5 |
+| 32 | Norton | 1891.5 |
+| 33 | BB&N | 1890.8 |
+| 34 | Lawrence Academy | 1884.2 |
+| 35 | Cohasset | 1881.3 |
+| 36 | Choate | 1871.4 |
+| 37 | Northbridge | 1869.6 |
+| 38 | Milton | 1869.2 |
+| 39 | Lynn Tech | 1865.1 |
+| 40 | North Reading | 1860.3 |
+| 41 | Reading | 1852.3 |
+| 42 | Fairhaven | 1839.7 |
+| 43 | Central Catholic | 1837.5 |
+| 44 | Milford | 1837.1 |
+| 45 | Shepherd Hill | 1834.2 |
+| 46 | Blackstone Valley | 1831.4 |
+| 47 | Andover | 1831.4 |
+| 48 | North Attleborough | 1828.6 |
+| 49 | Danvers | 1821.2 |
+| 50 | Milton Academy | 1820.6 |
+| 51 | Westford | 1819.9 |
+| 52 | New Bedford | 1817.6 |
+| 53 | Cape Cod Tech | 1809.9 |
+| 54 | Worcester South | 1796.6 |
+| 55 | Nashoba Valley Tech | 1791.7 |
 | 56 | Greenwich CD (Conn.) | 1784.9 |
 | 57 | Hanover | 1779.9 |
 | 58 | La Salle (R.I.) | 1775.6 |
@@ -283,84 +279,84 @@ Generated: 2026-12-05 15:53
 | 259 | St. John Paul II | 1387.5 |
 | 260 | Stoughton | 1384.5 |
 | 261 | Cathedral | 1383.4 |
-| 262 | Concord-Carlisle | 1382.0 |
-| 263 | Marblehead | 1380.1 |
-| 264 | Clinton | 1378.3 |
-| 265 | Whittier | 1375.9 |
-| 266 | Burncoat | 1374.2 |
-| 267 | Quabbin | 1370.9 |
-| 268 | Pembroke | 1369.7 |
-| 269 | Concord (N.H.) | 1360.4 |
-| 270 | Wilmington | 1359.2 |
-| 271 | Trinity-Pawling | 1358.4 |
-| 272 | Ipswich | 1357.3 |
-| 273 | Plymouth North | 1356.7 |
-| 274 | Needham | 1356.6 |
-| 275 | Smith Vocational | 1354.9 |
-| 276 | Seekonk | 1354.9 |
-| 277 | Hamilton-Wenham | 1352.3 |
-| 278 | Belmont Hill | 1344.3 |
-| 279 | Attleboro | 1342.8 |
-| 280 | East Boston | 1341.2 |
-| 281 | Burlington | 1340.6 |
-| 282 | Uxbridge | 1337.9 |
-| 283 | Cumberland (R.I.) | 1331.2 |
-| 284 | New Hampton | 1329.0 |
-| 285 | Hope (R.I.) | 1327.8 |
-| 286 | Dighton-Rehoboth/Bristol Aggie | 1327.7 |
-| 287 | Holliston | 1326.2 |
-| 288 | Hoosac Valley | 1325.5 |
-| 289 | Lowell | 1323.7 |
-| 290 | Cambridge | 1322.1 |
-| 291 | Waltham | 1321.8 |
-| 292 | Ayer Shirley | 1319.8 |
-| 293 | St. George’s | 1316.0 |
-| 294 | Groton-Dunstable | 1312.1 |
-| 295 | Nantucket | 1307.9 |
-| 296 | Drury | 1305.6 |
-| 297 | East Bridgewater | 1304.8 |
-| 298 | Sutton | 1302.3 |
-| 299 | Dover-Sherborn | 1300.0 |
-| 300 | Carver | 1295.7 |
-| 301 | Lynn Classical | 1293.8 |
-| 302 | Lunenburg | 1291.5 |
-| 303 | Phillips Andover | 1288.3 |
-| 304 | St. Luke’s | 1287.8 |
-| 305 | Wareham | 1283.6 |
-| 306 | Pittsfield | 1281.4 |
-| 307 | Holyoke | 1279.8 |
-| 308 | Tri-County | 1279.1 |
-| 309 | Assabet | 1277.7 |
-| 310 | Algonquin | 1271.0 |
-| 311 | Capital Prep Harbor (Conn.) | 1265.2 |
-| 312 | McCann Tech | 1263.0 |
-| 313 | Salem | 1262.8 |
-| 314 | Hotchkiss | 1262.4 |
-| 315 | Chicopee Comprehensive | 1258.4 |
-| 316 | Littleton | 1258.1 |
-| 317 | Greenfield | 1250.8 |
-| 318 | Maynard/AMSA | 1248.3 |
-| 319 | Sharon | 1247.7 |
-| 320 | St. Paul | 1247.6 |
-| 321 | Arlington Catholic | 1247.3 |
-| 322 | Salisbury (Conn.) | 1245.7 |
-| 323 | Latin Academy | 1242.8 |
-| 324 | Roxbury Prep | 1242.1 |
-| 325 | Whitman-Hanson | 1241.8 |
-| 326 | Malden | 1238.9 |
-| 327 | Fitchburg | 1238.1 |
-| 328 | Northampton | 1232.9 |
-| 329 | Old Colony | 1232.7 |
-| 330 | Weston | 1229.2 |
-| 331 | Dedham | 1228.1 |
-| 332 | Agawam | 1217.6 |
-| 333 | Boston Latin | 1216.1 |
-| 334 | Wellesley | 1209.1 |
-| 335 | Atlantis | 1208.1 |
-| 336 | Murdock | 1199.6 |
-| 337 | Chicopee Comp | 1193.8 |
-| 338 | Manchester Essex | 1193.0 |
-| 339 | Monty Tech | 1192.5 |
+| 262 | Monty Tech | 1382.8 |
+| 263 | Concord-Carlisle | 1382.0 |
+| 264 | Marblehead | 1380.1 |
+| 265 | Clinton | 1378.3 |
+| 266 | Whittier | 1375.9 |
+| 267 | Burncoat | 1374.2 |
+| 268 | Quabbin | 1370.9 |
+| 269 | Pembroke | 1369.7 |
+| 270 | Concord (N.H.) | 1360.4 |
+| 271 | Wilmington | 1359.2 |
+| 272 | Trinity-Pawling | 1358.4 |
+| 273 | Ipswich | 1357.3 |
+| 274 | Plymouth North | 1356.7 |
+| 275 | Needham | 1356.6 |
+| 276 | Smith Vocational | 1354.9 |
+| 277 | Seekonk | 1354.9 |
+| 278 | Hamilton-Wenham | 1352.3 |
+| 279 | Belmont Hill | 1344.3 |
+| 280 | Attleboro | 1342.8 |
+| 281 | East Boston | 1341.2 |
+| 282 | Burlington | 1340.6 |
+| 283 | Uxbridge | 1337.9 |
+| 284 | Cumberland (R.I.) | 1331.2 |
+| 285 | New Hampton | 1329.0 |
+| 286 | Hope (R.I.) | 1327.8 |
+| 287 | Dighton-Rehoboth/Bristol Aggie | 1327.7 |
+| 288 | Holliston | 1326.2 |
+| 289 | Hoosac Valley | 1325.5 |
+| 290 | Lowell | 1323.7 |
+| 291 | Cambridge | 1322.1 |
+| 292 | Waltham | 1321.8 |
+| 293 | Ayer Shirley | 1319.8 |
+| 294 | St. George’s | 1316.0 |
+| 295 | Groton-Dunstable | 1312.1 |
+| 296 | Nantucket | 1307.9 |
+| 297 | Drury | 1305.6 |
+| 298 | East Bridgewater | 1304.8 |
+| 299 | Sutton | 1302.3 |
+| 300 | Dover-Sherborn | 1300.0 |
+| 301 | Carver | 1295.7 |
+| 302 | Lynn Classical | 1293.8 |
+| 303 | Lunenburg | 1291.5 |
+| 304 | Phillips Andover | 1288.3 |
+| 305 | St. Luke’s | 1287.8 |
+| 306 | Wareham | 1283.6 |
+| 307 | Pittsfield | 1281.4 |
+| 308 | Holyoke | 1279.8 |
+| 309 | Tri-County | 1279.1 |
+| 310 | Assabet | 1277.7 |
+| 311 | Algonquin | 1271.0 |
+| 312 | Capital Prep Harbor (Conn.) | 1265.2 |
+| 313 | McCann Tech | 1263.0 |
+| 314 | Salem | 1262.8 |
+| 315 | Hotchkiss | 1262.4 |
+| 316 | Chicopee Comprehensive | 1258.4 |
+| 317 | Littleton | 1258.1 |
+| 318 | Greenfield | 1250.8 |
+| 319 | Maynard/AMSA | 1248.3 |
+| 320 | Sharon | 1247.7 |
+| 321 | St. Paul | 1247.6 |
+| 322 | Arlington Catholic | 1247.3 |
+| 323 | Salisbury (Conn.) | 1245.7 |
+| 324 | Latin Academy | 1242.8 |
+| 325 | Roxbury Prep | 1242.1 |
+| 326 | Whitman-Hanson | 1241.8 |
+| 327 | Malden | 1238.9 |
+| 328 | Fitchburg | 1238.1 |
+| 329 | Northampton | 1232.9 |
+| 330 | Old Colony | 1232.7 |
+| 331 | Weston | 1229.2 |
+| 332 | Dedham | 1228.1 |
+| 333 | Agawam | 1217.6 |
+| 334 | Boston Latin | 1216.1 |
+| 335 | Wellesley | 1209.1 |
+| 336 | Atlantis | 1208.1 |
+| 337 | Murdock | 1199.6 |
+| 338 | Chicopee Comp | 1193.8 |
+| 339 | Manchester Essex | 1193.0 |
 | 340 | Putnam | 1186.9 |
 | 341 | Dracut | 1182.9 |
 | 342 | Somerset Berkley | 1182.2 |
@@ -416,11 +412,11 @@ Generated: 2026-12-05 15:53
 | 1 | St. John’s Prep | 2295.0 | 1 |
 | 2 | St. John’s (Shrewsbury) | 2114.7 | 6 |
 | 3 | Springfield Central | 2050.4 | 12 |
-| 4 | Wachusett | 1947.3 | 20 |
-| 5 | Xaverian | 1921.2 | 24 |
-| 6 | Central Catholic | 1837.5 | 44 |
-| 7 | Andover | 1831.4 | 48 |
-| 8 | New Bedford | 1817.6 | 53 |
+| 4 | Wachusett | 1947.3 | 19 |
+| 5 | Xaverian | 1921.2 | 23 |
+| 6 | Central Catholic | 1837.5 | 43 |
+| 7 | Andover | 1831.4 | 47 |
+| 8 | New Bedford | 1817.6 | 52 |
 | 9 | Leominster | 1716.6 | 85 |
 | 10 | Natick | 1696.2 | 92 |
 | 11 | Everett | 1672.9 | 102 |
@@ -437,9 +433,9 @@ Generated: 2026-12-05 15:53
 | 22 | Taunton | 1444.7 | 222 |
 | 23 | Framingham | 1444.0 | 224 |
 | 24 | Acton-Boxborough | 1429.5 | 237 |
-| 25 | Needham | 1356.6 | 274 |
-| 26 | Attleboro | 1342.8 | 279 |
-| 27 | Lowell | 1323.7 | 289 |
+| 25 | Needham | 1356.6 | 275 |
+| 26 | Attleboro | 1342.8 | 280 |
+| 27 | Lowell | 1323.7 | 290 |
 | 28 | Lawrence | 1166.1 | 348 |
 | 29 | Belmont | 1155.4 | 350 |
 | 30 | Brookline | 1077.8 | 359 |
@@ -453,8 +449,8 @@ Generated: 2026-12-05 15:53
 |---------------|------|------------|--------------|
 | 1 | Billerica | 2053.2 | 10 |
 | 2 | Catholic Memorial | 2050.1 | 13 |
-| 3 | Bridgewater-Raynham | 1925.2 | 22 |
-| 4 | Westford | 1819.9 | 52 |
+| 3 | Bridgewater-Raynham | 1925.2 | 21 |
+| 4 | Westford | 1819.9 | 51 |
 | 5 | Winchester | 1774.7 | 59 |
 | 6 | Peabody | 1768.0 | 61 |
 | 7 | Chelmsford | 1741.2 | 73 |
@@ -466,12 +462,12 @@ Generated: 2026-12-05 15:53
 | 13 | North Andover | 1474.9 | 198 |
 | 14 | Westborough | 1424.4 | 242 |
 | 15 | Beverly | 1423.6 | 243 |
-| 16 | Concord-Carlisle | 1382.0 | 262 |
-| 17 | Plymouth North | 1356.7 | 273 |
-| 18 | Cambridge | 1322.1 | 290 |
-| 19 | Waltham | 1321.8 | 291 |
-| 20 | Algonquin | 1271.0 | 310 |
-| 21 | Wellesley | 1209.1 | 334 |
+| 16 | Concord-Carlisle | 1382.0 | 263 |
+| 17 | Plymouth North | 1356.7 | 274 |
+| 18 | Cambridge | 1322.1 | 291 |
+| 19 | Waltham | 1321.8 | 292 |
+| 20 | Algonquin | 1271.0 | 311 |
+| 21 | Wellesley | 1209.1 | 335 |
 | 22 | Hopkinton | 1038.1 | 365 |
 
 ### Division 3
@@ -481,12 +477,12 @@ Generated: 2026-12-05 15:53
 | 1 | Mansfield | 2222.2 | 2 |
 | 2 | Marshfield | 2149.4 | 4 |
 | 3 | King Philip | 1985.0 | 15 |
-| 4 | Barnstable | 1897.5 | 29 |
-| 5 | Melrose | 1893.5 | 32 |
-| 6 | Milton | 1869.2 | 39 |
-| 7 | Reading | 1852.3 | 42 |
-| 8 | Milford | 1837.1 | 45 |
-| 9 | North Attleborough | 1828.6 | 49 |
+| 4 | Barnstable | 1897.5 | 28 |
+| 5 | Melrose | 1893.5 | 31 |
+| 6 | Milton | 1869.2 | 38 |
+| 7 | Reading | 1852.3 | 41 |
+| 8 | Milford | 1837.1 | 44 |
+| 9 | North Attleborough | 1828.6 | 48 |
 | 10 | Somerville | 1741.9 | 72 |
 | 11 | Masconomet | 1712.6 | 88 |
 | 12 | Silver Lake | 1688.1 | 96 |
@@ -501,14 +497,14 @@ Generated: 2026-12-05 15:53
 | 21 | Oliver Ames | 1431.8 | 234 |
 | 22 | West Springfield | 1427.9 | 239 |
 | 23 | Stoughton | 1384.5 | 260 |
-| 24 | Lynn Classical | 1293.8 | 301 |
-| 25 | Chicopee Comprehensive | 1258.4 | 315 |
-| 26 | Sharon | 1247.7 | 319 |
-| 27 | Whitman-Hanson | 1241.8 | 325 |
-| 28 | Malden | 1238.9 | 326 |
-| 29 | Agawam | 1217.6 | 332 |
-| 30 | Boston Latin | 1216.1 | 333 |
-| 31 | Chicopee Comp | 1193.8 | 337 |
+| 24 | Lynn Classical | 1293.8 | 302 |
+| 25 | Chicopee Comprehensive | 1258.4 | 316 |
+| 26 | Sharon | 1247.7 | 320 |
+| 27 | Whitman-Hanson | 1241.8 | 326 |
+| 28 | Malden | 1238.9 | 327 |
+| 29 | Agawam | 1217.6 | 333 |
+| 30 | Boston Latin | 1216.1 | 334 |
+| 31 | Chicopee Comp | 1193.8 | 338 |
 
 ### Division 4
 
@@ -516,11 +512,11 @@ Generated: 2026-12-05 15:53
 |---------------|------|------------|--------------|
 | 1 | Tewksbury | 2145.7 | 5 |
 | 2 | Scituate | 2083.8 | 8 |
-| 3 | Walpole | 1981.6 | 17 |
-| 4 | Duxbury | 1918.9 | 25 |
-| 5 | Shepherd Hill | 1834.2 | 46 |
-| 6 | Danvers | 1821.2 | 50 |
-| 7 | Worcester South | 1796.6 | 55 |
+| 3 | Walpole | 1981.6 | 16 |
+| 4 | Duxbury | 1918.9 | 24 |
+| 5 | Shepherd Hill | 1834.2 | 45 |
+| 6 | Danvers | 1821.2 | 49 |
+| 7 | Worcester South | 1796.6 | 54 |
 | 8 | Tantasqua | 1748.0 | 68 |
 | 9 | Canton | 1741.0 | 74 |
 | 10 | Grafton | 1738.6 | 75 |
@@ -541,12 +537,12 @@ Generated: 2026-12-05 15:53
 | 25 | Wakefield | 1435.4 | 231 |
 | 26 | Dartmouth | 1399.0 | 252 |
 | 27 | Amherst-Pelham | 1390.2 | 256 |
-| 28 | Marblehead | 1380.1 | 263 |
-| 29 | Whittier | 1375.9 | 265 |
-| 30 | Burlington | 1340.6 | 281 |
-| 31 | Holliston | 1326.2 | 287 |
-| 32 | Fitchburg | 1238.1 | 327 |
-| 33 | Northampton | 1232.9 | 328 |
+| 28 | Marblehead | 1380.1 | 264 |
+| 29 | Whittier | 1375.9 | 266 |
+| 30 | Burlington | 1340.6 | 282 |
+| 31 | Holliston | 1326.2 | 288 |
+| 32 | Fitchburg | 1238.1 | 328 |
+| 33 | Northampton | 1232.9 | 329 |
 | 34 | Somerset Berkley | 1182.2 | 342 |
 | 35 | Greater New Bedford | 1170.7 | 346 |
 | 36 | Southeastern | 1086.9 | 357 |
@@ -557,13 +553,13 @@ Generated: 2026-12-05 15:53
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Shawsheen | 2212.5 | 3 |
-| 2 | Foxborough | 1958.7 | 18 |
-| 3 | Swampscott | 1903.0 | 26 |
-| 4 | Watertown | 1901.5 | 27 |
-| 5 | Gloucester | 1896.1 | 30 |
-| 6 | Norton | 1891.5 | 33 |
-| 7 | North Reading | 1860.3 | 41 |
-| 8 | Blackstone Valley | 1831.4 | 47 |
+| 2 | Foxborough | 1958.7 | 17 |
+| 3 | Swampscott | 1903.0 | 25 |
+| 4 | Watertown | 1901.5 | 26 |
+| 5 | Gloucester | 1896.1 | 29 |
+| 6 | Norton | 1891.5 | 32 |
+| 7 | North Reading | 1860.3 | 40 |
+| 8 | Blackstone Valley | 1831.4 | 46 |
 | 9 | Hanover | 1779.9 | 57 |
 | 10 | Greater Lawrence | 1767.7 | 62 |
 | 11 | Archbishop Williams | 1759.5 | 65 |
@@ -581,15 +577,15 @@ Generated: 2026-12-05 15:53
 | 23 | North Middlesex | 1433.2 | 232 |
 | 24 | Groton-Dunstable/NM | 1401.4 | 251 |
 | 25 | Falmouth | 1397.8 | 253 |
-| 26 | Pembroke | 1369.7 | 268 |
-| 27 | Dighton-Rehoboth/Bristol Aggie | 1327.7 | 286 |
-| 28 | Groton-Dunstable | 1312.1 | 294 |
-| 29 | Dover-Sherborn | 1300.0 | 299 |
-| 30 | Holyoke | 1279.8 | 307 |
-| 31 | Salem | 1262.8 | 313 |
-| 32 | Weston | 1229.2 | 330 |
-| 33 | Dedham | 1228.1 | 331 |
-| 34 | Monty Tech | 1192.5 | 339 |
+| 26 | Monty Tech | 1382.8 | 262 |
+| 27 | Pembroke | 1369.7 | 269 |
+| 28 | Dighton-Rehoboth/Bristol Aggie | 1327.7 | 287 |
+| 29 | Groton-Dunstable | 1312.1 | 295 |
+| 30 | Dover-Sherborn | 1300.0 | 300 |
+| 31 | Holyoke | 1279.8 | 308 |
+| 32 | Salem | 1262.8 | 314 |
+| 33 | Weston | 1229.2 | 331 |
+| 34 | Dedham | 1228.1 | 332 |
 | 35 | Dracut | 1182.9 | 341 |
 | 36 | Saugus | 1029.9 | 367 |
 | 37 | Chicopee | 1026.8 | 369 |
@@ -601,10 +597,10 @@ Generated: 2026-12-05 15:53
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Hudson | 2052.2 | 11 |
-| 2 | Norwell | 1947.7 | 19 |
-| 3 | Abington | 1921.7 | 23 |
-| 4 | Old Rochester | 1898.2 | 28 |
-| 5 | Fairhaven | 1839.7 | 43 |
+| 2 | Norwell | 1947.7 | 18 |
+| 3 | Abington | 1921.7 | 22 |
+| 4 | Old Rochester | 1898.2 | 27 |
+| 5 | Fairhaven | 1839.7 | 42 |
 | 6 | Joseph Case | 1764.5 | 64 |
 | 7 | Lynnfield | 1743.9 | 70 |
 | 8 | Winthrop | 1738.3 | 76 |
@@ -622,15 +618,15 @@ Generated: 2026-12-05 15:53
 | 20 | Triton | 1458.8 | 212 |
 | 21 | Medway | 1452.4 | 216 |
 | 22 | Triton/Ipswich | 1390.0 | 257 |
-| 23 | Quabbin | 1370.9 | 267 |
-| 24 | Wilmington | 1359.2 | 270 |
-| 25 | Nantucket | 1307.9 | 295 |
-| 26 | East Bridgewater | 1304.8 | 297 |
-| 27 | Pittsfield | 1281.4 | 306 |
-| 28 | Tri-County | 1279.1 | 308 |
-| 29 | Assabet | 1277.7 | 309 |
-| 30 | Maynard/AMSA | 1248.3 | 318 |
-| 31 | Arlington Catholic | 1247.3 | 321 |
+| 23 | Quabbin | 1370.9 | 268 |
+| 24 | Wilmington | 1359.2 | 271 |
+| 25 | Nantucket | 1307.9 | 296 |
+| 26 | East Bridgewater | 1304.8 | 298 |
+| 27 | Pittsfield | 1281.4 | 307 |
+| 28 | Tri-County | 1279.1 | 309 |
+| 29 | Assabet | 1277.7 | 310 |
+| 30 | Maynard/AMSA | 1248.3 | 319 |
+| 31 | Arlington Catholic | 1247.3 | 322 |
 | 32 | Putnam | 1186.9 | 340 |
 | 33 | Nipmuc/Hopedale | 1176.9 | 343 |
 | 34 | Monomoy/JP II | 1176.8 | 344 |
@@ -642,8 +638,8 @@ Generated: 2026-12-05 15:53
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Amesbury | 2054.2 | 9 |
-| 2 | Cohasset | 1881.3 | 36 |
-| 3 | Northbridge | 1869.6 | 38 |
+| 2 | Cohasset | 1881.3 | 35 |
+| 3 | Northbridge | 1869.6 | 37 |
 | 4 | St. Bernard's | 1755.7 | 66 |
 | 5 | Wahconah | 1755.1 | 67 |
 | 6 | Rockland | 1747.1 | 69 |
@@ -660,20 +656,20 @@ Generated: 2026-12-05 15:53
 | 17 | Mashpee | 1446.0 | 221 |
 | 18 | Taconic | 1440.5 | 227 |
 | 19 | Gardner | 1436.4 | 230 |
-| 20 | Clinton | 1378.3 | 264 |
-| 21 | Burncoat | 1374.2 | 266 |
-| 22 | Ipswich | 1357.3 | 272 |
-| 23 | Seekonk | 1354.9 | 276 |
-| 24 | Hamilton-Wenham | 1352.3 | 277 |
-| 25 | East Boston | 1341.2 | 280 |
-| 26 | Uxbridge | 1337.9 | 282 |
-| 27 | Sutton | 1302.3 | 298 |
-| 28 | Carver | 1295.7 | 300 |
-| 29 | Lunenburg | 1291.5 | 302 |
-| 30 | Littleton | 1258.1 | 316 |
-| 31 | St. Paul | 1247.6 | 320 |
-| 32 | Latin Academy | 1242.8 | 323 |
-| 33 | Manchester Essex | 1193.0 | 338 |
+| 20 | Clinton | 1378.3 | 265 |
+| 21 | Burncoat | 1374.2 | 267 |
+| 22 | Ipswich | 1357.3 | 273 |
+| 23 | Seekonk | 1354.9 | 277 |
+| 24 | Hamilton-Wenham | 1352.3 | 278 |
+| 25 | East Boston | 1341.2 | 281 |
+| 26 | Uxbridge | 1337.9 | 283 |
+| 27 | Sutton | 1302.3 | 299 |
+| 28 | Carver | 1295.7 | 301 |
+| 29 | Lunenburg | 1291.5 | 303 |
+| 30 | Littleton | 1258.1 | 317 |
+| 31 | St. Paul | 1247.6 | 321 |
+| 32 | Latin Academy | 1242.8 | 324 |
+| 33 | Manchester Essex | 1193.0 | 339 |
 | 34 | Monument Mtn. | 1168.3 | 347 |
 | 35 | O'Bryant | 1125.5 | 353 |
 | 36 | Lowell Catholic | 1092.3 | 356 |
@@ -684,9 +680,9 @@ Generated: 2026-12-05 15:53
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Lee | 2099.6 | 7 |
-| 2 | Nashoba Valley Tech | 1982.0 | 16 |
-| 3 | Lynn Tech | 1865.1 | 40 |
-| 4 | Cape Cod Tech | 1809.9 | 54 |
+| 2 | Lynn Tech | 1865.1 | 39 |
+| 3 | Cape Cod Tech | 1809.9 | 53 |
+| 4 | Nashoba Valley Tech | 1791.7 | 55 |
 | 5 | Randolph | 1774.0 | 60 |
 | 6 | Blackstone-Millville | 1720.3 | 82 |
 | 7 | Keefe Tech | 1682.2 | 98 |
@@ -710,17 +706,17 @@ Generated: 2026-12-05 15:53
 | 25 | Pathfinder | 1387.5 | 258 |
 | 26 | St. John Paul II | 1387.5 | 259 |
 | 27 | Cathedral | 1383.4 | 261 |
-| 28 | Smith Vocational | 1354.9 | 275 |
-| 29 | Hoosac Valley | 1325.5 | 288 |
-| 30 | Ayer Shirley | 1319.8 | 292 |
-| 31 | Drury | 1305.6 | 296 |
-| 32 | Wareham | 1283.6 | 305 |
-| 33 | McCann Tech | 1263.0 | 312 |
-| 34 | Greenfield | 1250.8 | 317 |
-| 35 | Roxbury Prep | 1242.1 | 324 |
-| 36 | Old Colony | 1232.7 | 329 |
-| 37 | Atlantis | 1208.1 | 335 |
-| 38 | Murdock | 1199.6 | 336 |
+| 28 | Smith Vocational | 1354.9 | 276 |
+| 29 | Hoosac Valley | 1325.5 | 289 |
+| 30 | Ayer Shirley | 1319.8 | 293 |
+| 31 | Drury | 1305.6 | 297 |
+| 32 | Wareham | 1283.6 | 306 |
+| 33 | McCann Tech | 1263.0 | 313 |
+| 34 | Greenfield | 1250.8 | 318 |
+| 35 | Roxbury Prep | 1242.1 | 325 |
+| 36 | Old Colony | 1232.7 | 330 |
+| 37 | Atlantis | 1208.1 | 336 |
+| 38 | Murdock | 1199.6 | 337 |
 | 39 | Upper Cape | 1158.8 | 349 |
 | 40 | Brighton | 1133.7 | 351 |
 | 41 | Athol | 1126.2 | 352 |
@@ -741,12 +737,12 @@ Non-MIAA opponents and teams without a known division.
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
 | Tabor | 2034.5 | 14 | non-member |
-| Williston Northampton | 1934.3 | 21 | non-member |
-| Brunswick | 1894.4 | 31 | non-member |
-| BB&N | 1890.8 | 34 | non-member |
-| Lawrence Academy | 1884.2 | 35 | non-member |
-| Choate | 1871.4 | 37 | non-member |
-| Milton Academy | 1820.6 | 51 | non-member |
+| Williston Northampton | 1934.3 | 20 | non-member |
+| Brunswick | 1894.4 | 30 | non-member |
+| BB&N | 1890.8 | 33 | non-member |
+| Lawrence Academy | 1884.2 | 34 | non-member |
+| Choate | 1871.4 | 36 | non-member |
+| Milton Academy | 1820.6 | 50 | non-member |
 | Greenwich CD (Conn.) | 1784.9 | 56 | non-member |
 | La Salle (R.I.) | 1775.6 | 58 | non-member |
 | Dexter Southfield | 1767.5 | 63 | non-member |
@@ -819,18 +815,18 @@ Non-MIAA opponents and teams without a known division.
 | Middetown (R.I.) | 1403.2 | 249 | non-member |
 | Hebron (Maine) | 1403.0 | 250 | non-member |
 | Windham (N.H.) | 1395.9 | 254 | non-member |
-| Concord (N.H.) | 1360.4 | 269 | non-member |
-| Trinity-Pawling | 1358.4 | 271 | non-member |
-| Belmont Hill | 1344.3 | 278 | non-member |
-| Cumberland (R.I.) | 1331.2 | 283 | non-member |
-| New Hampton | 1329.0 | 284 | non-member |
-| Hope (R.I.) | 1327.8 | 285 | non-member |
-| St. George’s | 1316.0 | 293 | non-member |
-| Phillips Andover | 1288.3 | 303 | non-member |
-| St. Luke’s | 1287.8 | 304 | non-member |
-| Capital Prep Harbor (Conn.) | 1265.2 | 311 | non-member |
-| Hotchkiss | 1262.4 | 314 | non-member |
-| Salisbury (Conn.) | 1245.7 | 322 | non-member |
+| Concord (N.H.) | 1360.4 | 270 | non-member |
+| Trinity-Pawling | 1358.4 | 272 | non-member |
+| Belmont Hill | 1344.3 | 279 | non-member |
+| Cumberland (R.I.) | 1331.2 | 284 | non-member |
+| New Hampton | 1329.0 | 285 | non-member |
+| Hope (R.I.) | 1327.8 | 286 | non-member |
+| St. George’s | 1316.0 | 294 | non-member |
+| Phillips Andover | 1288.3 | 304 | non-member |
+| St. Luke’s | 1287.8 | 305 | non-member |
+| Capital Prep Harbor (Conn.) | 1265.2 | 312 | non-member |
+| Hotchkiss | 1262.4 | 315 | non-member |
+| Salisbury (Conn.) | 1245.7 | 323 | non-member |
 | Proctor | 1172.2 | 345 | non-member |
 | Portsmouth Abbey | 1099.9 | 355 | non-member |
 | Deerfield | 1085.1 | 358 | non-member |
