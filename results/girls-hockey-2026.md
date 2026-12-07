@@ -1,6 +1,6 @@
 # Girls Hockey - 2026 Season
 
-Generated: 2026-12-06 15:55
+Generated: 2026-12-07 20:05
 
 ## Upcoming Games
 
@@ -83,8 +83,8 @@ Generated: 2026-12-06 15:55
 | 65 | Taft | 1514.2 |
 | 66 | Deerfield | 1508.0 |
 | 67 | Millbrook (N.Y.) | 1501.7 |
-| 68 | Vermont Academy | 1501.7 |
-| 69 | Northfield Mt. Hermon | 1501.7 |
+| 68 | Northfield Mt. Hermon | 1501.7 |
+| 69 | Vermont Academy | 1501.7 |
 | 70 | Wakefield | 1475.5 |
 | 71 | Dexter Southfield | 1475.1 |
 | 72 | Glens Falls (N.Y.) | 1474.2 |
@@ -287,8 +287,8 @@ Non-MIAA opponents and teams without a known division.
 | Taft | 1514.2 | 65 | non-member |
 | Deerfield | 1508.0 | 66 | non-member |
 | Millbrook (N.Y.) | 1501.7 | 67 | non-member |
-| Vermont Academy | 1501.7 | 68 | non-member |
-| Northfield Mt. Hermon | 1501.7 | 69 | non-member |
+| Northfield Mt. Hermon | 1501.7 | 68 | non-member |
+| Vermont Academy | 1501.7 | 69 | non-member |
 | Dexter Southfield | 1475.1 | 71 | non-member |
 | Glens Falls (N.Y.) | 1474.2 | 72 | non-member |
 | Kents Hill | 1469.5 | 74 | non-member |

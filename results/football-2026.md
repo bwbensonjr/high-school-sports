@@ -1,13 +1,11 @@
 # Football - 2026 Season
 
-Generated: 2026-12-06 15:55
+Generated: 2026-12-07 20:05
 
 ## Upcoming Games
 
-| Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
-|------|------|-----------|-----------|------------|------------------|
-| 2026-12-06 | 11:30 A.M. | Catholic Memorial | Billerica | 49.6% | -0.2 |
-| 2026-12-06 | 3:00 P.M. | Tewksbury | Walpole | 72.0% | +9.4 |
+*No upcoming games scheduled*
+
 
 ## Recent Games
 

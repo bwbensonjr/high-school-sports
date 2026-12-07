@@ -1,6 +1,6 @@
 # Girls Cross Country - 2026 Season
 
-Generated: 2026-12-06 15:55
+Generated: 2026-12-07 20:05
 
 ## Upcoming Games
 
@@ -138,15 +138,15 @@ Generated: 2026-12-06 15:55
 | 120 | Holliston | 1510.8 |
 | 121 | Bristol-Plymouth | 1509.3 |
 | 122 | Winthrop | 1505.0 |
-| 123 | Longmeadow | 1502.8 |
-| 124 | Notre Dame (Worcester) | 1502.8 |
-| 125 | Atlantis Charter | 1502.8 |
-| 126 | Wachusett | 1502.8 |
-| 127 | Westfield | 1502.8 |
-| 128 | Cape Cod Tech | 1502.8 |
-| 129 | Amherst-Pelham | 1502.8 |
-| 130 | Notre Dame (Tyngsborough) | 1502.8 |
-| 131 | Minnechaug | 1502.8 |
+| 123 | Notre Dame (Worcester) | 1502.8 |
+| 124 | Minnechaug | 1502.8 |
+| 125 | Amherst-Pelham | 1502.8 |
+| 126 | Notre Dame (Tyngsborough) | 1502.8 |
+| 127 | Atlantis Charter | 1502.8 |
+| 128 | Longmeadow | 1502.8 |
+| 129 | Cape Cod Tech | 1502.8 |
+| 130 | Westfield | 1502.8 |
+| 131 | Wachusett | 1502.8 |
 | 132 | Whittier | 1501.9 |
 | 133 | West Bridgewater | 1492.7 |
 | 134 | St. Mark’s | 1489.5 |
@@ -164,8 +164,8 @@ Generated: 2026-12-06 15:55
 | 146 | South Shore Voc-Tech | 1461.5 |
 | 147 | Blackstone-Millville | 1457.7 |
 | 148 | Algonquin | 1454.9 |
-| 149 | Chicopee Comprehensive | 1454.7 |
-| 150 | Rivers | 1454.7 |
+| 149 | Rivers | 1454.7 |
+| 150 | Chicopee Comprehensive | 1454.7 |
 | 151 | Archbishop Williams | 1452.8 |
 | 152 | Clinton | 1452.7 |
 | 153 | Cohasset | 1450.6 |
@@ -184,8 +184,8 @@ Generated: 2026-12-06 15:55
 | 166 | Natick | 1424.3 |
 | 167 | Tantasqua | 1424.1 |
 | 168 | Leominster | 1423.5 |
-| 169 | Hudson | 1420.0 |
-| 170 | Renaissance | 1420.0 |
+| 169 | Renaissance | 1420.0 |
+| 170 | Hudson | 1420.0 |
 | 171 | Shawsheen | 1417.1 |
 | 172 | Revere | 1416.1 |
 | 173 | Bridgewater-Raynham | 1411.6 |
@@ -335,10 +335,10 @@ Generated: 2026-12-06 15:55
 | 41 | New Bedford | 1522.8 | 116 |
 | 42 | Newton South | 1518.7 | 118 |
 | 43 | Beverly | 1512.3 | 119 |
-| 44 | Wachusett | 1502.8 | 126 |
+| 44 | Wachusett | 1502.8 | 131 |
 | 45 | Brookline | 1474.2 | 143 |
 | 46 | Algonquin | 1454.9 | 148 |
-| 47 | Chicopee Comprehensive | 1454.7 | 149 |
+| 47 | Chicopee Comprehensive | 1454.7 | 150 |
 | 48 | Medford | 1445.7 | 157 |
 | 49 | Natick | 1424.3 | 166 |
 | 50 | Bridgewater-Raynham | 1411.6 | 173 |
@@ -411,11 +411,11 @@ Generated: 2026-12-06 15:55
 | 36 | Manchester Essex/Rockport | 1535.8 | 109 |
 | 37 | Holliston | 1510.8 | 120 |
 | 38 | Bristol-Plymouth | 1509.3 | 121 |
-| 39 | Longmeadow | 1502.8 | 123 |
-| 40 | Notre Dame (Worcester) | 1502.8 | 124 |
-| 41 | Westfield | 1502.8 | 127 |
-| 42 | Amherst-Pelham | 1502.8 | 129 |
-| 43 | Minnechaug | 1502.8 | 131 |
+| 39 | Notre Dame (Worcester) | 1502.8 | 123 |
+| 40 | Minnechaug | 1502.8 | 124 |
+| 41 | Amherst-Pelham | 1502.8 | 125 |
+| 42 | Longmeadow | 1502.8 | 128 |
+| 43 | Westfield | 1502.8 | 130 |
 | 44 | Whittier | 1501.9 | 132 |
 | 45 | Danvers | 1481.6 | 138 |
 | 46 | Wilmington | 1481.2 | 139 |
@@ -498,9 +498,9 @@ Generated: 2026-12-06 15:55
 | 24 | Stoneham | 1530.3 | 112 |
 | 25 | Monomoy | 1526.9 | 114 |
 | 26 | Winthrop | 1505.0 | 122 |
-| 27 | Atlantis Charter | 1502.8 | 125 |
-| 28 | Cape Cod Tech | 1502.8 | 128 |
-| 29 | Notre Dame (Tyngsborough) | 1502.8 | 130 |
+| 27 | Notre Dame (Tyngsborough) | 1502.8 | 126 |
+| 28 | Atlantis Charter | 1502.8 | 127 |
+| 29 | Cape Cod Tech | 1502.8 | 129 |
 | 30 | West Bridgewater | 1492.7 | 133 |
 | 31 | Littleton | 1486.8 | 135 |
 | 32 | Holbrook/Avon | 1482.2 | 137 |
@@ -513,8 +513,8 @@ Generated: 2026-12-06 15:55
 | 39 | Sizer | 1443.0 | 158 |
 | 40 | Abington | 1437.6 | 160 |
 | 41 | Douglas | 1424.6 | 165 |
-| 42 | Hudson | 1420.0 | 169 |
-| 43 | Renaissance | 1420.0 | 170 |
+| 42 | Renaissance | 1420.0 | 169 |
+| 43 | Hudson | 1420.0 | 170 |
 | 44 | Sutton | 1411.1 | 174 |
 | 45 | University Park/Claremont | 1408.3 | 176 |
 | 46 | Smith Voc. | 1400.8 | 178 |
@@ -570,7 +570,7 @@ Non-MIAA opponents and teams without a known division.
 | St. Mark’s | 1489.5 | 134 | non-member |
 | Tabor | 1484.1 | 136 | non-member |
 | Saugus | 1476.7 | 141 | unknown |
-| Rivers | 1454.7 | 150 | non-member |
+| Rivers | 1454.7 | 149 | non-member |
 | Taft | 1446.7 | 156 | non-member |
 | Dana Hall | 1370.0 | 200 | non-member |
 | Dexter Southfield | 1352.9 | 209 | non-member |
