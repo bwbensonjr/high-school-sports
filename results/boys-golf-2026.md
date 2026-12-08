@@ -1,6 +1,6 @@
 # Boys Golf - 2026 Season
 
-Generated: 2026-12-07 20:05
+Generated: 2026-12-08 18:57
 
 ## Upcoming Games
 

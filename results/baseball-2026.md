@@ -1,6 +1,6 @@
 # Baseball - 2026 Season
 
-Generated: 2026-12-07 20:05
+Generated: 2026-12-08 18:57
 
 ## Upcoming Games
 
@@ -197,12 +197,12 @@ Generated: 2026-12-07 20:05
 | 179 | Maimonides | 1502.7 |
 | 180 | Norton | 1500.7 |
 | 181 | North Andover | 1500.4 |
-| 182 | Sturgis East | 1500.0 |
-| 183 | Cristo Rey | 1500.0 |
+| 182 | South Shore Christian | 1500.0 |
+| 183 | Sturgis East | 1500.0 |
 | 184 | KIPP | 1500.0 |
 | 185 | Portsmouth (R.I.) | 1500.0 |
-| 186 | South Shore Christian | 1500.0 |
-| 187 | Cape Cod Academy | 1500.0 |
+| 186 | Cape Cod Academy | 1500.0 |
+| 187 | Cristo Rey | 1500.0 |
 | 188 | Londonderry (N.H.) | 1500.0 |
 | 189 | Upper Cape | 1500.0 |
 | 190 | Pembroke | 1498.2 |
@@ -630,7 +630,7 @@ Generated: 2026-12-07 20:05
 | 28 | Sutton | 1509.0 | 175 |
 | 29 | Hampshire | 1505.8 | 178 |
 | 30 | Maimonides | 1502.7 | 179 |
-| 31 | Cape Cod Academy | 1500.0 | 187 |
+| 31 | Cape Cod Academy | 1500.0 | 186 |
 | 32 | Upper Cape | 1500.0 | 189 |
 | 33 | Quabbin | 1495.0 | 192 |
 | 34 | Springfield Sci-Tech | 1489.6 | 200 |
@@ -765,11 +765,11 @@ Non-MIAA opponents and teams without a known division.
 | Rivers | 1510.4 | 172 | non-member |
 | Bancroft | 1509.6 | 173 | non-member |
 | Archbishop Stepinac (N.Y.) | 1508.7 | 176 | non-member |
-| Sturgis East | 1500.0 | 182 | unknown |
-| Cristo Rey | 1500.0 | 183 | unknown |
+| South Shore Christian | 1500.0 | 182 | non-member |
+| Sturgis East | 1500.0 | 183 | unknown |
 | KIPP | 1500.0 | 184 | unknown |
 | Portsmouth (R.I.) | 1500.0 | 185 | non-member |
-| South Shore Christian | 1500.0 | 186 | non-member |
+| Cristo Rey | 1500.0 | 187 | unknown |
 | Londonderry (N.H.) | 1500.0 | 188 | non-member |
 | Beaver Country Day | 1494.4 | 193 | non-member |
 | Millbrook (N.Y.) | 1491.1 | 198 | non-member |

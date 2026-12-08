@@ -1,6 +1,6 @@
 # Girls Cross Country - 2026 Season
 
-Generated: 2026-12-07 20:05
+Generated: 2026-12-08 18:57
 
 ## Upcoming Games
 
@@ -138,15 +138,15 @@ Generated: 2026-12-07 20:05
 | 120 | Holliston | 1510.8 |
 | 121 | Bristol-Plymouth | 1509.3 |
 | 122 | Winthrop | 1505.0 |
-| 123 | Notre Dame (Worcester) | 1502.8 |
-| 124 | Minnechaug | 1502.8 |
-| 125 | Amherst-Pelham | 1502.8 |
-| 126 | Notre Dame (Tyngsborough) | 1502.8 |
-| 127 | Atlantis Charter | 1502.8 |
-| 128 | Longmeadow | 1502.8 |
-| 129 | Cape Cod Tech | 1502.8 |
-| 130 | Westfield | 1502.8 |
-| 131 | Wachusett | 1502.8 |
+| 123 | Longmeadow | 1502.8 |
+| 124 | Notre Dame (Tyngsborough) | 1502.8 |
+| 125 | Westfield | 1502.8 |
+| 126 | Notre Dame (Worcester) | 1502.8 |
+| 127 | Wachusett | 1502.8 |
+| 128 | Minnechaug | 1502.8 |
+| 129 | Amherst-Pelham | 1502.8 |
+| 130 | Atlantis Charter | 1502.8 |
+| 131 | Cape Cod Tech | 1502.8 |
 | 132 | Whittier | 1501.9 |
 | 133 | West Bridgewater | 1492.7 |
 | 134 | St. Mark’s | 1489.5 |
@@ -184,8 +184,8 @@ Generated: 2026-12-07 20:05
 | 166 | Natick | 1424.3 |
 | 167 | Tantasqua | 1424.1 |
 | 168 | Leominster | 1423.5 |
-| 169 | Renaissance | 1420.0 |
-| 170 | Hudson | 1420.0 |
+| 169 | Hudson | 1420.0 |
+| 170 | Renaissance | 1420.0 |
 | 171 | Shawsheen | 1417.1 |
 | 172 | Revere | 1416.1 |
 | 173 | Bridgewater-Raynham | 1411.6 |
@@ -335,7 +335,7 @@ Generated: 2026-12-07 20:05
 | 41 | New Bedford | 1522.8 | 116 |
 | 42 | Newton South | 1518.7 | 118 |
 | 43 | Beverly | 1512.3 | 119 |
-| 44 | Wachusett | 1502.8 | 131 |
+| 44 | Wachusett | 1502.8 | 127 |
 | 45 | Brookline | 1474.2 | 143 |
 | 46 | Algonquin | 1454.9 | 148 |
 | 47 | Chicopee Comprehensive | 1454.7 | 150 |
@@ -411,11 +411,11 @@ Generated: 2026-12-07 20:05
 | 36 | Manchester Essex/Rockport | 1535.8 | 109 |
 | 37 | Holliston | 1510.8 | 120 |
 | 38 | Bristol-Plymouth | 1509.3 | 121 |
-| 39 | Notre Dame (Worcester) | 1502.8 | 123 |
-| 40 | Minnechaug | 1502.8 | 124 |
-| 41 | Amherst-Pelham | 1502.8 | 125 |
-| 42 | Longmeadow | 1502.8 | 128 |
-| 43 | Westfield | 1502.8 | 130 |
+| 39 | Longmeadow | 1502.8 | 123 |
+| 40 | Westfield | 1502.8 | 125 |
+| 41 | Notre Dame (Worcester) | 1502.8 | 126 |
+| 42 | Minnechaug | 1502.8 | 128 |
+| 43 | Amherst-Pelham | 1502.8 | 129 |
 | 44 | Whittier | 1501.9 | 132 |
 | 45 | Danvers | 1481.6 | 138 |
 | 46 | Wilmington | 1481.2 | 139 |
@@ -498,9 +498,9 @@ Generated: 2026-12-07 20:05
 | 24 | Stoneham | 1530.3 | 112 |
 | 25 | Monomoy | 1526.9 | 114 |
 | 26 | Winthrop | 1505.0 | 122 |
-| 27 | Notre Dame (Tyngsborough) | 1502.8 | 126 |
-| 28 | Atlantis Charter | 1502.8 | 127 |
-| 29 | Cape Cod Tech | 1502.8 | 129 |
+| 27 | Notre Dame (Tyngsborough) | 1502.8 | 124 |
+| 28 | Atlantis Charter | 1502.8 | 130 |
+| 29 | Cape Cod Tech | 1502.8 | 131 |
 | 30 | West Bridgewater | 1492.7 | 133 |
 | 31 | Littleton | 1486.8 | 135 |
 | 32 | Holbrook/Avon | 1482.2 | 137 |
@@ -513,8 +513,8 @@ Generated: 2026-12-07 20:05
 | 39 | Sizer | 1443.0 | 158 |
 | 40 | Abington | 1437.6 | 160 |
 | 41 | Douglas | 1424.6 | 165 |
-| 42 | Renaissance | 1420.0 | 169 |
-| 43 | Hudson | 1420.0 | 170 |
+| 42 | Hudson | 1420.0 | 169 |
+| 43 | Renaissance | 1420.0 | 170 |
 | 44 | Sutton | 1411.1 | 174 |
 | 45 | University Park/Claremont | 1408.3 | 176 |
 | 46 | Smith Voc. | 1400.8 | 178 |
