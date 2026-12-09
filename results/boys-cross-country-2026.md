@@ -1,6 +1,6 @@
 # Boys Cross Country - 2026 Season
 
-Generated: 2026-12-08 18:57
+Generated: 2026-12-09 21:34
 
 ## Upcoming Games
 
@@ -140,18 +140,18 @@ Generated: 2026-12-08 18:57
 | 122 | Bishop Feehan | 1503.9 |
 | 123 | Melrose | 1503.6 |
 | 124 | Tabor | 1502.8 |
-| 125 | Notre Dame (Tyngsborough) | 1502.8 |
-| 126 | Watkinson | 1502.8 |
-| 127 | Greater Lawrence | 1502.8 |
-| 128 | Bridgewater-Raynham | 1502.8 |
-| 129 | Greater Lowell | 1502.8 |
-| 130 | Atlantis Charter | 1502.8 |
-| 131 | Minnechaug | 1502.8 |
-| 132 | Westfield | 1502.8 |
-| 133 | Longmeadow | 1502.8 |
-| 134 | Wachusett | 1502.8 |
-| 135 | Amherst-Pelham | 1502.8 |
-| 136 | St. Sebastian’s | 1502.8 |
+| 125 | Bridgewater-Raynham | 1502.8 |
+| 126 | Amherst-Pelham | 1502.8 |
+| 127 | Atlantis Charter | 1502.8 |
+| 128 | Watkinson | 1502.8 |
+| 129 | Longmeadow | 1502.8 |
+| 130 | St. Sebastian’s | 1502.8 |
+| 131 | Westfield | 1502.8 |
+| 132 | Wachusett | 1502.8 |
+| 133 | Greater Lowell | 1502.8 |
+| 134 | Greater Lawrence | 1502.8 |
+| 135 | Minnechaug | 1502.8 |
+| 136 | Notre Dame (Tyngsborough) | 1502.8 |
 | 137 | Milton Academy | 1501.2 |
 | 138 | Walpole | 1494.3 |
 | 139 | Worcester Tech | 1491.0 |
@@ -342,8 +342,8 @@ Generated: 2026-12-08 18:57
 | 39 | Chelmsford | 1512.7 | 118 |
 | 40 | New Bedford | 1512.3 | 119 |
 | 41 | Bishop Feehan | 1503.9 | 122 |
-| 42 | Bridgewater-Raynham | 1502.8 | 128 |
-| 43 | Wachusett | 1502.8 | 134 |
+| 42 | Bridgewater-Raynham | 1502.8 | 125 |
+| 43 | Wachusett | 1502.8 | 132 |
 | 44 | Worcester Tech | 1491.0 | 139 |
 | 45 | North Attleborough | 1480.3 | 142 |
 | 46 | North Quincy/Quincy | 1469.7 | 148 |
@@ -426,11 +426,11 @@ Generated: 2026-12-08 18:57
 | 38 | Bishop Fenwick | 1515.8 | 117 |
 | 39 | North Reading | 1506.0 | 121 |
 | 40 | Melrose | 1503.6 | 123 |
-| 41 | Greater Lawrence | 1502.8 | 127 |
-| 42 | Minnechaug | 1502.8 | 131 |
-| 43 | Westfield | 1502.8 | 132 |
-| 44 | Longmeadow | 1502.8 | 133 |
-| 45 | Amherst-Pelham | 1502.8 | 135 |
+| 41 | Amherst-Pelham | 1502.8 | 126 |
+| 42 | Longmeadow | 1502.8 | 129 |
+| 43 | Westfield | 1502.8 | 131 |
+| 44 | Greater Lawrence | 1502.8 | 134 |
+| 45 | Minnechaug | 1502.8 | 135 |
 | 46 | Walpole | 1494.3 | 138 |
 | 47 | Wayland | 1479.0 | 143 |
 | 48 | Burncoat | 1476.6 | 145 |
@@ -513,9 +513,9 @@ Generated: 2026-12-08 18:57
 | 29 | Abington | 1523.8 | 110 |
 | 30 | Sturgis West | 1515.9 | 116 |
 | 31 | Hampshire | 1510.3 | 120 |
-| 32 | Notre Dame (Tyngsborough) | 1502.8 | 125 |
-| 33 | Greater Lowell | 1502.8 | 129 |
-| 34 | Atlantis Charter | 1502.8 | 130 |
+| 32 | Atlantis Charter | 1502.8 | 127 |
+| 33 | Greater Lowell | 1502.8 | 133 |
+| 34 | Notre Dame (Tyngsborough) | 1502.8 | 136 |
 | 35 | Mystic Valley | 1487.4 | 140 |
 | 36 | Tahanto | 1486.7 | 141 |
 | 37 | Old Colony | 1477.2 | 144 |
@@ -578,8 +578,8 @@ Non-MIAA opponents and teams without a known division.
 | Worcester Academy | 1559.0 | 94 | non-member |
 | Middlesex | 1542.6 | 102 | non-member |
 | Tabor | 1502.8 | 124 | non-member |
-| Watkinson | 1502.8 | 126 | non-member |
-| St. Sebastian’s | 1502.8 | 136 | non-member |
+| Watkinson | 1502.8 | 128 | non-member |
+| St. Sebastian’s | 1502.8 | 130 | non-member |
 | Milton Academy | 1501.2 | 137 | non-member |
 | Groton | 1474.9 | 146 | non-member |
 | BB&N | 1466.6 | 150 | non-member |
