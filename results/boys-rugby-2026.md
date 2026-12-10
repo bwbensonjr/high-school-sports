@@ -1,6 +1,6 @@
 # Boys Rugby - 2026 Season
 
-Generated: 2026-12-09 21:34
+Generated: 2026-12-10 23:22
 
 ## Upcoming Games
 
