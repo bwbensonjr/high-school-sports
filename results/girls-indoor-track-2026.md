@@ -1,35 +1,41 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-10 23:22
+Generated: 2026-12-11 23:52
 
 ## Upcoming Games
 
-| Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
-|------|------|-----------|-----------|------------|------------------|
-| 2026-12-10 | TBD | Danvers | Winthrop | 42.2% | -2.2 |
+*No upcoming games scheduled*
+
 
 ## Recent Games
 
-*No games in the last 7 days*
-
+| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
+|------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-10 | Walpole | 20 | Newton North | 79 | -11.9 | -59.0 |
+| 2026-12-10 | Needham | 34 | Milton | 62 | +3.0 | -28.0 |
+| 2026-12-10 | Framingham | 17 | Wellesley | 82 | -7.5 | -65.0 |
+| 2026-12-10 | Natick | 28 | Brookline | 71 | +6.9 | -43.0 |
+| 2026-12-10 | Weymouth | 47 | Braintree | 53 | -12.3 | -6.0 |
+| 2026-12-10 | Beverly | 28 | Peabody | 58 | -6.3 | -30.0 |
+| 2026-12-10 | Westwood | 49 | Norwood | 46 | +2.0 | +3.0 |
 
 ## Current Elo Ratings
 
 | Rank | Team | Elo Rating |
 |------|------|------------|
 | 1 | St. Mary’s | 1787.3 |
-| 2 | Newton North | 1741.3 |
-| 3 | Cardinal Spellman | 1693.4 |
-| 4 | Peabody | 1672.0 |
-| 5 | Braintree | 1671.4 |
+| 2 | Newton North | 1760.2 |
+| 3 | Peabody | 1701.6 |
+| 4 | Cardinal Spellman | 1693.4 |
+| 5 | Braintree | 1679.9 |
 | 6 | Boston International | 1650.0 |
-| 7 | Seekonk | 1632.7 |
-| 8 | Bishop Feehan | 1632.1 |
-| 9 | Dennis-Yarmouth | 1631.3 |
-| 10 | Central Catholic | 1624.5 |
-| 11 | Ipswich | 1623.8 |
-| 12 | Oliver Ames | 1622.5 |
-| 13 | Wellesley | 1610.3 |
+| 7 | Wellesley | 1642.1 |
+| 8 | Seekonk | 1632.7 |
+| 9 | Bishop Feehan | 1632.1 |
+| 10 | Dennis-Yarmouth | 1631.3 |
+| 11 | Central Catholic | 1624.5 |
+| 12 | Ipswich | 1623.8 |
+| 13 | Oliver Ames | 1622.5 |
 | 14 | King Philip | 1608.1 |
 | 15 | Latin Academy | 1607.5 |
 | 16 | Snowden/Quincy Upper | 1596.6 |
@@ -51,36 +57,36 @@ Generated: 2026-12-10 23:22
 | 32 | Somerset Berkley | 1551.0 |
 | 33 | Malden Catholic | 1547.6 |
 | 34 | Archbishop Williams | 1544.7 |
-| 35 | Triton | 1542.0 |
-| 36 | Andover | 1538.7 |
-| 37 | Marshfield | 1538.1 |
-| 38 | Southeastern | 1533.2 |
-| 39 | Arlington Catholic | 1532.4 |
-| 40 | Franklin | 1522.7 |
-| 41 | Natick | 1522.2 |
-| 42 | Billerica | 1516.8 |
-| 43 | Needham | 1508.8 |
+| 35 | Milton | 1544.3 |
+| 36 | Triton | 1542.0 |
+| 37 | Andover | 1538.7 |
+| 38 | Marshfield | 1538.1 |
+| 39 | Southeastern | 1533.2 |
+| 40 | Arlington Catholic | 1532.4 |
+| 41 | Franklin | 1522.7 |
+| 42 | Westwood | 1519.5 |
+| 43 | Billerica | 1516.8 |
 | 44 | Holliston | 1505.9 |
 | 45 | Canton | 1503.5 |
 | 46 | Essex Tech | 1501.7 |
-| 47 | North Reading | 1501.7 |
-| 48 | Winthrop | 1501.7 |
+| 47 | Winthrop | 1501.7 |
+| 48 | North Reading | 1501.7 |
 | 49 | Amesbury | 1497.6 |
 | 50 | Nauset | 1495.0 |
 | 51 | Chelmsford | 1493.9 |
 | 52 | Greater New Bedford | 1490.9 |
-| 53 | Scituate | 1483.3 |
-| 54 | Milton | 1483.0 |
-| 55 | Dighton-Rehoboth | 1478.6 |
-| 56 | Taunton | 1476.7 |
-| 57 | Hanover | 1475.2 |
-| 58 | Charlestown | 1474.6 |
-| 59 | Marblehead | 1474.5 |
-| 60 | North Quincy/Quincy | 1474.1 |
-| 61 | O’Bryant | 1473.0 |
-| 62 | Joseph Case | 1469.1 |
-| 63 | Fairhaven | 1466.0 |
-| 64 | Beverly | 1463.7 |
+| 53 | Norwood | 1483.8 |
+| 54 | Scituate | 1483.3 |
+| 55 | Brookline | 1481.7 |
+| 56 | Dighton-Rehoboth | 1478.6 |
+| 57 | Taunton | 1476.7 |
+| 58 | Hanover | 1475.2 |
+| 59 | Charlestown | 1474.6 |
+| 60 | Marblehead | 1474.5 |
+| 61 | North Quincy/Quincy | 1474.1 |
+| 62 | O’Bryant | 1473.0 |
+| 63 | Joseph Case | 1469.1 |
+| 64 | Fairhaven | 1466.0 |
 | 65 | Whitman-Hanson | 1462.1 |
 | 66 | Wareham | 1462.0 |
 | 67 | Bishop Fenwick | 1461.2 |
@@ -88,37 +94,39 @@ Generated: 2026-12-10 23:22
 | 69 | Stoughton | 1453.1 |
 | 70 | Tri-County | 1452.7 |
 | 71 | Medfield | 1451.9 |
-| 72 | Salem | 1446.5 |
-| 73 | Dedham | 1446.0 |
-| 74 | Silver Lake | 1443.1 |
-| 75 | West Bridgewater | 1438.8 |
-| 76 | Millis | 1436.8 |
-| 77 | Milford | 1436.6 |
-| 78 | East Boston | 1434.7 |
-| 79 | Swampscott | 1431.7 |
-| 80 | CASH | 1431.2 |
-| 81 | Madison Park | 1428.8 |
-| 82 | New Mission | 1428.6 |
-| 83 | Bishop Stang | 1428.2 |
-| 84 | TechBoston | 1424.9 |
-| 85 | St. John Paul II | 1424.7 |
-| 86 | Hingham | 1423.5 |
-| 87 | Hamilton-Wenham | 1422.3 |
-| 88 | North Attleborough | 1418.2 |
-| 89 | Mansfield | 1417.9 |
-| 90 | Attleboro | 1401.5 |
-| 91 | Pentucket | 1401.3 |
-| 92 | Brookline | 1398.7 |
-| 93 | Danvers | 1396.8 |
-| 94 | Apponequet | 1394.6 |
-| 95 | Walpole | 1394.5 |
-| 96 | Lynnfield | 1392.8 |
-| 97 | Ursuline | 1383.8 |
-| 98 | Framingham | 1371.7 |
-| 99 | Fontbonne | 1348.9 |
-| 100 | Weymouth | 1314.5 |
-| 101 | North Andover | 1282.7 |
-| 102 | Cristo Rey | 1215.5 |
+| 72 | Needham | 1447.5 |
+| 73 | Salem | 1446.5 |
+| 74 | Dedham | 1446.0 |
+| 75 | Silver Lake | 1443.1 |
+| 76 | Natick | 1439.2 |
+| 77 | West Bridgewater | 1438.8 |
+| 78 | Millis | 1436.8 |
+| 79 | Milford | 1436.6 |
+| 80 | East Boston | 1434.7 |
+| 81 | Beverly | 1434.2 |
+| 82 | Swampscott | 1431.7 |
+| 83 | CASH | 1431.2 |
+| 84 | Madison Park | 1428.8 |
+| 85 | New Mission | 1428.6 |
+| 86 | Bishop Stang | 1428.2 |
+| 87 | TechBoston | 1424.9 |
+| 88 | St. John Paul II | 1424.7 |
+| 89 | Hingham | 1423.5 |
+| 90 | Hamilton-Wenham | 1422.3 |
+| 91 | North Attleborough | 1418.2 |
+| 92 | Mansfield | 1417.9 |
+| 93 | Attleboro | 1401.5 |
+| 94 | Pentucket | 1401.3 |
+| 95 | Danvers | 1396.8 |
+| 96 | Apponequet | 1394.6 |
+| 97 | Lynnfield | 1392.8 |
+| 98 | Ursuline | 1383.8 |
+| 99 | Walpole | 1375.7 |
+| 100 | Fontbonne | 1348.9 |
+| 101 | Framingham | 1340.0 |
+| 102 | Weymouth | 1306.0 |
+| 103 | North Andover | 1282.7 |
+| 104 | Cristo Rey | 1215.5 |
 
 ## Elo Ratings by Division
 
@@ -127,69 +135,71 @@ Generated: 2026-12-10 23:22
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Newton North | 1741.3 | 2 |
-| 2 | Braintree | 1671.4 | 5 |
-| 3 | Central Catholic | 1624.5 | 10 |
+| 1 | Newton North | 1760.2 | 2 |
+| 2 | Braintree | 1679.9 | 5 |
+| 3 | Central Catholic | 1624.5 | 11 |
 | 4 | Lowell | 1553.3 | 29 |
-| 5 | Andover | 1538.7 | 36 |
-| 6 | Franklin | 1522.7 | 40 |
-| 7 | Natick | 1522.2 | 41 |
-| 8 | Needham | 1508.8 | 43 |
-| 9 | Taunton | 1476.7 | 56 |
-| 10 | Attleboro | 1401.5 | 90 |
-| 11 | Brookline | 1398.7 | 92 |
-| 12 | Framingham | 1371.7 | 98 |
-| 13 | Weymouth | 1314.5 | 100 |
+| 5 | Andover | 1538.7 | 37 |
+| 6 | Franklin | 1522.7 | 41 |
+| 7 | Brookline | 1481.7 | 55 |
+| 8 | Taunton | 1476.7 | 57 |
+| 9 | Needham | 1447.5 | 72 |
+| 10 | Natick | 1439.2 | 76 |
+| 11 | Attleboro | 1401.5 | 93 |
+| 12 | Framingham | 1340.0 | 101 |
+| 13 | Weymouth | 1306.0 | 102 |
 
 ### Division 2
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Peabody | 1672.0 | 4 |
-| 2 | Bishop Feehan | 1632.1 | 8 |
-| 3 | Wellesley | 1610.3 | 13 |
+| 1 | Peabody | 1701.6 | 3 |
+| 2 | Wellesley | 1642.1 | 7 |
+| 3 | Bishop Feehan | 1632.1 | 9 |
 | 4 | King Philip | 1608.1 | 14 |
 | 5 | Plymouth North | 1576.2 | 19 |
 | 6 | Sharon | 1564.3 | 26 |
 | 7 | Hopkinton | 1553.0 | 30 |
 | 8 | Malden Catholic | 1547.6 | 33 |
-| 9 | Marshfield | 1538.1 | 37 |
-| 10 | Billerica | 1516.8 | 42 |
+| 9 | Marshfield | 1538.1 | 38 |
+| 10 | Billerica | 1516.8 | 43 |
 | 11 | Essex Tech | 1501.7 | 46 |
 | 12 | Chelmsford | 1493.9 | 51 |
-| 13 | North Quincy/Quincy | 1474.1 | 60 |
-| 14 | Beverly | 1463.7 | 64 |
-| 15 | North Andover | 1282.7 | 101 |
+| 13 | North Quincy/Quincy | 1474.1 | 61 |
+| 14 | Beverly | 1434.2 | 81 |
+| 15 | North Andover | 1282.7 | 103 |
 
 ### Division 3
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Oliver Ames | 1622.5 | 12 |
+| 1 | Oliver Ames | 1622.5 | 13 |
 | 2 | Latin Academy | 1607.5 | 15 |
 | 3 | Masconomet | 1571.1 | 22 |
 | 4 | Duxbury | 1566.9 | 24 |
 | 5 | Somerset Berkley | 1551.0 | 32 |
-| 6 | Southeastern | 1533.2 | 38 |
-| 7 | Canton | 1503.5 | 45 |
-| 8 | Greater New Bedford | 1490.9 | 52 |
-| 9 | Milton | 1483.0 | 54 |
-| 10 | Marblehead | 1474.5 | 59 |
-| 11 | Whitman-Hanson | 1462.1 | 65 |
-| 12 | Stoughton | 1453.1 | 69 |
-| 13 | Silver Lake | 1443.1 | 74 |
-| 14 | Milford | 1436.6 | 77 |
-| 15 | Hingham | 1423.5 | 86 |
-| 16 | North Attleborough | 1418.2 | 88 |
-| 17 | Mansfield | 1417.9 | 89 |
-| 18 | Walpole | 1394.5 | 95 |
+| 6 | Milton | 1544.3 | 35 |
+| 7 | Southeastern | 1533.2 | 39 |
+| 8 | Westwood | 1519.5 | 42 |
+| 9 | Canton | 1503.5 | 45 |
+| 10 | Greater New Bedford | 1490.9 | 52 |
+| 11 | Norwood | 1483.8 | 53 |
+| 12 | Marblehead | 1474.5 | 60 |
+| 13 | Whitman-Hanson | 1462.1 | 65 |
+| 14 | Stoughton | 1453.1 | 69 |
+| 15 | Silver Lake | 1443.1 | 75 |
+| 16 | Milford | 1436.6 | 79 |
+| 17 | Hingham | 1423.5 | 89 |
+| 18 | North Attleborough | 1418.2 | 91 |
+| 19 | Mansfield | 1417.9 | 92 |
+| 20 | Walpole | 1375.7 | 99 |
 
 ### Division 4
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | St. Mary’s | 1787.3 | 1 |
-| 2 | Cardinal Spellman | 1693.4 | 3 |
+| 2 | Cardinal Spellman | 1693.4 | 4 |
 | 3 | Foxborough | 1594.7 | 17 |
 | 4 | Pembroke | 1574.0 | 20 |
 | 5 | Dover-Sherborn | 1566.5 | 25 |
@@ -197,57 +207,57 @@ Generated: 2026-12-10 23:22
 | 7 | Gloucester | 1556.8 | 28 |
 | 8 | Norton | 1551.4 | 31 |
 | 9 | Archbishop Williams | 1544.7 | 34 |
-| 10 | Arlington Catholic | 1532.4 | 39 |
+| 10 | Arlington Catholic | 1532.4 | 40 |
 | 11 | Holliston | 1505.9 | 44 |
 | 12 | Nauset | 1495.0 | 50 |
-| 13 | Scituate | 1483.3 | 53 |
-| 14 | Hanover | 1475.2 | 57 |
-| 15 | O’Bryant | 1473.0 | 61 |
+| 13 | Scituate | 1483.3 | 54 |
+| 14 | Hanover | 1475.2 | 58 |
+| 15 | O’Bryant | 1473.0 | 62 |
 | 16 | Bishop Fenwick | 1461.2 | 67 |
 | 17 | Medfield | 1451.9 | 71 |
-| 18 | Salem | 1446.5 | 72 |
-| 19 | Dedham | 1446.0 | 73 |
-| 20 | Swampscott | 1431.7 | 79 |
-| 21 | Madison Park | 1428.8 | 81 |
-| 22 | Bishop Stang | 1428.2 | 83 |
-| 23 | St. John Paul II | 1424.7 | 85 |
-| 24 | Danvers | 1396.8 | 93 |
-| 25 | Apponequet | 1394.6 | 94 |
-| 26 | Ursuline | 1383.8 | 97 |
-| 27 | Fontbonne | 1348.9 | 99 |
-| 28 | Cristo Rey | 1215.5 | 102 |
+| 18 | Salem | 1446.5 | 73 |
+| 19 | Dedham | 1446.0 | 74 |
+| 20 | Swampscott | 1431.7 | 82 |
+| 21 | Madison Park | 1428.8 | 84 |
+| 22 | Bishop Stang | 1428.2 | 86 |
+| 23 | St. John Paul II | 1424.7 | 88 |
+| 24 | Danvers | 1396.8 | 95 |
+| 25 | Apponequet | 1394.6 | 96 |
+| 26 | Ursuline | 1383.8 | 98 |
+| 27 | Fontbonne | 1348.9 | 100 |
+| 28 | Cristo Rey | 1215.5 | 104 |
 
 ### Division 5
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Boston International | 1650.0 | 6 |
-| 2 | Seekonk | 1632.7 | 7 |
-| 3 | Dennis-Yarmouth | 1631.3 | 9 |
-| 4 | Ipswich | 1623.8 | 11 |
+| 2 | Seekonk | 1632.7 | 8 |
+| 3 | Dennis-Yarmouth | 1631.3 | 10 |
+| 4 | Ipswich | 1623.8 | 12 |
 | 5 | Snowden/Quincy Upper | 1596.6 | 16 |
 | 6 | Old Rochester | 1593.1 | 18 |
 | 7 | Manchester Essex | 1571.7 | 21 |
 | 8 | Brighton | 1568.2 | 23 |
-| 9 | Triton | 1542.0 | 35 |
-| 10 | North Reading | 1501.7 | 47 |
-| 11 | Winthrop | 1501.7 | 48 |
+| 9 | Triton | 1542.0 | 36 |
+| 10 | Winthrop | 1501.7 | 47 |
+| 11 | North Reading | 1501.7 | 48 |
 | 12 | Amesbury | 1497.6 | 49 |
-| 13 | Dighton-Rehoboth | 1478.6 | 55 |
-| 14 | Charlestown | 1474.6 | 58 |
-| 15 | Joseph Case | 1469.1 | 62 |
-| 16 | Fairhaven | 1466.0 | 63 |
+| 13 | Dighton-Rehoboth | 1478.6 | 56 |
+| 14 | Charlestown | 1474.6 | 59 |
+| 15 | Joseph Case | 1469.1 | 63 |
+| 16 | Fairhaven | 1466.0 | 64 |
 | 17 | Wareham | 1462.0 | 66 |
 | 18 | Martha’s Vineyard | 1455.6 | 68 |
 | 19 | Tri-County | 1452.7 | 70 |
-| 20 | West Bridgewater | 1438.8 | 75 |
-| 21 | Millis | 1436.8 | 76 |
-| 22 | East Boston | 1434.7 | 78 |
-| 23 | New Mission | 1428.6 | 82 |
-| 24 | TechBoston | 1424.9 | 84 |
-| 25 | Hamilton-Wenham | 1422.3 | 87 |
-| 26 | Pentucket | 1401.3 | 91 |
-| 27 | Lynnfield | 1392.8 | 96 |
+| 20 | West Bridgewater | 1438.8 | 77 |
+| 21 | Millis | 1436.8 | 78 |
+| 22 | East Boston | 1434.7 | 80 |
+| 23 | New Mission | 1428.6 | 85 |
+| 24 | TechBoston | 1424.9 | 87 |
+| 25 | Hamilton-Wenham | 1422.3 | 90 |
+| 26 | Pentucket | 1401.3 | 94 |
+| 27 | Lynnfield | 1392.8 | 97 |
 
 ### Other teams
 
@@ -255,4 +265,4 @@ Non-MIAA opponents and teams without a known division.
 
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
-| CASH | 1431.2 | 80 | unknown |
+| CASH | 1431.2 | 83 | unknown |

@@ -1,6 +1,6 @@
 # Girls Gymnastics - 2026 Season
 
-Generated: 2026-12-10 23:22
+Generated: 2026-12-11 23:52
 
 ## Upcoming Games
 
@@ -9,8 +9,9 @@ Generated: 2026-12-10 23:22
 
 ## Recent Games
 
-*No games in the last 7 days*
-
+| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
+|------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-10 | Andover/North Reading | 140 | Methuen | 115 | +6.4 | +24.8 |
 
 ## Current Elo Ratings
 
@@ -36,45 +37,46 @@ Generated: 2026-12-10 23:22
 | 18 | Wellesley | 1531.2 |
 | 19 | Reading | 1528.5 |
 | 20 | Beverly | 1527.9 |
-| 21 | Bridgewater-Raynham/West Bridgewater | 1522.5 |
-| 22 | Whitman-Hanson | 1520.3 |
-| 23 | Pembroke/Silver Lake | 1518.3 |
-| 24 | Malden | 1518.0 |
-| 25 | MADS | 1515.0 |
-| 26 | Winchester | 1514.5 |
-| 27 | North Attleborough | 1514.1 |
-| 28 | Arlington | 1499.2 |
-| 29 | Middleborough | 1494.0 |
-| 30 | Burlington | 1493.6 |
-| 31 | Tewksbury | 1492.4 |
-| 32 | Marblehead/Swampscott | 1486.5 |
-| 33 | Canton | 1485.9 |
-| 34 | Salem | 1484.1 |
-| 35 | Walpole | 1482.7 |
-| 36 | Braintree | 1480.2 |
-| 37 | King Philip | 1479.3 |
-| 38 | Melrose | 1477.9 |
-| 39 | Foxborough | 1476.8 |
-| 40 | Silver Lake | 1470.6 |
-| 41 | Wakefield | 1469.7 |
-| 42 | Algonquin | 1467.8 |
-| 43 | Wayland | 1467.5 |
-| 44 | Stoneham | 1465.1 |
-| 45 | Natick | 1463.6 |
-| 46 | Plymouth North/South | 1454.7 |
-| 47 | Peabody | 1453.8 |
-| 48 | Norwood | 1453.4 |
-| 49 | Bishop Fenwick | 1450.4 |
-| 50 | Norton | 1446.3 |
-| 51 | Needham | 1444.6 |
-| 52 | Cohasset/Norwell | 1437.4 |
-| 53 | Framingham | 1426.3 |
-| 54 | Hanover | 1398.0 |
-| 55 | Methuen | 1389.4 |
+| 21 | Andover/North Reading | 1527.7 |
+| 22 | Bridgewater-Raynham/West Bridgewater | 1522.5 |
+| 23 | Whitman-Hanson | 1520.3 |
+| 24 | Pembroke/Silver Lake | 1518.3 |
+| 25 | Malden | 1518.0 |
+| 26 | MADS | 1515.0 |
+| 27 | Winchester | 1514.5 |
+| 28 | North Attleborough | 1514.1 |
+| 29 | Arlington | 1499.2 |
+| 30 | Middleborough | 1494.0 |
+| 31 | Burlington | 1493.6 |
+| 32 | Tewksbury | 1492.4 |
+| 33 | Marblehead/Swampscott | 1486.5 |
+| 34 | Canton | 1485.9 |
+| 35 | Salem | 1484.1 |
+| 36 | Walpole | 1482.7 |
+| 37 | Braintree | 1480.2 |
+| 38 | King Philip | 1479.3 |
+| 39 | Melrose | 1477.9 |
+| 40 | Foxborough | 1476.8 |
+| 41 | Silver Lake | 1470.6 |
+| 42 | Wakefield | 1469.7 |
+| 43 | Algonquin | 1467.8 |
+| 44 | Wayland | 1467.5 |
+| 45 | Stoneham | 1465.1 |
+| 46 | Natick | 1463.6 |
+| 47 | Plymouth North/South | 1454.7 |
+| 48 | Peabody | 1453.8 |
+| 49 | Norwood | 1453.4 |
+| 50 | Bishop Fenwick | 1450.4 |
+| 51 | Norton | 1446.3 |
+| 52 | Needham | 1444.6 |
+| 53 | Cohasset/Norwell | 1437.4 |
+| 54 | Framingham | 1426.3 |
+| 55 | Hanover | 1398.0 |
 | 56 | Newton South | 1385.6 |
 | 57 | Scituate | 1379.1 |
 | 58 | Dracut | 1367.9 |
-| 59 | Lowell | 1336.4 |
+| 59 | Methuen | 1361.7 |
+| 60 | Lowell | 1336.4 |
 
 ## Elo Ratings by Division
 
@@ -94,22 +96,23 @@ Generated: 2026-12-10 23:22
 | 9 | North Andover | 1542.6 | 14 |
 | 10 | Reading | 1528.5 | 19 |
 | 11 | Beverly | 1527.9 | 20 |
-| 12 | Malden | 1518.0 | 24 |
-| 13 | Winchester | 1514.5 | 26 |
-| 14 | Arlington | 1499.2 | 28 |
-| 15 | Burlington | 1493.6 | 30 |
-| 16 | Tewksbury | 1492.4 | 31 |
-| 17 | Marblehead/Swampscott | 1486.5 | 32 |
-| 18 | Salem | 1484.1 | 34 |
-| 19 | Melrose | 1477.9 | 38 |
-| 20 | Wakefield | 1469.7 | 41 |
-| 21 | Stoneham | 1465.1 | 44 |
-| 22 | Peabody | 1453.8 | 47 |
-| 23 | Bishop Fenwick | 1450.4 | 49 |
-| 24 | Methuen | 1389.4 | 55 |
+| 12 | Andover/North Reading | 1527.7 | 21 |
+| 13 | Malden | 1518.0 | 25 |
+| 14 | Winchester | 1514.5 | 27 |
+| 15 | Arlington | 1499.2 | 29 |
+| 16 | Burlington | 1493.6 | 31 |
+| 17 | Tewksbury | 1492.4 | 32 |
+| 18 | Marblehead/Swampscott | 1486.5 | 33 |
+| 19 | Salem | 1484.1 | 35 |
+| 20 | Melrose | 1477.9 | 39 |
+| 21 | Wakefield | 1469.7 | 42 |
+| 22 | Stoneham | 1465.1 | 45 |
+| 23 | Peabody | 1453.8 | 48 |
+| 24 | Bishop Fenwick | 1450.4 | 50 |
 | 25 | Newton South | 1385.6 | 56 |
 | 26 | Dracut | 1367.9 | 58 |
-| 27 | Lowell | 1336.4 | 59 |
+| 27 | Methuen | 1361.7 | 59 |
+| 28 | Lowell | 1336.4 | 60 |
 
 ### Division S 1
 
@@ -123,25 +126,25 @@ Generated: 2026-12-10 23:22
 | 6 | Medway/Milford/Millis | 1535.9 | 16 |
 | 7 | Marlborough | 1532.2 | 17 |
 | 8 | Wellesley | 1531.2 | 18 |
-| 9 | Bridgewater-Raynham/West Bridgewater | 1522.5 | 21 |
-| 10 | Whitman-Hanson | 1520.3 | 22 |
-| 11 | Pembroke/Silver Lake | 1518.3 | 23 |
-| 12 | MADS | 1515.0 | 25 |
-| 13 | North Attleborough | 1514.1 | 27 |
-| 14 | Canton | 1485.9 | 33 |
-| 15 | Walpole | 1482.7 | 35 |
-| 16 | Braintree | 1480.2 | 36 |
-| 17 | King Philip | 1479.3 | 37 |
-| 18 | Foxborough | 1476.8 | 39 |
-| 19 | Algonquin | 1467.8 | 42 |
-| 20 | Natick | 1463.6 | 45 |
-| 21 | Plymouth North/South | 1454.7 | 46 |
-| 22 | Norwood | 1453.4 | 48 |
-| 23 | Norton | 1446.3 | 50 |
-| 24 | Needham | 1444.6 | 51 |
-| 25 | Cohasset/Norwell | 1437.4 | 52 |
-| 26 | Framingham | 1426.3 | 53 |
-| 27 | Hanover | 1398.0 | 54 |
+| 9 | Bridgewater-Raynham/West Bridgewater | 1522.5 | 22 |
+| 10 | Whitman-Hanson | 1520.3 | 23 |
+| 11 | Pembroke/Silver Lake | 1518.3 | 24 |
+| 12 | MADS | 1515.0 | 26 |
+| 13 | North Attleborough | 1514.1 | 28 |
+| 14 | Canton | 1485.9 | 34 |
+| 15 | Walpole | 1482.7 | 36 |
+| 16 | Braintree | 1480.2 | 37 |
+| 17 | King Philip | 1479.3 | 38 |
+| 18 | Foxborough | 1476.8 | 40 |
+| 19 | Algonquin | 1467.8 | 43 |
+| 20 | Natick | 1463.6 | 46 |
+| 21 | Plymouth North/South | 1454.7 | 47 |
+| 22 | Norwood | 1453.4 | 49 |
+| 23 | Norton | 1446.3 | 51 |
+| 24 | Needham | 1444.6 | 52 |
+| 25 | Cohasset/Norwell | 1437.4 | 53 |
+| 26 | Framingham | 1426.3 | 54 |
+| 27 | Hanover | 1398.0 | 55 |
 | 28 | Scituate | 1379.1 | 57 |
 
 ### Other teams
@@ -151,6 +154,6 @@ Non-MIAA opponents and teams without a known division.
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
 | Hopkinton | 1545.2 | 10 | unknown |
-| Middleborough | 1494.0 | 29 | unknown |
-| Silver Lake | 1470.6 | 40 | unknown |
-| Wayland | 1467.5 | 43 | unknown |
+| Middleborough | 1494.0 | 30 | unknown |
+| Silver Lake | 1470.6 | 41 | unknown |
+| Wayland | 1467.5 | 44 | unknown |

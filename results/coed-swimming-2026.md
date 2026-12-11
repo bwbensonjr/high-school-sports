@@ -1,6 +1,6 @@
 # Coed Swimming - 2026 Season
 
-Generated: 2026-12-10 23:22
+Generated: 2026-12-11 23:52
 
 ## Upcoming Games
 
@@ -9,8 +9,11 @@ Generated: 2026-12-10 23:22
 
 ## Recent Games
 
-*No games in the last 7 days*
-
+| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
+|------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-10 | O’Bryant | 84 | Somerville | 85 | +4.6 | -1.0 |
+| 2026-12-10 | East Boston | 51 | Revere | 32 | +2.6 | +19.0 |
+| 2026-12-10 | Algonquin | 98 | Worcester | 57 | +2.0 | +41.0 |
 
 ## Current Elo Ratings
 
@@ -25,33 +28,35 @@ Generated: 2026-12-10 23:22
 | 7 | Walpole | 1558.2 |
 | 8 | Boston Latin | 1556.2 |
 | 9 | Cambridge | 1552.1 |
-| 10 | Norwell | 1545.0 |
-| 11 | Methuen/Tewksbury | 1544.7 |
-| 12 | O’Bryant | 1536.9 |
+| 10 | Algonquin | 1549.7 |
+| 11 | Norwell | 1545.0 |
+| 12 | Methuen/Tewksbury | 1544.7 |
 | 13 | Haverhill | 1535.9 |
 | 14 | Catholic Memorial | 1535.0 |
 | 15 | Salem | 1525.9 |
-| 16 | Peabody | 1522.5 |
-| 17 | Lynn Tech | 1518.9 |
-| 18 | Archbishop Williams | 1514.2 |
-| 19 | Danvers | 1502.6 |
-| 20 | Masconomet | 1473.9 |
-| 21 | Lowell | 1472.8 |
-| 22 | Somerville | 1472.0 |
-| 23 | Billerica | 1469.3 |
-| 24 | Bishop Fenwick | 1466.1 |
-| 25 | Gloucester | 1464.3 |
-| 26 | Lynn Classical | 1461.9 |
-| 27 | Melrose | 1455.1 |
-| 28 | Braintree | 1445.1 |
-| 29 | Central Catholic | 1443.3 |
-| 30 | Arlington Catholic | 1442.8 |
-| 31 | Northeast | 1441.0 |
-| 32 | Swampscott | 1428.7 |
-| 33 | East Boston | 1406.4 |
-| 34 | Revere | 1390.8 |
-| 35 | Brockton | 1381.6 |
-| 36 | St. Mary’s | 1378.9 |
+| 16 | O’Bryant | 1523.2 |
+| 17 | Peabody | 1522.5 |
+| 18 | Lynn Tech | 1518.9 |
+| 19 | Archbishop Williams | 1514.2 |
+| 20 | Danvers | 1502.6 |
+| 21 | Somerville | 1485.7 |
+| 22 | Masconomet | 1473.9 |
+| 23 | Lowell | 1472.8 |
+| 24 | Billerica | 1469.3 |
+| 25 | Bishop Fenwick | 1466.1 |
+| 26 | Gloucester | 1464.3 |
+| 27 | Lynn Classical | 1461.9 |
+| 28 | Melrose | 1455.1 |
+| 29 | Worcester | 1453.6 |
+| 30 | Braintree | 1445.1 |
+| 31 | Central Catholic | 1443.3 |
+| 32 | East Boston | 1443.0 |
+| 33 | Arlington Catholic | 1442.8 |
+| 34 | Northeast | 1441.0 |
+| 35 | Swampscott | 1428.7 |
+| 36 | Brockton | 1381.6 |
+| 37 | St. Mary’s | 1378.9 |
+| 38 | Revere | 1354.3 |
 
 ## Elo Ratings by Division
 
