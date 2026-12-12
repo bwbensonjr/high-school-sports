@@ -1,6 +1,6 @@
 # Football - 2026 Season
 
-Generated: 2026-12-11 23:52
+Generated: 2026-12-12 22:38
 
 ## Upcoming Games
 
@@ -17,8 +17,6 @@ Generated: 2026-12-11 23:52
 | 2026-12-05 | Mansfield | 17 | Marshfield | 0 | +4.2 | +17.0 |
 | 2026-12-05 | Shawsheen | 34 | Foxborough | 35 | +14.5 | -1.0 |
 | 2026-12-05 | Norwell | 22 | Abington | 26 | +1.5 | -4.0 |
-| 2026-12-04 | Rockland | 25 | Amesbury | 38 | -17.6 | -13.0 |
-| 2026-12-04 | Lee | 14 | Nashoba Valley Tech | 7 | +17.6 | +7.0 |
 
 ## Current Elo Ratings
 

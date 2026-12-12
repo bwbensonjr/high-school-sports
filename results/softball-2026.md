@@ -1,6 +1,6 @@
 # Softball - 2026 Season
 
-Generated: 2026-12-11 23:52
+Generated: 2026-12-12 22:38
 
 ## Upcoming Games
 
@@ -186,8 +186,8 @@ Generated: 2026-12-11 23:52
 | 168 | Dover-Sherborn | 1500.0 |
 | 169 | Tiverton (R.I.) | 1500.0 |
 | 170 | St. John Paul II | 1500.0 |
-| 171 | Woodward | 1500.0 |
-| 172 | Prospect Hill | 1500.0 |
+| 171 | Prospect Hill | 1500.0 |
+| 172 | Woodward | 1500.0 |
 | 173 | Mt. Greylock | 1499.1 |
 | 174 | Smith/PV Chinese | 1498.5 |
 | 175 | Ayer Shirley | 1498.5 |
@@ -740,8 +740,8 @@ Non-MIAA opponents and teams without a known division.
 | Londonderry (N.H.) | 1513.6 | 158 | non-member |
 | Austin Prep | 1507.3 | 165 | non-member |
 | Tiverton (R.I.) | 1500.0 | 169 | non-member |
-| Woodward | 1500.0 | 171 | non-member |
-| Prospect Hill | 1500.0 | 172 | unknown |
+| Prospect Hill | 1500.0 | 171 | unknown |
+| Woodward | 1500.0 | 172 | non-member |
 | Choate | 1491.8 | 183 | non-member |
 | Mount St. Charles (R.I.) | 1489.0 | 187 | non-member |
 | Mount Anthony (Vt.) | 1488.6 | 188 | non-member |

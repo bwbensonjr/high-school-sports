@@ -1,6 +1,6 @@
 # Boys Skiing (Alpine) - 2026 Season
 
-Generated: 2026-12-11 23:52
+Generated: 2026-12-12 22:38
 
 ## Upcoming Games
 

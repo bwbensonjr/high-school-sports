@@ -1,11 +1,12 @@
 # Girls Wrestling - 2026 Season
 
-Generated: 2026-12-11 23:52
+Generated: 2026-12-12 22:38
 
 ## Upcoming Games
 
-*No upcoming games scheduled*
-
+| Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
+|------|------|-----------|-----------|------------|------------------|
+| 2026-12-22 | 6:00 P.M. | Agawam | Duggan Academy | 57.1% | +2.0 |
 
 ## Recent Games
 
@@ -18,8 +19,10 @@ Generated: 2026-12-11 23:52
 |------|------|------------|
 | 1 | Springfield Central | 1550.2 |
 | 2 | North Andover | 1509.2 |
-| 3 | Greater Lawrence | 1470.4 |
-| 4 | Framingham | 1470.2 |
+| 3 | Duggan Academy | 1500.0 |
+| 4 | Agawam | 1500.0 |
+| 5 | Greater Lawrence | 1470.4 |
+| 6 | Framingham | 1470.2 |
 
 ## Elo Ratings by Division
 
