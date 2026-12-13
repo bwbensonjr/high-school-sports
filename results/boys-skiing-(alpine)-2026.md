@@ -1,6 +1,6 @@
 # Boys Skiing (Alpine) - 2026 Season
 
-Generated: 2026-12-12 22:38
+Generated: 2026-12-13 22:06
 
 ## Upcoming Games
 
@@ -16,9 +16,9 @@ Generated: 2026-12-12 22:38
 
 | Rank | Team | Elo Rating |
 |------|------|------------|
-| 1 | Lincoln-Sudbury | 1500.0 |
+| 1 | Bedford | 1500.0 |
 | 2 | Nashoba | 1500.0 |
-| 3 | Bedford | 1500.0 |
+| 3 | Lincoln-Sudbury | 1500.0 |
 
 ## Elo Ratings by Division
 

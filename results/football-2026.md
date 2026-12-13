@@ -1,6 +1,6 @@
 # Football - 2026 Season
 
-Generated: 2026-12-12 22:38
+Generated: 2026-12-13 22:06
 
 ## Upcoming Games
 
@@ -13,10 +13,6 @@ Generated: 2026-12-12 22:38
 |------|-----------|-------|-----------|-------|------------------|---------------|
 | 2026-12-06 | Catholic Memorial | 37 | Billerica | 6 | -0.2 | +31.0 |
 | 2026-12-06 | Tewksbury | 21 | Walpole | 6 | +9.4 | +15.0 |
-| 2026-12-05 | St. John’s Prep | 41 | St. John’s (Shrewsbury) | 14 | +10.3 | +27.0 |
-| 2026-12-05 | Mansfield | 17 | Marshfield | 0 | +4.2 | +17.0 |
-| 2026-12-05 | Shawsheen | 34 | Foxborough | 35 | +14.5 | -1.0 |
-| 2026-12-05 | Norwell | 22 | Abington | 26 | +1.5 | -4.0 |
 
 ## Current Elo Ratings
 
