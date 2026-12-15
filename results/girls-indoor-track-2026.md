@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-13 22:06
+Generated: 2026-12-15 02:30
 
 ## Upcoming Games
 
@@ -35,11 +35,11 @@ Generated: 2026-12-13 22:06
 | 5 | Braintree | 1679.9 |
 | 6 | Boston International | 1650.0 |
 | 7 | Wellesley | 1642.1 |
-| 8 | Seekonk | 1632.7 |
-| 9 | Bishop Feehan | 1632.1 |
-| 10 | Dennis-Yarmouth | 1631.3 |
-| 11 | Central Catholic | 1624.5 |
-| 12 | Ipswich | 1623.8 |
+| 8 | Ipswich | 1642.0 |
+| 9 | Seekonk | 1632.7 |
+| 10 | Bishop Feehan | 1632.1 |
+| 11 | Dennis-Yarmouth | 1631.3 |
+| 12 | Central Catholic | 1624.5 |
 | 13 | Oliver Ames | 1622.5 |
 | 14 | King Philip | 1608.1 |
 | 15 | Latin Academy | 1607.5 |
@@ -78,8 +78,8 @@ Generated: 2026-12-13 22:06
 | 48 | Holliston | 1505.9 |
 | 49 | Canton | 1503.5 |
 | 50 | Essex Tech | 1501.7 |
-| 51 | North Reading | 1501.7 |
-| 52 | Winthrop | 1501.7 |
+| 51 | Winthrop | 1501.7 |
+| 52 | North Reading | 1501.7 |
 | 53 | Amesbury | 1497.6 |
 | 54 | Nauset | 1495.0 |
 | 55 | Chelmsford | 1493.9 |
@@ -131,9 +131,9 @@ Generated: 2026-12-13 22:06
 | 101 | Attleboro | 1401.5 |
 | 102 | Pentucket | 1401.3 |
 | 103 | Danvers | 1396.8 |
-| 104 | Lynnfield | 1392.8 |
-| 105 | Ursuline | 1383.8 |
-| 106 | Walpole | 1375.7 |
+| 104 | Ursuline | 1383.8 |
+| 105 | Walpole | 1375.7 |
+| 106 | Lynnfield | 1374.6 |
 | 107 | Apponequet | 1354.9 |
 | 108 | Fontbonne | 1348.9 |
 | 109 | Framingham | 1340.0 |
@@ -150,7 +150,7 @@ Generated: 2026-12-13 22:06
 |---------------|------|------------|--------------|
 | 1 | Newton North | 1760.2 | 2 |
 | 2 | Braintree | 1679.9 | 5 |
-| 3 | Central Catholic | 1624.5 | 11 |
+| 3 | Central Catholic | 1624.5 | 12 |
 | 4 | Lowell | 1553.3 | 31 |
 | 5 | Lexington | 1549.7 | 34 |
 | 6 | Andover | 1538.7 | 41 |
@@ -169,7 +169,7 @@ Generated: 2026-12-13 22:06
 |---------------|------|------------|--------------|
 | 1 | Peabody | 1701.6 | 3 |
 | 2 | Wellesley | 1642.1 | 7 |
-| 3 | Bishop Feehan | 1632.1 | 9 |
+| 3 | Bishop Feehan | 1632.1 | 10 |
 | 4 | King Philip | 1608.1 | 14 |
 | 5 | Plymouth North | 1576.2 | 20 |
 | 6 | Sharon | 1564.3 | 27 |
@@ -210,7 +210,7 @@ Generated: 2026-12-13 22:06
 | 18 | Hingham | 1423.5 | 97 |
 | 19 | North Attleborough | 1418.2 | 99 |
 | 20 | Mansfield | 1417.9 | 100 |
-| 21 | Walpole | 1375.7 | 106 |
+| 21 | Walpole | 1375.7 | 105 |
 
 ### Division 4
 
@@ -242,7 +242,7 @@ Generated: 2026-12-13 22:06
 | 24 | Bishop Stang | 1428.2 | 94 |
 | 25 | St. John Paul II | 1424.7 | 96 |
 | 26 | Danvers | 1396.8 | 103 |
-| 27 | Ursuline | 1383.8 | 105 |
+| 27 | Ursuline | 1383.8 | 104 |
 | 28 | Apponequet | 1354.9 | 107 |
 | 29 | Fontbonne | 1348.9 | 108 |
 | 30 | Cristo Rey | 1215.5 | 112 |
@@ -252,16 +252,16 @@ Generated: 2026-12-13 22:06
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Boston International | 1650.0 | 6 |
-| 2 | Seekonk | 1632.7 | 8 |
-| 3 | Dennis-Yarmouth | 1631.3 | 10 |
-| 4 | Ipswich | 1623.8 | 12 |
+| 2 | Ipswich | 1642.0 | 8 |
+| 3 | Seekonk | 1632.7 | 9 |
+| 4 | Dennis-Yarmouth | 1631.3 | 11 |
 | 5 | Snowden/Quincy Upper | 1596.6 | 16 |
 | 6 | Old Rochester | 1593.1 | 18 |
 | 7 | Manchester Essex | 1571.7 | 22 |
 | 8 | Brighton | 1568.2 | 24 |
 | 9 | Triton | 1542.0 | 40 |
-| 10 | North Reading | 1501.7 | 51 |
-| 11 | Winthrop | 1501.7 | 52 |
+| 10 | Winthrop | 1501.7 | 51 |
+| 11 | North Reading | 1501.7 | 52 |
 | 12 | Amesbury | 1497.6 | 53 |
 | 13 | Dighton-Rehoboth | 1478.6 | 60 |
 | 14 | Charlestown | 1474.6 | 63 |
@@ -277,7 +277,7 @@ Generated: 2026-12-13 22:06
 | 24 | TechBoston | 1424.9 | 95 |
 | 25 | Hamilton-Wenham | 1422.3 | 98 |
 | 26 | Pentucket | 1401.3 | 102 |
-| 27 | Lynnfield | 1392.8 | 104 |
+| 27 | Lynnfield | 1374.6 | 106 |
 
 ### Other teams
 

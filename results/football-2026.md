@@ -1,6 +1,6 @@
 # Football - 2026 Season
 
-Generated: 2026-12-13 22:06
+Generated: 2026-12-15 02:30
 
 ## Upcoming Games
 
@@ -9,10 +9,8 @@ Generated: 2026-12-13 22:06
 
 ## Recent Games
 
-| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
-|------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-12-06 | Catholic Memorial | 37 | Billerica | 6 | -0.2 | +31.0 |
-| 2026-12-06 | Tewksbury | 21 | Walpole | 6 | +9.4 | +15.0 |
+*No games in the last 7 days*
+
 
 ## Current Elo Ratings
 

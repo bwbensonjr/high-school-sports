@@ -1,6 +1,6 @@
 # Coed Swimming - 2026 Season
 
-Generated: 2026-12-13 22:06
+Generated: 2026-12-15 02:30
 
 ## Upcoming Games
 
@@ -11,6 +11,7 @@ Generated: 2026-12-13 22:06
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-14 | O’Bryant | 95 | Brockton | 68 | +7.7 | +27.0 |
 | 2026-12-10 | O’Bryant | 84 | Somerville | 85 | +4.6 | -1.0 |
 | 2026-12-10 | East Boston | 51 | Revere | 32 | +2.6 | +19.0 |
 | 2026-12-10 | Algonquin | 98 | Worcester | 57 | +2.0 | +41.0 |
@@ -29,12 +30,12 @@ Generated: 2026-12-13 22:06
 | 8 | Boston Latin | 1556.2 |
 | 9 | Cambridge | 1552.1 |
 | 10 | Algonquin | 1549.7 |
-| 11 | Norwell | 1545.0 |
-| 12 | Methuen/Tewksbury | 1544.7 |
-| 13 | Haverhill | 1535.9 |
-| 14 | Catholic Memorial | 1535.0 |
-| 15 | Salem | 1525.9 |
-| 16 | O’Bryant | 1523.2 |
+| 11 | O’Bryant | 1548.1 |
+| 12 | Norwell | 1545.0 |
+| 13 | Methuen/Tewksbury | 1544.7 |
+| 14 | Haverhill | 1535.9 |
+| 15 | Catholic Memorial | 1535.0 |
+| 16 | Salem | 1525.9 |
 | 17 | Peabody | 1522.5 |
 | 18 | Lynn Tech | 1518.9 |
 | 19 | Archbishop Williams | 1514.2 |
@@ -54,8 +55,8 @@ Generated: 2026-12-13 22:06
 | 33 | Arlington Catholic | 1442.8 |
 | 34 | Northeast | 1441.0 |
 | 35 | Swampscott | 1428.7 |
-| 36 | Brockton | 1381.6 |
-| 37 | St. Mary’s | 1378.9 |
+| 36 | St. Mary’s | 1378.9 |
+| 37 | Brockton | 1356.7 |
 | 38 | Revere | 1354.3 |
 
 ## Elo Ratings by Division

@@ -13,21 +13,21 @@ Cardinal Spellman,1611.3739916764503,4075,11,4,assigned,4
 Mansfield,1608.4705094493377,4230,12,3,assigned,4
 Bishop Feehan,1601.5501977692275,4042,13,2,assigned,1
 Old Rochester,1601.1301965596367,4301,14,5,assigned,2
-Archbishop Williams,1593.905978485425,4012,15,4,assigned,5
-Boston International,1589.0518243102044,4547,16,5,assigned,3
-Franklin,1583.7866779683907,4144,17,1,assigned,4
-Weymouth,1583.627851878986,4425,18,1,assigned,5
-Dover-Sherborn,1576.5593487337248,4118,19,4,assigned,6
-Falmouth,1575.4384336707317,4134,20,4,assigned,7
-TechBoston,1570.2211763044224,4117,21,5,assigned,4
-Hingham,1568.7803571485679,4171,22,3,assigned,5
-Joseph Case,1567.1670024544705,4078,23,5,assigned,5
-Holliston,1560.5219109904674,4174,24,4,assigned,8
-Lowell,1558.2592215225493,4216,25,1,assigned,6
-Swampscott,1557.4944250219726,4383,26,4,assigned,9
-Wakefield,1555.512647468496,4402,27,4,assigned,10
-Lexington,1553.168702121164,4209,28,1,assigned,7
-Lynnfield,1551.3718606365846,4223,29,5,assigned,6
+Lynnfield,1594.2375830927735,4223,15,5,assigned,3
+Archbishop Williams,1593.905978485425,4012,16,4,assigned,5
+Boston International,1589.0518243102044,4547,17,5,assigned,4
+Franklin,1583.7866779683907,4144,18,1,assigned,4
+Weymouth,1583.627851878986,4425,19,1,assigned,5
+Dover-Sherborn,1576.5593487337248,4118,20,4,assigned,6
+Falmouth,1575.4384336707317,4134,21,4,assigned,7
+TechBoston,1570.2211763044224,4117,22,5,assigned,5
+Hingham,1568.7803571485679,4171,23,3,assigned,5
+Joseph Case,1567.1670024544705,4078,24,5,assigned,6
+Holliston,1560.5219109904674,4174,25,4,assigned,8
+Lowell,1558.2592215225493,4216,26,1,assigned,6
+Swampscott,1557.4944250219726,4383,27,4,assigned,9
+Wakefield,1555.512647468496,4402,28,4,assigned,10
+Lexington,1553.168702121164,4209,29,1,assigned,7
 Dennis-Yarmouth,1551.0907005483532,4111,30,5,assigned,7
 Gloucester,1549.701878591297,4150,31,4,assigned,11
 Greater New Bedford,1548.748304394435,4156,32,3,assigned,6
@@ -41,57 +41,57 @@ North Quincy,1538.0740924253648,4287,39,2,assigned,3
 Southeastern,1536.6249967525778,4358,40,3,assigned,10
 Diman,1536.322734464139,4115,41,2,assigned,4
 Latin Academy,1530.6499025382545,4202,42,3,assigned,11
-Ipswich,1530.2245706748172,4190,43,5,assigned,8
-Marblehead,1529.242032201445,4231,44,3,assigned,12
-Peabody,1524.8474447962944,4306,45,2,assigned,5
-Central Catholic,1524.5773088457775,4081,46,1,assigned,8
-Seekonk,1522.844681615947,4344,47,5,assigned,9
-King Philip,1521.1632342626629,4197,48,2,assigned,6
-Norwood,1513.3799875793638,4297,49,3,assigned,13
-Amesbury,1505.9391096939491,4007,50,5,assigned,10
-Carver,1501.65,4077,51,5,assigned,11
-Arlington,1501.65,4013,52,1,assigned,9
-Dedham,1501.65,4108,53,4,assigned,14
-Bellingham,1501.65,4033,54,5,assigned,12
-Malden,1501.65,4227,55,2,assigned,7
-Norwell,1501.65,4296,56,5,assigned,13
-Stoneham,1501.65,4380,57,5,assigned,14
-Burlington,1501.65,4065,58,3,assigned,14
-Lynn Classical,1501.65,4220,59,3,assigned,15
-North Reading,1501.65,4288,60,5,assigned,15
-Lynn English,1501.65,4221,61,2,assigned,8
-Chelsea,1501.65,4086,62,3,assigned,16
-Ashland,1501.65,4015,63,3,assigned,17
-Rockland,1501.65,4331,64,5,assigned,16
-Nantucket,1501.65,4265,65,5,assigned,17
-Monomoy,1501.65,4706,66,,unknown,
-Lincoln-Sudbury,1501.65,4211,67,2,assigned,9
-Medway,1501.65,4243,68,5,assigned,18
-Essex Tech,1501.65,4745,69,2,assigned,10
-Bedford,1501.65,4031,70,3,assigned,18
-Boston Latin,1501.65,4049,71,1,assigned,10
-Middleborough,1501.65,4247,72,4,assigned,15
-Hull,1501.65,4184,73,5,assigned,19
-Somerville,1501.65,4351,74,3,assigned,19
-Concord-Carlisle,1501.65,4097,75,2,assigned,11
-Abington,1501.65,4002,76,5,assigned,20
-Melrose,1501.65,4244,77,3,assigned,20
-Revere,1501.65,4329,78,2,assigned,12
-Newton South,1501.65,4280,79,1,assigned,11
-Cambridge,1501.65,4067,80,1,assigned,12
-Weston,1501.65,4423,81,4,assigned,16
-Wayland,1501.65,4411,82,4,assigned,17
-Waltham,1501.65,4405,83,2,assigned,13
-Hopkinton,1501.65,4180,84,2,assigned,14
-Belmont,1501.65,4034,85,2,assigned,15
-Westford,1501.65,4421,86,2,assigned,16
-Randolph,1501.65,4327,87,5,assigned,21
-Bourne,1501.65,4050,88,5,assigned,22
-Andover,1501.65,4009,89,1,assigned,13
-Wilmington,1501.65,4432,90,5,assigned,23
-Mashpee,1501.65,4237,91,5,assigned,24
-Sandwich,1501.65,4340,92,5,assigned,25
-Beverly,1488.529507200587,4038,93,2,assigned,17
+Marblehead,1529.242032201445,4231,43,3,assigned,12
+Peabody,1524.8474447962944,4306,44,2,assigned,5
+Central Catholic,1524.5773088457775,4081,45,1,assigned,8
+Seekonk,1522.844681615947,4344,46,5,assigned,8
+King Philip,1521.1632342626629,4197,47,2,assigned,6
+Norwood,1513.3799875793638,4297,48,3,assigned,13
+Amesbury,1505.9391096939491,4007,49,5,assigned,9
+Carver,1501.65,4077,50,5,assigned,10
+Monomoy,1501.65,4706,51,,unknown,
+Cambridge,1501.65,4067,52,1,assigned,9
+Boston Latin,1501.65,4049,53,1,assigned,10
+Malden,1501.65,4227,54,2,assigned,7
+Medway,1501.65,4243,55,5,assigned,11
+Arlington,1501.65,4013,56,1,assigned,11
+Somerville,1501.65,4351,57,3,assigned,14
+Revere,1501.65,4329,58,2,assigned,8
+Lincoln-Sudbury,1501.65,4211,59,2,assigned,9
+Weston,1501.65,4423,60,4,assigned,14
+Sandwich,1501.65,4340,61,5,assigned,12
+Bellingham,1501.65,4033,62,5,assigned,13
+Randolph,1501.65,4327,63,5,assigned,14
+Middleborough,1501.65,4247,64,4,assigned,15
+Hopkinton,1501.65,4180,65,2,assigned,10
+Chelsea,1501.65,4086,66,3,assigned,15
+Bedford,1501.65,4031,67,3,assigned,16
+Wilmington,1501.65,4432,68,5,assigned,15
+Rockland,1501.65,4331,69,5,assigned,16
+Ashland,1501.65,4015,70,3,assigned,17
+Lynn Classical,1501.65,4220,71,3,assigned,18
+Westford,1501.65,4421,72,2,assigned,11
+Waltham,1501.65,4405,73,2,assigned,12
+Lynn English,1501.65,4221,74,2,assigned,13
+Essex Tech,1501.65,4745,75,2,assigned,14
+Dedham,1501.65,4108,76,4,assigned,16
+Belmont,1501.65,4034,77,2,assigned,15
+Norwell,1501.65,4296,78,5,assigned,17
+Wayland,1501.65,4411,79,4,assigned,17
+Newton South,1501.65,4280,80,1,assigned,12
+Mashpee,1501.65,4237,81,5,assigned,18
+Bourne,1501.65,4050,82,5,assigned,19
+Nantucket,1501.65,4265,83,5,assigned,20
+Abington,1501.65,4002,84,5,assigned,21
+Stoneham,1501.65,4380,85,5,assigned,22
+Andover,1501.65,4009,86,1,assigned,13
+Melrose,1501.65,4244,87,3,assigned,19
+Burlington,1501.65,4065,88,3,assigned,20
+Concord-Carlisle,1501.65,4097,89,2,assigned,16
+North Reading,1501.65,4288,90,5,assigned,23
+Hull,1501.65,4184,91,5,assigned,24
+Beverly,1488.529507200587,4038,92,2,assigned,17
+Ipswich,1487.3588482186283,4190,93,5,assigned,25
 Nauset,1485.1845615012053,4271,94,4,assigned,18
 Pentucket,1481.3996209876088,4309,95,5,assigned,26
 Triton,1477.9271603381035,4395,96,5,assigned,27
@@ -115,8 +115,8 @@ Woburn,1450.1312978788362,4438,113,2,assigned,21
 New Mission,1449.2100666628983,4494,114,5,assigned,34
 Watertown,1447.7873525315042,4409,115,4,assigned,24
 Scituate,1444.5311943394213,4343,116,4,assigned,25
-West Bridgewater,1440.6974913992826,4415,117,5,assigned,35
-North Quincy/Quincy,1440.6974913992826,4287,118,2,assigned,22
+North Quincy/Quincy,1440.6974913992826,4287,117,2,assigned,22
+West Bridgewater,1440.6974913992826,4415,118,5,assigned,35
 Braintree,1439.3091635634992,4051,119,1,assigned,14
 Wareham,1436.9836274455938,4407,120,5,assigned,36
 Apponequet,1436.4788793943794,4011,121,4,assigned,26

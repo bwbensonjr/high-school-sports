@@ -1,17 +1,15 @@
 # Boys Wrestling - 2026 Season
 
-Generated: 2026-12-13 22:06
+Generated: 2026-12-15 02:30
 
 ## Upcoming Games
 
 | Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
 |------|------|-----------|-----------|------------|------------------|
-| 2026-12-13 | 12:01 A.M. | Excel Academy | Middleborough | 50.6% | +0.2 |
 | 2026-12-15 | 5:30 P.M. | Newton South | Newton North | 57.1% | +2.0 |
 | 2026-12-15 | 6:00 P.M. | Springfield Central | Hampden Charter East | 57.1% | +2.0 |
 | 2026-12-15 | 6:00 P.M. | Silver Lake | Plymouth South | 57.1% | +2.0 |
 | 2026-12-15 | 7:00 P.M. | Burlington | Lexington | 52.8% | +0.8 |
-| 2026-12-16 | 6:30 P.M. | Lynnfield/North Reading | Worcester Tech | 63.8% | +3.9 |
 | 2026-12-16 | 6:30 P.M. | Leominster | Quabbin | 57.1% | +2.0 |
 | 2026-12-16 | 6:30 P.M. | Shawsheen | Northeast/Bishop Fenwick | 63.4% | +3.8 |
 | 2026-12-16 | 6:30 P.M. | Shepherd Hill | Algonquin | 57.1% | +2.0 |
@@ -22,9 +20,9 @@ Generated: 2026-12-13 22:06
 | 2026-12-16 | 7:00 P.M. | Westfield/Westfield Tech | Franklin County Tech | 57.1% | +2.0 |
 | 2026-12-16 | 7:00 P.M. | Pathfinder | Springfield International | 57.1% | +2.0 |
 | 2026-12-16 | 7:00 P.M. | Norwood | Ashland | 57.1% | +2.0 |
-| 2026-12-16 | 7:00 P.M. | Durfee | Nauset | 50.0% | -0.0 |
-| 2026-12-16 | 6:30 P.M. | Nashoba | North Middlesex | 54.1% | +1.1 |
+| 2026-12-16 | 7:00 P.M. | Watertown | Quincy Upper | 57.1% | +2.0 |
 | 2026-12-16 | 7:00 P.M. | Cambridge | Newton South | 57.1% | +2.0 |
+| 2026-12-16 | 6:30 P.M. | Lynnfield/North Reading | Worcester Tech | 63.8% | +3.9 |
 | 2026-12-16 | 7:00 P.M. | Weymouth | Walpole | 48.8% | -0.3 |
 | 2026-12-16 | 7:00 P.M. | Norton | Hopkinton | 57.1% | +2.0 |
 | 2026-12-16 | 7:00 P.M. | Bristol-Plymouth | Upper Cape | 50.7% | +0.2 |
@@ -33,10 +31,12 @@ Generated: 2026-12-13 22:06
 | 2026-12-16 | 7:00 P.M. | Mt. Greylock/McCann Tech | Monument Mtn. | 57.1% | +2.0 |
 | 2026-12-16 | 7:00 P.M. | Belchertown | Minnechaug | 57.1% | +2.0 |
 | 2026-12-16 | 7:00 P.M. | Frontier | Holyoke | 57.1% | +2.0 |
-| 2026-12-16 | 7:00 P.M. | Watertown | Quincy Upper | 57.1% | +2.0 |
+| 2026-12-16 | 7:00 P.M. | Wellesley | Newton North | 57.1% | +2.0 |
+| 2026-12-16 | 7:00 P.M. | Woburn | Lexington | 61.1% | +3.1 |
+| 2026-12-16 | 7:00 P.M. | Durfee | Nauset | 50.0% | -0.0 |
+| 2026-12-16 | 6:30 P.M. | Nashoba | North Middlesex | 54.1% | +1.1 |
 | 2026-12-16 | 6:00 P.M. | Mt. Everett | Taconic | 57.1% | +2.0 |
-| 2026-12-16 | 6:00 P.M. | Hingham | Pembroke | 57.1% | +2.0 |
-| 2026-12-16 | 6:00 P.M. | Methuen | Billerica | 57.1% | +2.0 |
+| 2026-12-16 | 6:00 P.M. | Central Catholic | Tewksbury | 63.8% | +3.9 |
 | 2026-12-16 | 12:01 A.M. | Bristol Aggie/D-R | Southeastern | 57.1% | +2.0 |
 | 2026-12-16 | 12:01 A.M. | Stoughton | Foxborough | 63.0% | +3.7 |
 | 2026-12-16 | 12:01 A.M. | Plymouth North | Greater New Bedford | 57.1% | +2.0 |
@@ -47,9 +47,8 @@ Generated: 2026-12-13 22:06
 | 2026-12-16 | 5:00 P.M. | Lowell | Lawrence | 53.0% | +0.8 |
 | 2026-12-16 | 5:30 P.M. | Triton | Malden/Everett | 74.8% | +7.6 |
 | 2026-12-16 | 5:30 P.M. | Saugus/Peabody | Danvers | 74.9% | +7.6 |
-| 2026-12-16 | 5:30 P.M. | Essex Tech / Masco | Wakefield | 57.1% | +2.0 |
 | 2026-12-16 | 5:30 P.M. | Marlborough | Tyngsborough/Dracut | 56.4% | +1.8 |
-| 2026-12-16 | 6:00 P.M. | Brookline | Braintree | 57.1% | +2.0 |
+| 2026-12-16 | 5:30 P.M. | Essex Tech / Masco | Wakefield | 57.1% | +2.0 |
 | 2026-12-16 | 6:00 P.M. | Sharon | Franklin | 57.1% | +2.0 |
 | 2026-12-16 | 6:00 P.M. | Boston Latin | Wayland | 40.4% | -2.7 |
 | 2026-12-16 | 6:00 P.M. | Whitman-Hanson | Bridgewater-Raynham | 72.4% | +6.7 |
@@ -59,42 +58,42 @@ Generated: 2026-12-13 22:06
 | 2026-12-16 | 6:00 P.M. | Duxbury | Xaverian | 57.1% | +2.0 |
 | 2026-12-16 | 6:00 P.M. | Winchester | Reading | 57.1% | +2.0 |
 | 2026-12-16 | 6:00 P.M. | Concord-Carlisle | Lincoln-Sudbury | 51.3% | +0.4 |
-| 2026-12-16 | 7:00 P.M. | Wellesley | Newton North | 57.1% | +2.0 |
-| 2026-12-16 | 6:00 P.M. | Central Catholic | Tewksbury | 63.8% | +3.9 |
-| 2026-12-16 | 7:00 P.M. | Woburn | Lexington | 61.1% | +3.1 |
-| 2026-12-17 | 6:00 P.M. | Rockland | Scituate | 57.1% | +2.0 |
+| 2026-12-16 | 6:00 P.M. | Hingham | Pembroke | 57.1% | +2.0 |
+| 2026-12-16 | 6:00 P.M. | Methuen | Billerica | 57.1% | +2.0 |
+| 2026-12-16 | 6:00 P.M. | Brookline | Braintree | 57.1% | +2.0 |
 | 2026-12-17 | 4:30 P.M. | Excel Academy | East Boston | 57.1% | +2.0 |
+| 2026-12-17 | 6:00 P.M. | Rockland | Scituate | 57.1% | +2.0 |
+| 2026-12-18 | 4:30 P.M. | Silver Lake | Hanover | 57.1% | +2.0 |
+| 2026-12-18 | 10:00 A.M. | Lowell | Lawrence | 53.0% | +0.8 |
 | 2026-12-18 | 12:01 A.M. | Lowell | Middleborough | 50.6% | +0.2 |
 | 2026-12-18 | 12:01 A.M. | Lowell | Westford | 47.0% | -0.8 |
 | 2026-12-18 | 12:01 A.M. | Nashoba | Duxbury | 49.2% | -0.2 |
-| 2026-12-18 | 10:00 A.M. | Lowell | Lawrence | 53.0% | +0.8 |
-| 2026-12-18 | 4:30 P.M. | Silver Lake | Hanover | 57.1% | +2.0 |
-| 2026-12-19 | 9:00 A.M. | Simsbury (Conn.) | Franklin County Tech | 57.1% | +2.0 |
 | 2026-12-19 | 11:00 A.M. | Springfield International | Putnam | 57.1% | +2.0 |
 | 2026-12-19 | 10:30 A.M. | Marshfield | Toll Gate (R.I.) | 57.1% | +2.0 |
 | 2026-12-19 | 10:00 A.M. | Whitman-Hanson | Upper Cape | 50.7% | +0.2 |
 | 2026-12-19 | 10:00 A.M. | Barnstable | Brockton | 62.4% | +3.5 |
 | 2026-12-19 | 10:00 A.M. | Hingham | Taunton | 57.1% | +2.0 |
+| 2026-12-19 | 9:00 A.M. | Weymouth | Norwood | 48.8% | -0.3 |
 | 2026-12-19 | 9:00 A.M. | Bristol-Plymouth | Plymouth North | 57.1% | +2.0 |
-| 2026-12-19 | 9:00 A.M. | Mansfield | Barnstable | 51.8% | +0.5 |
 | 2026-12-19 | 9:00 A.M. | Wayland | Bellingham | 72.4% | +6.7 |
+| 2026-12-19 | 9:00 A.M. | Mansfield | Barnstable | 51.8% | +0.5 |
 | 2026-12-19 | 9:00 A.M. | Longmeadow | Chicopee | 57.1% | +2.0 |
 | 2026-12-19 | 9:00 A.M. | Danvers | Essex Tech / Masco | 37.4% | -3.6 |
 | 2026-12-19 | 12:01 A.M. | Lowell | Middleborough | 50.6% | +0.2 |
 | 2026-12-19 | 12:01 A.M. | Lowell | Westford | 47.0% | -0.8 |
-| 2026-12-19 | 9:00 A.M. | Weymouth | Norwood | 48.8% | -0.3 |
+| 2026-12-19 | 9:00 A.M. | Simsbury (Conn.) | Franklin County Tech | 57.1% | +2.0 |
 | 2026-12-21 | 7:00 P.M. | Norwood | Bellingham | 57.1% | +2.0 |
+| 2026-12-22 | 6:00 P.M. | South Shore Voc-Tech | Atlantis Charter | 68.5% | +5.4 |
+| 2026-12-22 | 7:00 P.M. | East Longmeadow | Mahar | 57.1% | +2.0 |
 | 2026-12-22 | 7:00 P.M. | Tri-County | Upper Cape | 50.7% | +0.2 |
 | 2026-12-22 | 6:30 P.M. | Holliston | Norton | 65.1% | +4.3 |
+| 2026-12-22 | 6:00 P.M. | Franklin | Xaverian | 57.1% | +2.0 |
 | 2026-12-22 | 7:00 P.M. | Agawam | Duggan Academy | 57.1% | +2.0 |
-| 2026-12-22 | 7:00 P.M. | East Longmeadow | Mahar | 57.1% | +2.0 |
-| 2026-12-22 | 6:00 P.M. | South Shore Voc-Tech | Atlantis Charter | 68.5% | +5.4 |
-| 2026-12-22 | 12:01 A.M. | Sandwich | Carver | 55.7% | +1.6 |
-| 2026-12-22 | 6:00 P.M. | Bristol Aggie/D-R | Bristol-Plymouth | 57.1% | +2.0 |
 | 2026-12-22 | 6:00 P.M. | Greater New Bedford | Southeastern | 57.1% | +2.0 |
 | 2026-12-22 | 4:30 P.M. | Keefe Tech | Concord-Carlisle | 67.3% | +5.0 |
 | 2026-12-22 | 4:30 P.M. | Randolph | Quincy/North Quincy | 57.1% | +2.0 |
-| 2026-12-22 | 6:00 P.M. | Franklin | Xaverian | 57.1% | +2.0 |
+| 2026-12-22 | 12:01 A.M. | Sandwich | Carver | 55.7% | +1.6 |
+| 2026-12-22 | 6:00 P.M. | Bristol Aggie/D-R | Bristol-Plymouth | 57.1% | +2.0 |
 | 2026-12-23 | 4:30 P.M. | Athol | Hampden Charter East | 57.1% | +2.0 |
 | 2026-12-23 | 5:00 P.M. | Boston Latin | Holliston | 48.8% | -0.3 |
 | 2026-12-23 | 5:00 P.M. | South Hadley | Belchertown | 57.1% | +2.0 |
@@ -104,11 +103,11 @@ Generated: 2026-12-13 22:06
 | 2026-12-23 | 6:00 P.M. | Ludlow | Pathfinder | 57.1% | +2.0 |
 | 2026-12-23 | 6:00 P.M. | Central Catholic | Billerica | 63.8% | +3.9 |
 | 2026-12-23 | 6:00 P.M. | Methuen | Haverhill | 57.1% | +2.0 |
-| 2026-12-23 | 4:30 P.M. | Burlington | Arlington | 52.8% | +0.8 |
-| 2026-12-23 | 6:00 P.M. | Andover | Lowell | 50.2% | +0.1 |
-| 2026-12-23 | 4:30 P.M. | East Boston | Cohasset | 57.1% | +2.0 |
 | 2026-12-23 | 6:30 P.M. | Ashland | Dedham | 57.1% | +2.0 |
+| 2026-12-23 | 6:00 P.M. | Andover | Lowell | 50.2% | +0.1 |
+| 2026-12-23 | 4:30 P.M. | Burlington | Arlington | 52.8% | +0.8 |
 | 2026-12-23 | 4:00 P.M. | Mansfield | Stoughton | 57.1% | +2.0 |
+| 2026-12-23 | 4:30 P.M. | Saugus/Peabody | Silver Lake | 57.1% | +2.0 |
 | 2026-12-23 | 3:30 P.M. | Springfield Central | Monty Tech/Fitchburg | 57.1% | +2.0 |
 | 2026-12-23 | 3:05 P.M. | Watertown | Cambridge | 57.1% | +2.0 |
 | 2026-12-23 | 3:00 P.M. | Tyngsborough/Dracut | Gloucester | 57.9% | +2.2 |
@@ -119,8 +118,9 @@ Generated: 2026-12-13 22:06
 | 2026-12-23 | 12:00 P.M. | West Springfield | Holyoke | 57.1% | +2.0 |
 | 2026-12-23 | 9:30 A.M. | Weymouth | Hingham | 48.8% | -0.3 |
 | 2026-12-23 | 12:01 A.M. | BC High | Duxbury | 57.1% | +2.0 |
-| 2026-12-23 | 4:30 P.M. | Saugus/Peabody | Silver Lake | 57.1% | +2.0 |
 | 2026-12-23 | 7:00 P.M. | Longmeadow | Franklin County Tech | 57.1% | +2.0 |
+| 2026-12-23 | 4:30 P.M. | East Boston | Cohasset | 57.1% | +2.0 |
+| 2026-12-24 | 10:00 A.M. | Wayland | Lincoln-Sudbury | 72.4% | +6.7 |
 
 ## Recent Games
 
@@ -196,119 +196,119 @@ Generated: 2026-12-13 22:06
 | 25 | Carver | 1510.5 |
 | 26 | Thayer | 1507.0 |
 | 27 | Tyngsborough/Dracut | 1505.2 |
-| 28 | Mansfield | 1500.0 |
-| 29 | Stoughton | 1500.0 |
-| 30 | Oliver Ames | 1500.0 |
-| 31 | Brockton | 1500.0 |
-| 32 | Tri-County | 1500.0 |
-| 33 | Excel Academy | 1500.0 |
-| 34 | Cambridge | 1500.0 |
-| 35 | Newton North | 1500.0 |
-| 36 | Salem (N.H.) | 1500.0 |
-| 37 | Springfield Central | 1500.0 |
-| 38 | Shepherd Hill | 1500.0 |
-| 39 | East Boston | 1500.0 |
-| 40 | Wakefield | 1500.0 |
-| 41 | South Shore Voc-Tech | 1500.0 |
-| 42 | Essex Tech / Masco | 1500.0 |
-| 43 | Dedham | 1500.0 |
-| 44 | Saugus/Peabody | 1500.0 |
-| 45 | Bellingham | 1500.0 |
-| 46 | Taconic | 1500.0 |
-| 47 | Minnechaug | 1500.0 |
-| 48 | Bristol Aggie/D-R | 1500.0 |
-| 49 | Quabbin | 1500.0 |
-| 50 | Latin Academy | 1500.0 |
+| 28 | Plymouth South | 1500.0 |
+| 29 | Brookline | 1500.0 |
+| 30 | Taunton | 1500.0 |
+| 31 | Silver Lake | 1500.0 |
+| 32 | Brockton | 1500.0 |
+| 33 | Lincoln-Sudbury | 1500.0 |
+| 34 | Belchertown | 1500.0 |
+| 35 | South Shore Voc-Tech | 1500.0 |
+| 36 | Bellingham | 1500.0 |
+| 37 | Saugus/Peabody | 1500.0 |
+| 38 | Sandwich | 1500.0 |
+| 39 | Shawsheen | 1500.0 |
+| 40 | Latin Academy | 1500.0 |
+| 41 | Springfield Central | 1500.0 |
+| 42 | Southeastern | 1500.0 |
+| 43 | Greater New Bedford | 1500.0 |
+| 44 | North Andover | 1500.0 |
+| 45 | Leominster | 1500.0 |
+| 46 | Hampden Charter East | 1500.0 |
+| 47 | Monty Tech/Fitchburg | 1500.0 |
+| 48 | Hanover | 1500.0 |
+| 49 | West Springfield | 1500.0 |
+| 50 | Mahar | 1500.0 |
 | 51 | Newton South | 1500.0 |
-| 52 | Plymouth South | 1500.0 |
-| 53 | Hanover | 1500.0 |
-| 54 | Pioneer Valley Chinese Immersion | 1500.0 |
-| 55 | North Andover | 1500.0 |
-| 56 | Scituate | 1500.0 |
-| 57 | Westfield/Westfield Tech | 1500.0 |
-| 58 | Hingham | 1500.0 |
-| 59 | Attleboro | 1500.0 |
-| 60 | Ludlow | 1500.0 |
-| 61 | South Hadley | 1500.0 |
-| 62 | Quincy/North Quincy | 1500.0 |
-| 63 | Wellesley | 1500.0 |
-| 64 | Athol | 1500.0 |
-| 65 | Xaverian | 1500.0 |
-| 66 | St. John’s (Shrewsbury) | 1500.0 |
-| 67 | Greater New Bedford | 1500.0 |
-| 68 | Frontier | 1500.0 |
-| 69 | Boston Latin | 1500.0 |
-| 70 | Pathfinder | 1500.0 |
-| 71 | Norton | 1500.0 |
-| 72 | Mt. Greylock/McCann Tech | 1500.0 |
-| 73 | Belchertown | 1500.0 |
-| 74 | Somerset Berkley | 1500.0 |
-| 75 | Lowell | 1500.0 |
-| 76 | Shawsheen | 1500.0 |
-| 77 | Sandwich | 1500.0 |
-| 78 | Quincy Upper | 1500.0 |
-| 79 | Lincoln-Sudbury | 1500.0 |
-| 80 | Whitman-Hanson | 1500.0 |
-| 81 | Pembroke | 1500.0 |
-| 82 | Springfield International | 1500.0 |
-| 83 | Mt. Everett | 1500.0 |
-| 84 | Monument Mtn. | 1500.0 |
-| 85 | Billerica | 1500.0 |
-| 86 | Worcester Tech | 1500.0 |
-| 87 | Natick | 1500.0 |
-| 88 | Lexington | 1500.0 |
-| 89 | Taunton | 1500.0 |
-| 90 | Malden/Everett | 1500.0 |
-| 91 | Braintree | 1500.0 |
-| 92 | Franklin County Tech | 1500.0 |
-| 93 | Duggan Academy | 1500.0 |
-| 94 | Winchester | 1500.0 |
-| 95 | Marlborough | 1500.0 |
-| 96 | Northbridge | 1500.0 |
-| 97 | Monty Tech/Fitchburg | 1500.0 |
-| 98 | North Attleborough | 1500.0 |
-| 99 | Beverly | 1500.0 |
-| 100 | East Longmeadow | 1500.0 |
-| 101 | Putnam | 1500.0 |
-| 102 | Silver Lake | 1500.0 |
-| 103 | Cohasset | 1500.0 |
-| 104 | Algonquin | 1500.0 |
-| 105 | Simsbury (Conn.) | 1500.0 |
-| 106 | Arlington | 1500.0 |
-| 107 | Leominster | 1500.0 |
-| 108 | Holyoke | 1500.0 |
-| 109 | Franklin | 1500.0 |
-| 110 | Duxbury | 1500.0 |
-| 111 | Randolph | 1500.0 |
-| 112 | West Springfield | 1500.0 |
-| 113 | Methuen | 1500.0 |
+| 52 | Athol | 1500.0 |
+| 53 | Taconic | 1500.0 |
+| 54 | Hingham | 1500.0 |
+| 55 | Westfield/Westfield Tech | 1500.0 |
+| 56 | Wellesley | 1500.0 |
+| 57 | Minnechaug | 1500.0 |
+| 58 | Longmeadow | 1500.0 |
+| 59 | Holyoke | 1500.0 |
+| 60 | Bristol Aggie/D-R | 1500.0 |
+| 61 | Tri-County | 1500.0 |
+| 62 | Rockland | 1500.0 |
+| 63 | Quincy/North Quincy | 1500.0 |
+| 64 | Pembroke | 1500.0 |
+| 65 | New Bedford | 1500.0 |
+| 66 | Ludlow | 1500.0 |
+| 67 | Lexington | 1500.0 |
+| 68 | Scituate | 1500.0 |
+| 69 | Algonquin | 1500.0 |
+| 70 | Dedham | 1500.0 |
+| 71 | Durfee | 1500.0 |
+| 72 | Pentucket | 1500.0 |
+| 73 | Somerset Berkley | 1500.0 |
+| 74 | Sharon | 1500.0 |
+| 75 | Duxbury | 1500.0 |
+| 76 | East Longmeadow | 1500.0 |
+| 77 | Frontier | 1500.0 |
+| 78 | Haverhill | 1500.0 |
+| 79 | Beverly | 1500.0 |
+| 80 | Duggan Academy | 1500.0 |
+| 81 | Malden/Everett | 1500.0 |
+| 82 | North Attleborough | 1500.0 |
+| 83 | Ashland | 1500.0 |
+| 84 | Winchester | 1500.0 |
+| 85 | Agawam | 1500.0 |
+| 86 | Northbridge | 1500.0 |
+| 87 | Marlborough | 1500.0 |
+| 88 | Reading | 1500.0 |
+| 89 | Whitman-Hanson | 1500.0 |
+| 90 | Shepherd Hill | 1500.0 |
+| 91 | Stoughton | 1500.0 |
+| 92 | Marshfield | 1500.0 |
+| 93 | Waltham | 1500.0 |
+| 94 | Essex Tech / Masco | 1500.0 |
+| 95 | Randolph | 1500.0 |
+| 96 | Pathfinder | 1500.0 |
+| 97 | Wakefield | 1500.0 |
+| 98 | Toll Gate (R.I.) | 1500.0 |
+| 99 | St. John’s (Shrewsbury) | 1500.0 |
+| 100 | Xaverian | 1500.0 |
+| 101 | Mansfield | 1500.0 |
+| 102 | Watertown | 1500.0 |
+| 103 | Franklin | 1500.0 |
+| 104 | Billerica | 1500.0 |
+| 105 | Tewksbury | 1500.0 |
+| 106 | Oliver Ames | 1500.0 |
+| 107 | Quabbin | 1500.0 |
+| 108 | East Boston | 1500.0 |
+| 109 | BC High | 1500.0 |
+| 110 | Pioneer Valley Chinese Immersion | 1500.0 |
+| 111 | Attleboro | 1500.0 |
+| 112 | Walpole | 1500.0 |
+| 113 | Boston Latin | 1500.0 |
 | 114 | Plymouth North | 1500.0 |
-| 115 | Waltham | 1500.0 |
-| 116 | Tewksbury | 1500.0 |
-| 117 | Watertown | 1500.0 |
-| 118 | Durfee | 1500.0 |
-| 119 | New Bedford | 1500.0 |
-| 120 | Hampden Charter East | 1500.0 |
-| 121 | Rockland | 1500.0 |
-| 122 | Chicopee | 1500.0 |
-| 123 | Pentucket | 1500.0 |
-| 124 | Toll Gate (R.I.) | 1500.0 |
-| 125 | Gloucester | 1500.0 |
-| 126 | Agawam | 1500.0 |
-| 127 | Mahar | 1500.0 |
-| 128 | Hopkinton | 1500.0 |
-| 129 | Ashland | 1500.0 |
-| 130 | Bristol-Plymouth | 1500.0 |
-| 131 | Haverhill | 1500.0 |
-| 132 | Southeastern | 1500.0 |
-| 133 | Walpole | 1500.0 |
-| 134 | Longmeadow | 1500.0 |
-| 135 | Brookline | 1500.0 |
-| 136 | Norwood | 1500.0 |
-| 137 | Marshfield | 1500.0 |
-| 138 | Reading | 1500.0 |
-| 139 | Sharon | 1500.0 |
-| 140 | BC High | 1500.0 |
+| 115 | Lowell | 1500.0 |
+| 116 | Cohasset | 1500.0 |
+| 117 | Springfield International | 1500.0 |
+| 118 | Franklin County Tech | 1500.0 |
+| 119 | Mt. Everett | 1500.0 |
+| 120 | Hopkinton | 1500.0 |
+| 121 | Norwood | 1500.0 |
+| 122 | Bristol-Plymouth | 1500.0 |
+| 123 | Gloucester | 1500.0 |
+| 124 | Newton North | 1500.0 |
+| 125 | Simsbury (Conn.) | 1500.0 |
+| 126 | Methuen | 1500.0 |
+| 127 | Mt. Greylock/McCann Tech | 1500.0 |
+| 128 | Braintree | 1500.0 |
+| 129 | Natick | 1500.0 |
+| 130 | South Hadley | 1500.0 |
+| 131 | Putnam | 1500.0 |
+| 132 | Cambridge | 1500.0 |
+| 133 | Chicopee | 1500.0 |
+| 134 | Arlington | 1500.0 |
+| 135 | Salem (N.H.) | 1500.0 |
+| 136 | Worcester Tech | 1500.0 |
+| 137 | Excel Academy | 1500.0 |
+| 138 | Monument Mtn. | 1500.0 |
+| 139 | Quincy Upper | 1500.0 |
+| 140 | Norton | 1500.0 |
 | 141 | Bedford / A-B | 1473.5 |
 | 142 | Middlesex | 1472.8 |
 | 143 | Mount St. Charles (R.I.) | 1471.0 |
@@ -346,12 +346,12 @@ Generated: 2026-12-13 22:06
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Wayland | 1617.4 | 4 |
-| 2 | Tri-County | 1500.0 | 32 |
-| 3 | Latin Academy | 1500.0 | 50 |
-| 4 | North Attleborough | 1500.0 | 98 |
-| 5 | Ashland | 1500.0 | 129 |
-| 6 | Walpole | 1500.0 | 133 |
-| 7 | Norwood | 1500.0 | 136 |
+| 2 | Latin Academy | 1500.0 | 40 |
+| 3 | Tri-County | 1500.0 | 61 |
+| 4 | North Attleborough | 1500.0 | 82 |
+| 5 | Ashland | 1500.0 | 83 |
+| 6 | Walpole | 1500.0 | 112 |
+| 7 | Norwood | 1500.0 | 121 |
 | 8 | Concord-Carlisle | 1459.2 | 151 |
 | 9 | Milton | 1399.3 | 165 |
 
@@ -361,34 +361,34 @@ Generated: 2026-12-13 22:06
 |---------------|------|------------|--------------|
 | 1 | Holliston | 1558.1 | 7 |
 | 2 | Keefe Tech | 1534.8 | 21 |
-| 3 | Dedham | 1500.0 | 43 |
-| 4 | Quabbin | 1500.0 | 49 |
-| 5 | Ludlow | 1500.0 | 60 |
-| 6 | South Hadley | 1500.0 | 61 |
-| 7 | Athol | 1500.0 | 64 |
-| 8 | Pathfinder | 1500.0 | 70 |
-| 9 | Norton | 1500.0 | 71 |
-| 10 | Belchertown | 1500.0 | 73 |
-| 11 | Quincy Upper | 1500.0 | 78 |
-| 12 | East Longmeadow | 1500.0 | 100 |
-| 13 | Hampden Charter East | 1500.0 | 120 |
-| 14 | Mahar | 1500.0 | 127 |
+| 3 | Belchertown | 1500.0 | 34 |
+| 4 | Hampden Charter East | 1500.0 | 46 |
+| 5 | Mahar | 1500.0 | 50 |
+| 6 | Athol | 1500.0 | 52 |
+| 7 | Ludlow | 1500.0 | 66 |
+| 8 | Dedham | 1500.0 | 70 |
+| 9 | East Longmeadow | 1500.0 | 76 |
+| 10 | Pathfinder | 1500.0 | 96 |
+| 11 | Quabbin | 1500.0 | 107 |
+| 12 | South Hadley | 1500.0 | 130 |
+| 13 | Quincy Upper | 1500.0 | 139 |
+| 14 | Norton | 1500.0 | 140 |
 | 15 | Foxborough | 1457.3 | 152 |
 
 ### Division CM 1
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Cambridge | 1500.0 | 34 |
-| 2 | Newton North | 1500.0 | 35 |
-| 3 | Newton South | 1500.0 | 51 |
-| 4 | Wellesley | 1500.0 | 63 |
-| 5 | Lexington | 1500.0 | 88 |
-| 6 | Malden/Everett | 1500.0 | 90 |
-| 7 | Winchester | 1500.0 | 94 |
-| 8 | Arlington | 1500.0 | 106 |
-| 9 | Waltham | 1500.0 | 115 |
-| 10 | Brookline | 1500.0 | 135 |
+| 1 | Brookline | 1500.0 | 29 |
+| 2 | Newton South | 1500.0 | 51 |
+| 3 | Wellesley | 1500.0 | 56 |
+| 4 | Lexington | 1500.0 | 67 |
+| 5 | Malden/Everett | 1500.0 | 81 |
+| 6 | Winchester | 1500.0 | 84 |
+| 7 | Waltham | 1500.0 | 93 |
+| 8 | Newton North | 1500.0 | 124 |
+| 9 | Cambridge | 1500.0 | 132 |
+| 10 | Arlington | 1500.0 | 134 |
 
 ### Division N 1
 
@@ -397,12 +397,12 @@ Generated: 2026-12-13 22:06
 | 1 | Greater Lowell | 1557.8 | 8 |
 | 2 | Central Catholic | 1548.6 | 11 |
 | 3 | Lawrence | 1529.3 | 22 |
-| 4 | Essex Tech / Masco | 1500.0 | 42 |
-| 5 | North Andover | 1500.0 | 55 |
-| 6 | Lowell | 1500.0 | 75 |
-| 7 | Shawsheen | 1500.0 | 76 |
-| 8 | Methuen | 1500.0 | 113 |
-| 9 | Haverhill | 1500.0 | 131 |
+| 4 | Shawsheen | 1500.0 | 39 |
+| 5 | North Andover | 1500.0 | 44 |
+| 6 | Haverhill | 1500.0 | 78 |
+| 7 | Essex Tech / Masco | 1500.0 | 94 |
+| 8 | Lowell | 1500.0 | 115 |
+| 9 | Methuen | 1500.0 | 126 |
 | 10 | Andover | 1451.4 | 159 |
 
 ### Division N 2
@@ -411,11 +411,11 @@ Generated: 2026-12-13 22:06
 |---------------|------|------------|--------------|
 | 1 | Melrose | 1548.4 | 13 |
 | 2 | Woburn | 1528.2 | 23 |
-| 3 | Wakefield | 1500.0 | 40 |
-| 4 | Saugus/Peabody | 1500.0 | 44 |
-| 5 | Billerica | 1500.0 | 85 |
-| 6 | Beverly | 1500.0 | 99 |
-| 7 | Reading | 1500.0 | 138 |
+| 3 | Saugus/Peabody | 1500.0 | 37 |
+| 4 | Beverly | 1500.0 | 79 |
+| 5 | Reading | 1500.0 | 88 |
+| 6 | Wakefield | 1500.0 | 97 |
+| 7 | Billerica | 1500.0 | 104 |
 | 8 | Burlington | 1469.6 | 144 |
 | 9 | Northeast/Bishop Fenwick | 1454.9 | 154 |
 | 10 | Lynn Tech | 1454.3 | 156 |
@@ -429,12 +429,12 @@ Generated: 2026-12-13 22:06
 | 1 | Triton | 1639.2 | 2 |
 | 2 | Lynnfield/North Reading | 1548.4 | 12 |
 | 3 | Tyngsborough/Dracut | 1505.2 | 27 |
-| 4 | Excel Academy | 1500.0 | 33 |
-| 5 | Marlborough | 1500.0 | 95 |
-| 6 | Tewksbury | 1500.0 | 116 |
-| 7 | Watertown | 1500.0 | 117 |
-| 8 | Pentucket | 1500.0 | 123 |
-| 9 | Gloucester | 1500.0 | 125 |
+| 4 | Pentucket | 1500.0 | 72 |
+| 5 | Marlborough | 1500.0 | 87 |
+| 6 | Watertown | 1500.0 | 102 |
+| 7 | Tewksbury | 1500.0 | 105 |
+| 8 | Gloucester | 1500.0 | 123 |
+| 9 | Excel Academy | 1500.0 | 137 |
 | 10 | Weston | 1466.9 | 147 |
 | 11 | North Middlesex | 1466.1 | 148 |
 | 12 | Nashoba Valley Tech | 1454.7 | 155 |
@@ -445,17 +445,17 @@ Generated: 2026-12-13 22:06
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Brockton | 1500.0 | 31 |
-| 2 | Quincy/North Quincy | 1500.0 | 62 |
-| 3 | Xaverian | 1500.0 | 65 |
-| 4 | Boston Latin | 1500.0 | 69 |
-| 5 | Taunton | 1500.0 | 89 |
-| 6 | Braintree | 1500.0 | 91 |
-| 7 | Durfee | 1500.0 | 118 |
-| 8 | New Bedford | 1500.0 | 119 |
-| 9 | Bristol-Plymouth | 1500.0 | 130 |
-| 10 | Southeastern | 1500.0 | 132 |
-| 11 | BC High | 1500.0 | 140 |
+| 1 | Taunton | 1500.0 | 30 |
+| 2 | Brockton | 1500.0 | 32 |
+| 3 | Southeastern | 1500.0 | 42 |
+| 4 | Quincy/North Quincy | 1500.0 | 63 |
+| 5 | New Bedford | 1500.0 | 65 |
+| 6 | Durfee | 1500.0 | 71 |
+| 7 | Xaverian | 1500.0 | 100 |
+| 8 | BC High | 1500.0 | 109 |
+| 9 | Boston Latin | 1500.0 | 113 |
+| 10 | Bristol-Plymouth | 1500.0 | 122 |
+| 11 | Braintree | 1500.0 | 128 |
 | 12 | Weymouth | 1441.7 | 162 |
 | 13 | Bridgewater-Raynham | 1382.8 | 167 |
 
@@ -464,18 +464,18 @@ Generated: 2026-12-13 22:06
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Barnstable | 1537.8 | 20 |
-| 2 | Mansfield | 1500.0 | 28 |
-| 3 | Stoughton | 1500.0 | 29 |
-| 4 | Oliver Ames | 1500.0 | 30 |
-| 5 | Plymouth South | 1500.0 | 52 |
-| 6 | Hingham | 1500.0 | 58 |
-| 7 | Somerset Berkley | 1500.0 | 74 |
-| 8 | Whitman-Hanson | 1500.0 | 80 |
-| 9 | Silver Lake | 1500.0 | 102 |
-| 10 | Duxbury | 1500.0 | 110 |
-| 11 | Plymouth North | 1500.0 | 114 |
-| 12 | Marshfield | 1500.0 | 137 |
-| 13 | Sharon | 1500.0 | 139 |
+| 2 | Plymouth South | 1500.0 | 28 |
+| 3 | Silver Lake | 1500.0 | 31 |
+| 4 | Hingham | 1500.0 | 54 |
+| 5 | Somerset Berkley | 1500.0 | 73 |
+| 6 | Sharon | 1500.0 | 74 |
+| 7 | Duxbury | 1500.0 | 75 |
+| 8 | Whitman-Hanson | 1500.0 | 89 |
+| 9 | Stoughton | 1500.0 | 91 |
+| 10 | Marshfield | 1500.0 | 92 |
+| 11 | Mansfield | 1500.0 | 101 |
+| 12 | Oliver Ames | 1500.0 | 106 |
+| 13 | Plymouth North | 1500.0 | 114 |
 
 ### Division S 3
 
@@ -485,46 +485,46 @@ Generated: 2026-12-13 22:06
 | 2 | Middleborough | 1545.9 | 14 |
 | 3 | Upper Cape | 1545.2 | 16 |
 | 4 | Carver | 1510.5 | 25 |
-| 5 | South Shore Voc-Tech | 1500.0 | 41 |
-| 6 | Bristol Aggie/D-R | 1500.0 | 48 |
-| 7 | Hanover | 1500.0 | 53 |
-| 8 | Scituate | 1500.0 | 56 |
-| 9 | Sandwich | 1500.0 | 77 |
-| 10 | Pembroke | 1500.0 | 81 |
-| 11 | Cohasset | 1500.0 | 103 |
-| 12 | Randolph | 1500.0 | 111 |
-| 13 | Rockland | 1500.0 | 121 |
+| 5 | South Shore Voc-Tech | 1500.0 | 35 |
+| 6 | Sandwich | 1500.0 | 38 |
+| 7 | Hanover | 1500.0 | 48 |
+| 8 | Bristol Aggie/D-R | 1500.0 | 60 |
+| 9 | Rockland | 1500.0 | 62 |
+| 10 | Pembroke | 1500.0 | 64 |
+| 11 | Scituate | 1500.0 | 68 |
+| 12 | Randolph | 1500.0 | 95 |
+| 13 | Cohasset | 1500.0 | 116 |
 | 14 | Atlantis Charter | 1415.2 | 164 |
 
 ### Division W 2
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Shepherd Hill | 1500.0 | 38 |
-| 2 | Minnechaug | 1500.0 | 47 |
-| 3 | Westfield/Westfield Tech | 1500.0 | 57 |
-| 4 | Worcester Tech | 1500.0 | 86 |
-| 5 | Northbridge | 1500.0 | 96 |
-| 6 | Putnam | 1500.0 | 101 |
-| 7 | Algonquin | 1500.0 | 104 |
-| 8 | West Springfield | 1500.0 | 112 |
-| 9 | Chicopee | 1500.0 | 122 |
-| 10 | Agawam | 1500.0 | 126 |
-| 11 | Longmeadow | 1500.0 | 134 |
+| 1 | West Springfield | 1500.0 | 49 |
+| 2 | Westfield/Westfield Tech | 1500.0 | 55 |
+| 3 | Minnechaug | 1500.0 | 57 |
+| 4 | Longmeadow | 1500.0 | 58 |
+| 5 | Algonquin | 1500.0 | 69 |
+| 6 | Agawam | 1500.0 | 85 |
+| 7 | Northbridge | 1500.0 | 86 |
+| 8 | Shepherd Hill | 1500.0 | 90 |
+| 9 | Putnam | 1500.0 | 131 |
+| 10 | Chicopee | 1500.0 | 133 |
+| 11 | Worcester Tech | 1500.0 | 136 |
 
 ### Division W 3
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Taconic | 1500.0 | 46 |
-| 2 | Frontier | 1500.0 | 68 |
-| 3 | Mt. Greylock/McCann Tech | 1500.0 | 72 |
-| 4 | Springfield International | 1500.0 | 82 |
-| 5 | Mt. Everett | 1500.0 | 83 |
-| 6 | Monument Mtn. | 1500.0 | 84 |
-| 7 | Franklin County Tech | 1500.0 | 92 |
-| 8 | Duggan Academy | 1500.0 | 93 |
-| 9 | Holyoke | 1500.0 | 108 |
+| 1 | Taconic | 1500.0 | 53 |
+| 2 | Holyoke | 1500.0 | 59 |
+| 3 | Frontier | 1500.0 | 77 |
+| 4 | Duggan Academy | 1500.0 | 80 |
+| 5 | Springfield International | 1500.0 | 117 |
+| 6 | Franklin County Tech | 1500.0 | 118 |
+| 7 | Mt. Everett | 1500.0 | 119 |
+| 8 | Mt. Greylock/McCann Tech | 1500.0 | 127 |
+| 9 | Monument Mtn. | 1500.0 | 138 |
 
 ### Division WC 1
 
@@ -532,15 +532,15 @@ Generated: 2026-12-13 22:06
 |---------------|------|------------|--------------|
 | 1 | Chelmsford | 1625.9 | 3 |
 | 2 | Westford | 1571.2 | 6 |
-| 3 | Springfield Central | 1500.0 | 37 |
-| 4 | Bellingham | 1500.0 | 45 |
-| 5 | St. John’s (Shrewsbury) | 1500.0 | 66 |
-| 6 | Lincoln-Sudbury | 1500.0 | 79 |
-| 7 | Natick | 1500.0 | 87 |
-| 8 | Monty Tech/Fitchburg | 1500.0 | 97 |
-| 9 | Leominster | 1500.0 | 107 |
-| 10 | Franklin | 1500.0 | 109 |
-| 11 | Hopkinton | 1500.0 | 128 |
+| 3 | Lincoln-Sudbury | 1500.0 | 33 |
+| 4 | Bellingham | 1500.0 | 36 |
+| 5 | Springfield Central | 1500.0 | 41 |
+| 6 | Leominster | 1500.0 | 45 |
+| 7 | Monty Tech/Fitchburg | 1500.0 | 47 |
+| 8 | St. John’s (Shrewsbury) | 1500.0 | 99 |
+| 9 | Franklin | 1500.0 | 103 |
+| 10 | Hopkinton | 1500.0 | 120 |
+| 11 | Natick | 1500.0 | 129 |
 | 12 | Bedford / A-B | 1473.5 | 141 |
 
 ### Other teams
@@ -558,13 +558,13 @@ Non-MIAA opponents and teams without a known division.
 | Landmark | 1537.9 | 19 | non-member |
 | Greens Farms | 1518.1 | 24 | non-member |
 | Thayer | 1507.0 | 26 | non-member |
-| Salem (N.H.) | 1500.0 | 36 | non-member |
-| East Boston | 1500.0 | 39 | unknown |
-| Pioneer Valley Chinese Immersion | 1500.0 | 54 | unknown |
-| Attleboro | 1500.0 | 59 | unknown |
-| Greater New Bedford | 1500.0 | 67 | unknown |
-| Simsbury (Conn.) | 1500.0 | 105 | non-member |
-| Toll Gate (R.I.) | 1500.0 | 124 | non-member |
+| Greater New Bedford | 1500.0 | 43 | unknown |
+| Toll Gate (R.I.) | 1500.0 | 98 | non-member |
+| East Boston | 1500.0 | 108 | unknown |
+| Pioneer Valley Chinese Immersion | 1500.0 | 110 | unknown |
+| Attleboro | 1500.0 | 111 | unknown |
+| Simsbury (Conn.) | 1500.0 | 125 | non-member |
+| Salem (N.H.) | 1500.0 | 135 | non-member |
 | Middlesex | 1472.8 | 142 | non-member |
 | Mount St. Charles (R.I.) | 1471.0 | 143 | non-member |
 | Wheeler (R.I.) | 1469.2 | 145 | non-member |
