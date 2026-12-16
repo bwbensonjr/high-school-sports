@@ -1,12 +1,12 @@
 # Girls Hockey - 2026 Season
 
-Generated: 2026-12-15 02:30
+Generated: 2026-12-16 02:34
 
 ## Upcoming Games
 
 | Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
 |------|------|-----------|-----------|------------|------------------|
-| 2026-12-15 | 8:00 P.M. | Wakefield/Wilmington | Woburn | 27.8% | -1.2 |
+| 2026-12-16 | 3:00 P.M. | Martha’s Vineyard | Falmouth | 56.8% | +0.3 |
 | 2026-12-16 | 8:40 P.M. | Bishop Fenwick | Marblehead | 91.6% | +2.9 |
 | 2026-12-16 | 8:15 P.M. | Masconomet | Notre Dame (Hingham) | 1.4% | -5.2 |
 | 2026-12-16 | 7:50 P.M. | Silver Lake | Plymouth | 94.1% | +3.3 |
@@ -24,37 +24,36 @@ Generated: 2026-12-15 02:30
 | 2026-12-16 | 6:00 P.M. | Melrose | Reading | 14.5% | -2.2 |
 | 2026-12-16 | 6:30 P.M. | Brookline | Natick | 61.3% | +0.5 |
 | 2026-12-16 | 6:00 P.M. | Stoneham | Winchester | 1.4% | -5.2 |
-| 2026-12-16 | 5:20 P.M. | Marshfield | Quincy | 79.0% | +1.6 |
-| 2026-12-16 | 5:15 P.M. | Peabody | Lexington | 42.4% | -0.4 |
-| 2026-12-16 | 5:10 P.M. | Westwood | Hopkinton | 98.3% | +4.9 |
-| 2026-12-16 | 5:00 P.M. | Latin Academy/Fontbonne | Weymouth | 8.3% | -2.9 |
-| 2026-12-16 | 5:00 P.M. | Shawsheen/Bedford/Lowell | Cambridge | 85.0% | +2.1 |
-| 2026-12-16 | 5:00 P.M. | Framingham | Newton North | 88.1% | +2.4 |
-| 2026-12-16 | 5:00 P.M. | Boston Latin | Methuen/Tewksbury | 1.2% | -5.4 |
 | 2026-12-16 | 6:00 P.M. | Bishop Stang | Nauset | 91.7% | +2.9 |
-| 2026-12-16 | 5:00 P.M. | Franklin | Stoughton | 25.0% | -1.3 |
-| 2026-12-16 | 5:00 P.M. | Norwood | Ashland | 13.1% | -2.3 |
-| 2026-12-16 | 5:00 P.M. | Waltham | Westford | 81.1% | +1.7 |
-| 2026-12-16 | 4:30 P.M. | Bishop Feehan | Mansfield/OA/Foxboro | 95.5% | +3.7 |
-| 2026-12-16 | 4:15 P.M. | Concord-Carlisle | Wayland/Weston | 13.2% | -2.3 |
 | 2026-12-16 | 4:00 P.M. | HPNA | Billerica/Chelmsford | 55.5% | +0.3 |
-| 2026-12-16 | 3:00 P.M. | Martha’s Vineyard | Falmouth | 56.8% | +0.3 |
+| 2026-12-16 | 4:15 P.M. | Concord-Carlisle | Wayland/Weston | 13.2% | -2.3 |
+| 2026-12-16 | 4:30 P.M. | Bishop Feehan | Mansfield/OA/Foxboro | 95.5% | +3.7 |
+| 2026-12-16 | 5:00 P.M. | Norwood | Ashland | 13.1% | -2.3 |
+| 2026-12-16 | 5:00 P.M. | Franklin | Stoughton | 25.0% | -1.3 |
+| 2026-12-16 | 5:00 P.M. | Boston Latin | Methuen/Tewksbury | 1.2% | -5.4 |
+| 2026-12-16 | 5:00 P.M. | Waltham | Westford | 81.1% | +1.7 |
+| 2026-12-16 | 5:00 P.M. | Framingham | Newton North | 88.1% | +2.4 |
+| 2026-12-16 | 5:00 P.M. | Shawsheen/Bedford/Lowell | Cambridge | 85.0% | +2.1 |
+| 2026-12-16 | 5:00 P.M. | Latin Academy/Fontbonne | Weymouth | 8.3% | -2.9 |
+| 2026-12-16 | 5:10 P.M. | Westwood | Hopkinton | 98.3% | +4.9 |
+| 2026-12-16 | 5:15 P.M. | Peabody | Lexington | 42.4% | -0.4 |
+| 2026-12-16 | 5:20 P.M. | Marshfield | Quincy | 79.0% | +1.6 |
 | 2026-12-18 | 6:30 P.M. | Suffield (Conn.) | Pope Francis | 38.4% | -0.6 |
-| 2026-12-19 | 8:30 P.M. | Ashland | Hopkinton | 75.6% | +1.4 |
-| 2026-12-19 | 5:00 P.M. | Andover | Methuen/Tewksbury | 0.9% | -5.8 |
+| 2026-12-19 | 6:00 P.M. | Stoneham | Wakefield/Wilmington | 1.6% | -5.0 |
 | 2026-12-19 | 5:10 P.M. | Walpole | Weymouth | 47.0% | -0.2 |
 | 2026-12-19 | 5:10 P.M. | Masconomet | Marblehead | 82.2% | +1.8 |
 | 2026-12-19 | 5:20 P.M. | Notre Dame (Hingham) | Falmouth | 96.4% | +4.0 |
 | 2026-12-19 | 5:20 P.M. | Shawsheen/Bedford/Lowell | Concord-Carlisle | 96.3% | +3.9 |
-| 2026-12-19 | 6:00 P.M. | Stoneham | Wakefield/Wilmington | 1.6% | -5.0 |
-| 2026-12-19 | 5:00 P.M. | Acton-Boxboro | Waltham | 21.1% | -1.6 |
+| 2026-12-19 | 5:00 P.M. | Andover | Methuen/Tewksbury | 0.9% | -5.8 |
 | 2026-12-19 | 6:00 P.M. | Milton | Needham | 99.0% | +5.5 |
+| 2026-12-19 | 8:30 P.M. | Ashland | Hopkinton | 75.6% | +1.4 |
 | 2026-12-19 | 6:00 P.M. | Quincy | Stoughton | 85.5% | +2.1 |
 | 2026-12-19 | 6:30 P.M. | King Philip | Franklin | 99.8% | +7.7 |
 | 2026-12-19 | 7:15 P.M. | Lexington | Reading | 5.5% | -3.5 |
 | 2026-12-19 | 7:20 P.M. | Hanover | Hingham | 22.8% | -1.5 |
 | 2026-12-19 | 7:30 P.M. | Pembroke | Marshfield | 73.1% | +1.2 |
 | 2026-12-19 | 7:45 P.M. | Medfield | Norwood | 97.6% | +4.5 |
+| 2026-12-19 | 5:00 P.M. | Acton-Boxboro | Waltham | 21.1% | -1.6 |
 | 2026-12-19 | 6:00 P.M. | Framingham | Wellesley/L-S | 88.3% | +2.4 |
 | 2026-12-19 | 4:30 P.M. | Mansfield/OA/Foxboro | Canton (Conn.) | 35.9% | -0.7 |
 | 2026-12-19 | 5:40 P.M. | Archbishop Williams | Bishop Fenwick | 98.4% | +5.0 |
@@ -253,18 +252,18 @@ Generated: 2026-12-15 02:30
 | 66 | Taft | 1514.2 |
 | 67 | Deerfield | 1508.0 |
 | 68 | Arlington | 1506.7 |
-| 69 | Oakmont | 1501.7 |
-| 70 | Northfield Mt. Hermon | 1501.7 |
-| 71 | Proctor | 1501.7 |
-| 72 | Silver Lake | 1501.7 |
-| 73 | Suffield (Conn.) | 1501.7 |
-| 74 | Millbrook (N.Y.) | 1501.7 |
-| 75 | Barrington (R.I.) | 1501.7 |
-| 76 | Bellows Free Academy (Vt.) | 1501.7 |
-| 77 | Canton (Conn.) | 1501.7 |
-| 78 | Vermont Academy | 1501.7 |
+| 69 | Northfield Mt. Hermon | 1501.7 |
+| 70 | Proctor | 1501.7 |
+| 71 | Silver Lake | 1501.7 |
+| 72 | Suffield (Conn.) | 1501.7 |
+| 73 | Quincy | 1501.7 |
+| 74 | Bellows Free Academy (Vt.) | 1501.7 |
+| 75 | Vermont Academy | 1501.7 |
+| 76 | Oakmont | 1501.7 |
+| 77 | Millbrook (N.Y.) | 1501.7 |
+| 78 | Barrington (R.I.) | 1501.7 |
 | 79 | Plymouth North | 1501.7 |
-| 80 | Quincy | 1501.7 |
+| 80 | Canton (Conn.) | 1501.7 |
 | 81 | Ashland | 1501.7 |
 | 82 | Mount St. Charles (R.I.) | 1498.2 |
 | 83 | Nauset | 1495.5 |
@@ -471,18 +470,18 @@ Non-MIAA opponents and teams without a known division.
 | Pomfret | 1515.5 | 65 | non-member |
 | Taft | 1514.2 | 66 | non-member |
 | Deerfield | 1508.0 | 67 | non-member |
-| Oakmont | 1501.7 | 69 | unknown |
-| Northfield Mt. Hermon | 1501.7 | 70 | non-member |
-| Proctor | 1501.7 | 71 | non-member |
-| Silver Lake | 1501.7 | 72 | unknown |
-| Suffield (Conn.) | 1501.7 | 73 | unknown |
-| Millbrook (N.Y.) | 1501.7 | 74 | non-member |
-| Barrington (R.I.) | 1501.7 | 75 | non-member |
-| Bellows Free Academy (Vt.) | 1501.7 | 76 | unknown |
-| Canton (Conn.) | 1501.7 | 77 | unknown |
-| Vermont Academy | 1501.7 | 78 | non-member |
+| Northfield Mt. Hermon | 1501.7 | 69 | non-member |
+| Proctor | 1501.7 | 70 | non-member |
+| Silver Lake | 1501.7 | 71 | unknown |
+| Suffield (Conn.) | 1501.7 | 72 | unknown |
+| Quincy | 1501.7 | 73 | unknown |
+| Bellows Free Academy (Vt.) | 1501.7 | 74 | unknown |
+| Vermont Academy | 1501.7 | 75 | non-member |
+| Oakmont | 1501.7 | 76 | unknown |
+| Millbrook (N.Y.) | 1501.7 | 77 | non-member |
+| Barrington (R.I.) | 1501.7 | 78 | non-member |
 | Plymouth North | 1501.7 | 79 | unknown |
-| Quincy | 1501.7 | 80 | unknown |
+| Canton (Conn.) | 1501.7 | 80 | unknown |
 | Mount St. Charles (R.I.) | 1498.2 | 82 | non-member |
 | Darien (Conn.) | 1485.5 | 85 | non-member |
 | Glens Falls (N.Y.) | 1474.2 | 87 | non-member |

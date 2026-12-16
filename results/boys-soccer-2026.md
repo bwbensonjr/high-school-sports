@@ -1,6 +1,6 @@
 # Boys Soccer - 2026 Season
 
-Generated: 2026-12-15 02:30
+Generated: 2026-12-16 02:34
 
 ## Upcoming Games
 
@@ -230,8 +230,8 @@ Generated: 2026-12-15 02:30
 | 212 | Hull | 1503.3 |
 | 213 | Avon Old Farms | 1503.1 |
 | 214 | South Shore Christian | 1502.8 |
-| 215 | Xavier (Conn.) | 1502.8 |
-| 216 | Newton Country Day | 1502.8 |
+| 215 | Newton Country Day | 1502.8 |
+| 216 | Xavier (Conn.) | 1502.8 |
 | 217 | Rivers | 1501.1 |
 | 218 | Nashoba | 1500.6 |
 | 219 | South Shore Charter | 1500.5 |
@@ -869,8 +869,8 @@ Non-MIAA opponents and teams without a known division.
 | Phillips Exeter | 1504.1 | 210 | non-member |
 | Avon Old Farms | 1503.1 | 213 | non-member |
 | South Shore Christian | 1502.8 | 214 | non-member |
-| Xavier (Conn.) | 1502.8 | 215 | non-member |
-| Newton Country Day | 1502.8 | 216 | non-member |
+| Newton Country Day | 1502.8 | 215 | non-member |
+| Xavier (Conn.) | 1502.8 | 216 | non-member |
 | Rivers | 1501.1 | 217 | non-member |
 | St. Sebastian’s | 1499.2 | 221 | non-member |
 | Holland (Burke) | 1496.5 | 224 | unknown |

@@ -1,81 +1,68 @@
 # Fall Girls Swimming - 2026 Season
 
-Generated: 2026-12-15 02:30
+Generated: 2026-12-16 02:34
 
 ## Upcoming Games
 
 | Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
 |------|------|-----------|-----------|------------|------------------|
-| 2026-12-15 | 12:01 A.M. | Hingham/Cohasset | Scituate | 56.1% | +4.3 |
-| 2026-12-15 | 4:00 P.M. | Agawam | Belchertown | 57.1% | +5.0 |
-| 2026-12-15 | 4:00 P.M. | Seekonk | Old Rochester | 92.8% | +44.5 |
-| 2026-12-15 | 4:00 P.M. | Bishop Feehan | Franklin | 56.4% | +4.4 |
-| 2026-12-15 | 4:00 P.M. | East Longmeadow | Westfield/Westfield Tech | 57.1% | +5.0 |
-| 2026-12-15 | 4:00 P.M. | Waltham | Bedford | 62.8% | +9.1 |
-| 2026-12-15 | 4:00 P.M. | New Bedford | Apponequet | 58.0% | +5.6 |
-| 2026-12-15 | 4:30 P.M. | Amherst-Pelham | Longmeadow | 57.1% | +5.0 |
-| 2026-12-15 | 4:30 P.M. | Lincoln-Sudbury | Wayland | 40.7% | -6.5 |
-| 2026-12-15 | 5:00 P.M. | Chicopee Comp | Minnechaug | 57.1% | +5.0 |
-| 2026-12-15 | 5:30 P.M. | Cambridge | Concord-Carlisle | 37.4% | -8.9 |
-| 2026-12-15 | 7:00 P.M. | Pembroke | Silver Lake/Whitman-Hanson | 46.7% | -2.3 |
-| 2026-12-15 | 7:30 P.M. | Triton | Hamilton-Wenham | 57.1% | +5.0 |
-| 2026-12-16 | 7:00 P.M. | Norton | Dover-Sherborn | 52.8% | +1.9 |
+| 2026-12-16 | 3:30 P.M. | Worcester | Grafton | 57.1% | +5.0 |
+| 2026-12-16 | 3:30 P.M. | Nantucket | Sandwich | 85.4% | +30.7 |
+| 2026-12-16 | 3:45 P.M. | Dedham | Holliston/Medway | 81.9% | +26.2 |
 | 2026-12-16 | 4:00 P.M. | Tantasqua | Algonquin | 62.8% | +9.1 |
 | 2026-12-16 | 6:00 P.M. | Medfield/Norwood | Hopkinton | 41.3% | -6.1 |
-| 2026-12-16 | 3:30 P.M. | Nantucket | Sandwich | 85.4% | +30.7 |
-| 2026-12-16 | 3:30 P.M. | Worcester | Grafton | 57.1% | +5.0 |
-| 2026-12-16 | 3:45 P.M. | Dedham | Holliston/Medway | 81.9% | +26.2 |
-| 2026-12-17 | 7:00 P.M. | Plymouth North/South | Pembroke | 69.3% | +14.1 |
+| 2026-12-16 | 7:00 P.M. | Norton | Dover-Sherborn | 52.8% | +1.9 |
 | 2026-12-17 | 7:00 P.M. | Northampton/Smith Voc. | Easthampton/Hampshire | 57.1% | +5.0 |
 | 2026-12-17 | 6:00 P.M. | Concord-Carlisle | Triton | 74.8% | +18.9 |
-| 2026-12-17 | 4:30 P.M. | Cambridge | Weston (Conn) | 57.1% | +5.0 |
 | 2026-12-17 | 4:30 P.M. | Lincoln-Sudbury | Newton South | 50.9% | +0.7 |
+| 2026-12-17 | 4:30 P.M. | Cambridge | Weston (Conn) | 57.1% | +5.0 |
+| 2026-12-17 | 7:00 P.M. | Plymouth North/South | Pembroke | 69.3% | +14.1 |
 | 2026-12-17 | 4:00 P.M. | Durfee | Old Rochester | 64.7% | +10.5 |
 | 2026-12-17 | 4:00 P.M. | Westborough | Nashoba | 50.8% | +0.5 |
 | 2026-12-17 | 4:00 P.M. | West Springfield | Amherst-Pelham | 57.1% | +5.0 |
 | 2026-12-17 | 4:00 P.M. | Monson | Renaissance | 57.1% | +5.0 |
 | 2026-12-17 | 4:00 P.M. | Marshfield/Hanover | North Quincy/Quincy | 66.3% | +11.8 |
-| 2026-12-18 | 6:00 P.M. | Stoughton | Franklin | 35.1% | -10.7 |
 | 2026-12-18 | 7:00 P.M. | Shrewsbury | Gardner | 51.7% | +1.2 |
 | 2026-12-18 | 7:00 P.M. | Norton | Medfield/Norwood | 57.7% | +5.4 |
 | 2026-12-18 | 7:00 P.M. | North Attleborough | Oliver Ames | 48.7% | -0.9 |
 | 2026-12-18 | 7:00 P.M. | Foxborough | Canton (Conn.) | 53.4% | +2.4 |
+| 2026-12-18 | 6:00 P.M. | Stoughton | Franklin | 35.1% | -10.7 |
 | 2026-12-18 | 4:30 P.M. | Amherst-Pelham | Easthampton/Hampshire | 57.1% | +5.0 |
-| 2026-12-18 | 4:00 P.M. | Chicopee Comp | Turners Falls | 57.1% | +5.0 |
-| 2026-12-18 | 4:00 P.M. | Belchertown | Palmer | 57.1% | +5.0 |
 | 2026-12-18 | 4:00 P.M. | Springfield Central | Agawam | 57.1% | +5.0 |
+| 2026-12-18 | 4:00 P.M. | Belchertown | Palmer | 57.1% | +5.0 |
 | 2026-12-18 | 4:00 P.M. | Milford | Attleboro | 69.8% | +14.5 |
 | 2026-12-18 | 3:30 P.M. | Taunton | Sharon | 55.2% | +3.6 |
 | 2026-12-18 | 3:30 P.M. | Wachusett | Grafton | 50.8% | +0.6 |
 | 2026-12-18 | 3:00 P.M. | Martha’s Vineyard | Barnstable | 60.3% | +7.3 |
+| 2026-12-18 | 4:00 P.M. | Chicopee Comp | Turners Falls | 57.1% | +5.0 |
+| 2026-12-19 | 5:30 P.M. | Lynnfield | Wilmington | 57.1% | +5.0 |
+| 2026-12-19 | 4:30 P.M. | Nauset | Nantucket | 8.9% | -40.5 |
 | 2026-12-19 | 12:00 P.M. | Nashoba | Worcester | 70.1% | +14.8 |
 | 2026-12-19 | 3:00 P.M. | Westford | Bedford | 60.4% | +7.4 |
-| 2026-12-19 | 4:30 P.M. | Nauset | Nantucket | 8.9% | -40.5 |
-| 2026-12-19 | 5:30 P.M. | Lynnfield | Wilmington | 57.1% | +5.0 |
 | 2026-12-20 | 12:00 P.M. | Bromfield | Grafton | 57.1% | +5.0 |
-| 2026-12-21 | 7:30 P.M. | Ipswich | Triton | 57.1% | +5.0 |
-| 2026-12-21 | 5:30 P.M. | Northampton/Smith Voc. | Springfield Central | 57.1% | +5.0 |
-| 2026-12-21 | 4:30 P.M. | Weston (Conn) | Wayland | 52.2% | +1.5 |
 | 2026-12-21 | 7:00 P.M. | Hopkinton | Dedham | 60.4% | +7.3 |
-| 2026-12-21 | 4:00 P.M. | Brockton | Old Rochester | 77.0% | +21.0 |
-| 2026-12-21 | 4:00 P.M. | West Springfield | Ludlow | 57.1% | +5.0 |
 | 2026-12-21 | 4:00 P.M. | Chicopee | Turners Falls | 57.1% | +5.0 |
+| 2026-12-21 | 4:00 P.M. | West Springfield | Ludlow | 57.1% | +5.0 |
+| 2026-12-21 | 4:00 P.M. | Brockton | Old Rochester | 77.0% | +21.0 |
 | 2026-12-21 | 4:00 P.M. | Algonquin | Gardner | 60.9% | +7.7 |
-| 2026-12-22 | 7:30 P.M. | Lynnfield | Hamilton-Wenham | 57.1% | +5.0 |
-| 2026-12-22 | 7:00 P.M. | Monson | Easthampton/Hampshire | 57.1% | +5.0 |
-| 2026-12-22 | 7:00 P.M. | Silver Lake/Whitman-Hanson | Hingham/Cohasset | 48.0% | -1.4 |
-| 2026-12-22 | 6:45 P.M. | Franklin | Attleboro | 72.8% | +17.1 |
+| 2026-12-21 | 4:30 P.M. | Weston (Conn) | Wayland | 52.2% | +1.5 |
+| 2026-12-21 | 5:30 P.M. | Northampton/Smith Voc. | Springfield Central | 57.1% | +5.0 |
+| 2026-12-21 | 7:30 P.M. | Ipswich | Triton | 57.1% | +5.0 |
 | 2026-12-22 | 5:30 P.M. | Belchertown | Westfield/Westfield Tech | 57.1% | +5.0 |
+| 2026-12-22 | 6:45 P.M. | Franklin | Attleboro | 72.8% | +17.1 |
+| 2026-12-22 | 8:00 P.M. | Shrewsbury | Grafton | 47.9% | -1.5 |
+| 2026-12-22 | 7:00 P.M. | Monson | Easthampton/Hampshire | 57.1% | +5.0 |
+| 2026-12-22 | 7:30 P.M. | Lynnfield | Hamilton-Wenham | 57.1% | +5.0 |
 | 2026-12-22 | 5:00 P.M. | Oliver Ames | Canton (Conn.) | 61.6% | +8.2 |
+| 2026-12-22 | 7:00 P.M. | Silver Lake/Whitman-Hanson | Hingham/Cohasset | 48.0% | -1.4 |
 | 2026-12-22 | 5:00 P.M. | Minnechaug | Amherst-Pelham | 57.1% | +5.0 |
+| 2026-12-22 | 4:00 P.M. | Longmeadow | Agawam | 57.1% | +5.0 |
 | 2026-12-22 | 4:00 P.M. | Bedford | Newton South | 56.6% | +4.6 |
 | 2026-12-22 | 4:00 P.M. | Nashoba | Tantasqua | 64.9% | +10.7 |
 | 2026-12-22 | 4:00 P.M. | Chicopee Comp | Palmer | 57.1% | +5.0 |
-| 2026-12-22 | 4:00 P.M. | Longmeadow | Agawam | 57.1% | +5.0 |
 | 2026-12-22 | 4:00 P.M. | Durfee | Taunton | 34.2% | -11.4 |
 | 2026-12-22 | 3:30 P.M. | Worcester | Wachusett | 63.3% | +9.4 |
 | 2026-12-22 | 12:01 A.M. | Apponequet | Bishop Feehan | 57.5% | +5.2 |
-| 2026-12-22 | 8:00 P.M. | Shrewsbury | Grafton | 47.9% | -1.5 |
 | 2026-12-22 | 4:00 P.M. | Concord-Carlisle | Westford | 76.7% | +20.7 |
 | 2026-12-23 | 7:00 P.M. | North Attleborough | Mansfield | 52.2% | +1.5 |
 
@@ -141,45 +128,45 @@ Generated: 2026-12-15 02:30
 | 43 | Mansfield | 1509.9 |
 | 44 | Acton-Boxborough | 1504.6 |
 | 45 | Sandwich | 1504.3 |
-| 46 | Canton (Conn.) | 1501.7 |
-| 47 | Hampden Charter East | 1501.7 |
-| 48 | Monson | 1501.7 |
-| 49 | Dover-Sherborn | 1501.7 |
-| 50 | Longmeadow | 1501.7 |
-| 51 | Ludlow | 1501.7 |
-| 52 | Algonquin | 1501.7 |
-| 53 | Duggan Academy | 1501.7 |
-| 54 | Easthampton/Hampshire | 1501.7 |
-| 55 | Grafton | 1501.7 |
-| 56 | Wilmington | 1501.7 |
-| 57 | Triton | 1501.7 |
-| 58 | Palmer | 1501.7 |
-| 59 | Belchertown | 1501.7 |
-| 60 | King Philip | 1501.7 |
-| 61 | Amherst-Pelham | 1501.7 |
-| 62 | Westfield/Westfield Tech | 1501.7 |
-| 63 | West Springfield | 1501.7 |
-| 64 | Brockton | 1501.7 |
-| 65 | Deerfield | 1501.7 |
-| 66 | Lynnfield | 1501.7 |
-| 67 | Ipswich | 1501.7 |
-| 68 | Minnechaug | 1501.7 |
-| 69 | North Reading/Wilmington | 1501.7 |
-| 70 | Waltham | 1501.7 |
+| 46 | Chicopee | 1501.7 |
+| 47 | Northampton/Smith Voc. | 1501.7 |
+| 48 | Deerfield | 1501.7 |
+| 49 | East Longmeadow | 1501.7 |
+| 50 | Ludlow | 1501.7 |
+| 51 | Springfield Central | 1501.7 |
+| 52 | King Philip | 1501.7 |
+| 53 | Belchertown | 1501.7 |
+| 54 | Cambridge | 1501.7 |
+| 55 | Dover-Sherborn | 1501.7 |
+| 56 | Algonquin | 1501.7 |
+| 57 | Waltham | 1501.7 |
+| 58 | Chicopee Comp | 1501.7 |
+| 59 | Palmer | 1501.7 |
+| 60 | Turners Falls | 1501.7 |
+| 61 | Wilmington | 1501.7 |
+| 62 | Monson | 1501.7 |
+| 63 | Lynnfield | 1501.7 |
+| 64 | Westfield/Westfield Tech | 1501.7 |
+| 65 | Agawam | 1501.7 |
+| 66 | Amherst-Pelham | 1501.7 |
+| 67 | Longmeadow | 1501.7 |
+| 68 | West Springfield | 1501.7 |
+| 69 | Worcester | 1501.7 |
+| 70 | Duggan Academy | 1501.7 |
 | 71 | Bromfield | 1501.7 |
-| 72 | Chicopee | 1501.7 |
-| 73 | Cambridge | 1501.7 |
+| 72 | Triton | 1501.7 |
+| 73 | Ashland | 1501.7 |
 | 74 | Weston (Conn) | 1501.7 |
-| 75 | Springfield Central | 1501.7 |
-| 76 | Hamilton-Wenham | 1501.7 |
-| 77 | Agawam | 1501.7 |
-| 78 | Chicopee Comp | 1501.7 |
-| 79 | Worcester | 1501.7 |
-| 80 | Renaissance | 1501.7 |
-| 81 | Northampton/Smith Voc. | 1501.7 |
-| 82 | East Longmeadow | 1501.7 |
-| 83 | Turners Falls | 1501.7 |
-| 84 | Ashland | 1501.7 |
+| 75 | Canton (Conn.) | 1501.7 |
+| 76 | Easthampton/Hampshire | 1501.7 |
+| 77 | Renaissance | 1501.7 |
+| 78 | Ipswich | 1501.7 |
+| 79 | North Reading/Wilmington | 1501.7 |
+| 80 | Hamilton-Wenham | 1501.7 |
+| 81 | Grafton | 1501.7 |
+| 82 | Hampden Charter East | 1501.7 |
+| 83 | Minnechaug | 1501.7 |
+| 84 | Brockton | 1501.7 |
 | 85 | Needham | 1501.5 |
 | 86 | Martha’s Vineyard | 1497.9 |
 | 87 | Westford | 1484.1 |
@@ -320,45 +307,45 @@ Non-MIAA opponents and teams without a known division.
 | Quincy | 1517.9 | 42 | unknown |
 | Mansfield | 1509.9 | 43 | unknown |
 | Sandwich | 1504.3 | 45 | unknown |
-| Canton (Conn.) | 1501.7 | 46 | unknown |
-| Hampden Charter East | 1501.7 | 47 | unknown |
-| Monson | 1501.7 | 48 | unknown |
-| Dover-Sherborn | 1501.7 | 49 | unknown |
-| Longmeadow | 1501.7 | 50 | unknown |
-| Ludlow | 1501.7 | 51 | unknown |
-| Algonquin | 1501.7 | 52 | unknown |
-| Duggan Academy | 1501.7 | 53 | unknown |
-| Easthampton/Hampshire | 1501.7 | 54 | unknown |
-| Grafton | 1501.7 | 55 | unknown |
-| Wilmington | 1501.7 | 56 | unknown |
-| Triton | 1501.7 | 57 | unknown |
-| Palmer | 1501.7 | 58 | unknown |
-| Belchertown | 1501.7 | 59 | unknown |
-| King Philip | 1501.7 | 60 | unknown |
-| Amherst-Pelham | 1501.7 | 61 | unknown |
-| Westfield/Westfield Tech | 1501.7 | 62 | unknown |
-| West Springfield | 1501.7 | 63 | unknown |
-| Brockton | 1501.7 | 64 | unknown |
-| Deerfield | 1501.7 | 65 | non-member |
-| Lynnfield | 1501.7 | 66 | unknown |
-| Ipswich | 1501.7 | 67 | unknown |
-| Minnechaug | 1501.7 | 68 | unknown |
-| North Reading/Wilmington | 1501.7 | 69 | unknown |
-| Waltham | 1501.7 | 70 | unknown |
+| Chicopee | 1501.7 | 46 | unknown |
+| Northampton/Smith Voc. | 1501.7 | 47 | unknown |
+| Deerfield | 1501.7 | 48 | non-member |
+| East Longmeadow | 1501.7 | 49 | unknown |
+| Ludlow | 1501.7 | 50 | unknown |
+| Springfield Central | 1501.7 | 51 | unknown |
+| King Philip | 1501.7 | 52 | unknown |
+| Belchertown | 1501.7 | 53 | unknown |
+| Cambridge | 1501.7 | 54 | unknown |
+| Dover-Sherborn | 1501.7 | 55 | unknown |
+| Algonquin | 1501.7 | 56 | unknown |
+| Waltham | 1501.7 | 57 | unknown |
+| Chicopee Comp | 1501.7 | 58 | unknown |
+| Palmer | 1501.7 | 59 | unknown |
+| Turners Falls | 1501.7 | 60 | unknown |
+| Wilmington | 1501.7 | 61 | unknown |
+| Monson | 1501.7 | 62 | unknown |
+| Lynnfield | 1501.7 | 63 | unknown |
+| Westfield/Westfield Tech | 1501.7 | 64 | unknown |
+| Agawam | 1501.7 | 65 | unknown |
+| Amherst-Pelham | 1501.7 | 66 | unknown |
+| Longmeadow | 1501.7 | 67 | unknown |
+| West Springfield | 1501.7 | 68 | unknown |
+| Worcester | 1501.7 | 69 | unknown |
+| Duggan Academy | 1501.7 | 70 | unknown |
 | Bromfield | 1501.7 | 71 | unknown |
-| Chicopee | 1501.7 | 72 | unknown |
-| Cambridge | 1501.7 | 73 | unknown |
+| Triton | 1501.7 | 72 | unknown |
+| Ashland | 1501.7 | 73 | unknown |
 | Weston (Conn) | 1501.7 | 74 | unknown |
-| Springfield Central | 1501.7 | 75 | unknown |
-| Hamilton-Wenham | 1501.7 | 76 | unknown |
-| Agawam | 1501.7 | 77 | unknown |
-| Chicopee Comp | 1501.7 | 78 | unknown |
-| Worcester | 1501.7 | 79 | unknown |
-| Renaissance | 1501.7 | 80 | unknown |
-| Northampton/Smith Voc. | 1501.7 | 81 | unknown |
-| East Longmeadow | 1501.7 | 82 | unknown |
-| Turners Falls | 1501.7 | 83 | unknown |
-| Ashland | 1501.7 | 84 | unknown |
+| Canton (Conn.) | 1501.7 | 75 | unknown |
+| Easthampton/Hampshire | 1501.7 | 76 | unknown |
+| Renaissance | 1501.7 | 77 | unknown |
+| Ipswich | 1501.7 | 78 | unknown |
+| North Reading/Wilmington | 1501.7 | 79 | unknown |
+| Hamilton-Wenham | 1501.7 | 80 | unknown |
+| Grafton | 1501.7 | 81 | unknown |
+| Hampden Charter East | 1501.7 | 82 | unknown |
+| Minnechaug | 1501.7 | 83 | unknown |
+| Brockton | 1501.7 | 84 | unknown |
 | Martha’s Vineyard | 1497.9 | 86 | unknown |
 | Westford | 1484.1 | 87 | unknown |
 | Plymouth North/South | 1482.8 | 89 | unknown |
