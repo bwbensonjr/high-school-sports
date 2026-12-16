@@ -1,6 +1,6 @@
 # Boys Hockey - 2026 Season
 
-Generated: 2026-12-16 02:34
+Generated: 2026-12-16 17:29
 
 ## Upcoming Games
 
@@ -423,13 +423,13 @@ Generated: 2026-12-16 02:34
 | 121 | Medway | 1503.1 |
 | 122 | Fairfield Prep (Conn.) | 1502.1 |
 | 123 | Timberlane (N.H.) | 1501.7 |
-| 124 | Cohasset/Hull | 1501.7 |
+| 124 | Darien (Conn.) | 1501.7 |
 | 125 | Delbarton (N.J.) | 1501.7 |
-| 126 | D-S/Weston | 1501.7 |
-| 127 | Windham (N.H.) | 1501.7 |
-| 128 | Swampcott | 1501.7 |
-| 129 | Medway/Bellingham | 1501.7 |
-| 130 | Darien (Conn.) | 1501.7 |
+| 126 | Cohasset/Hull | 1501.7 |
+| 127 | D-S/Weston | 1501.7 |
+| 128 | Medway/Bellingham | 1501.7 |
+| 129 | Windham (N.H.) | 1501.7 |
+| 130 | Swampcott | 1501.7 |
 | 131 | Westfield | 1501.3 |
 | 132 | Waltham | 1495.8 |
 | 133 | Holliston/Ashland | 1493.9 |
@@ -742,9 +742,9 @@ Generated: 2026-12-16 02:34
 | 16 | Sandwich | 1536.0 | 104 |
 | 17 | Greenfield | 1504.2 | 120 |
 | 18 | Medway | 1503.1 | 121 |
-| 19 | Cohasset/Hull | 1501.7 | 124 |
-| 20 | D-S/Weston | 1501.7 | 126 |
-| 21 | Medway/Bellingham | 1501.7 | 129 |
+| 19 | Cohasset/Hull | 1501.7 | 126 |
+| 20 | D-S/Weston | 1501.7 | 127 |
+| 21 | Medway/Bellingham | 1501.7 | 128 |
 | 22 | Bourne | 1469.5 | 142 |
 | 23 | Worcester | 1465.9 | 148 |
 | 24 | Rockland | 1465.1 | 149 |
@@ -810,10 +810,10 @@ Non-MIAA opponents and teams without a known division.
 | Northwood (N.Y.) | 1509.0 | 116 | non-member |
 | Fairfield Prep (Conn.) | 1502.1 | 122 | non-member |
 | Timberlane (N.H.) | 1501.7 | 123 | non-member |
+| Darien (Conn.) | 1501.7 | 124 | non-member |
 | Delbarton (N.J.) | 1501.7 | 125 | unknown |
-| Windham (N.H.) | 1501.7 | 127 | non-member |
-| Swampcott | 1501.7 | 128 | unknown |
-| Darien (Conn.) | 1501.7 | 130 | non-member |
+| Windham (N.H.) | 1501.7 | 129 | non-member |
+| Swampcott | 1501.7 | 130 | unknown |
 | Brunswick | 1484.9 | 135 | non-member |
 | Roxbury Latin | 1484.8 | 136 | non-member |
 | Nichols (N.Y.) | 1481.9 | 137 | non-member |

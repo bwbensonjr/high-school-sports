@@ -1,6 +1,6 @@
 # Girls Basketball - 2026 Season
 
-Generated: 2026-12-16 02:34
+Generated: 2026-12-16 17:29
 
 ## Upcoming Games
 
@@ -768,16 +768,16 @@ Generated: 2026-12-16 02:34
 | 211 | Cape Cod Tech | 1503.5 |
 | 212 | Lenox | 1502.4 |
 | 213 | Clinton | 1502.2 |
-| 214 | Gann Academy | 1501.7 |
-| 215 | Salem (N.J.) | 1501.7 |
+| 214 | English High | 1501.7 |
+| 215 | Brattleboro (Vt.) | 1501.7 |
 | 216 | Weston (Conn) | 1501.7 |
-| 217 | Ellington (Conn.) | 1501.7 |
-| 218 | Canton (Conn.) | 1501.7 |
-| 219 | English High | 1501.7 |
-| 220 | Chicopee Comp | 1501.7 |
-| 221 | TechBoston/Henderson Inclusion School | 1501.7 |
+| 217 | TechBoston/Henderson Inclusion School | 1501.7 |
+| 218 | Ellington (Conn.) | 1501.7 |
+| 219 | Chicopee Comp | 1501.7 |
+| 220 | Canton (Conn.) | 1501.7 |
+| 221 | Salem (N.J.) | 1501.7 |
 | 222 | Smithfield (R.I.) | 1501.7 |
-| 223 | Brattleboro (Vt.) | 1501.7 |
+| 223 | Gann Academy | 1501.7 |
 | 224 | Ethel Walker | 1500.7 |
 | 225 | Lunenburg | 1499.2 |
 | 226 | Phillips Andover | 1498.9 |
@@ -1123,7 +1123,7 @@ Generated: 2026-12-16 02:34
 | 37 | Ashland | 1528.5 | 191 |
 | 38 | East Longmeadow | 1512.5 | 204 |
 | 39 | Middleborough | 1508.3 | 208 |
-| 40 | Chicopee Comp | 1501.7 | 220 |
+| 40 | Chicopee Comp | 1501.7 | 219 |
 | 41 | Nashoba | 1498.2 | 227 |
 | 42 | Marblehead | 1466.7 | 253 |
 | 43 | Melrose | 1462.2 | 256 |
@@ -1271,7 +1271,7 @@ Generated: 2026-12-16 02:34
 | 35 | Quaboag | 1512.5 | 205 |
 | 36 | New Heights Charter | 1506.8 | 209 |
 | 37 | Clinton | 1502.2 | 213 |
-| 38 | TechBoston/Henderson Inclusion School | 1501.7 | 221 |
+| 38 | TechBoston/Henderson Inclusion School | 1501.7 | 217 |
 | 39 | Lunenburg | 1499.2 | 225 |
 | 40 | St. Mary (Westfield) | 1497.3 | 229 |
 | 41 | St. Bernard’s | 1491.1 | 233 |
@@ -1348,7 +1348,7 @@ Generated: 2026-12-16 02:34
 | 29 | Neighborhood House Charter | 1515.8 | 203 |
 | 30 | Cape Cod Tech | 1503.5 | 211 |
 | 31 | Lenox | 1502.4 | 212 |
-| 32 | English High | 1501.7 | 219 |
+| 32 | English High | 1501.7 | 214 |
 | 33 | CASH | 1488.6 | 237 |
 | 34 | Pioneer Valley | 1460.3 | 259 |
 | 35 | KIPP | 1457.5 | 260 |
@@ -1442,13 +1442,13 @@ Non-MIAA opponents and teams without a known division.
 | Holderness | 1521.0 | 200 | non-member |
 | Loomis Chaffee (Conn.) | 1517.6 | 202 | non-member |
 | St. Thomas More | 1505.6 | 210 | non-member |
-| Gann Academy | 1501.7 | 214 | non-member |
-| Salem (N.J.) | 1501.7 | 215 | unknown |
+| Brattleboro (Vt.) | 1501.7 | 215 | non-member |
 | Weston (Conn) | 1501.7 | 216 | unknown |
-| Ellington (Conn.) | 1501.7 | 217 | non-member |
-| Canton (Conn.) | 1501.7 | 218 | unknown |
+| Ellington (Conn.) | 1501.7 | 218 | non-member |
+| Canton (Conn.) | 1501.7 | 220 | unknown |
+| Salem (N.J.) | 1501.7 | 221 | unknown |
 | Smithfield (R.I.) | 1501.7 | 222 | non-member |
-| Brattleboro (Vt.) | 1501.7 | 223 | non-member |
+| Gann Academy | 1501.7 | 223 | non-member |
 | Ethel Walker | 1500.7 | 224 | non-member |
 | Phillips Andover | 1498.9 | 226 | non-member |
 | Lexington Christian | 1497.6 | 228 | non-member |

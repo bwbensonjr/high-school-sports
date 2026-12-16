@@ -1,6 +1,6 @@
 # Boys Swimming - 2026 Season
 
-Generated: 2026-12-16 02:34
+Generated: 2026-12-16 17:29
 
 ## Upcoming Games
 
@@ -130,8 +130,8 @@ Generated: 2026-12-16 02:34
 | 24 | Duxbury | 1543.7 |
 | 25 | Belmont | 1542.6 |
 | 26 | North Attleborough | 1539.8 |
-| 27 | Marblehead | 1537.2 |
-| 28 | Wayland | 1537.2 |
+| 27 | Wayland | 1537.2 |
+| 28 | Marblehead | 1537.2 |
 | 29 | Weston | 1533.0 |
 | 30 | Bridgewater-Raynham | 1531.4 |
 | 31 | Natick | 1528.1 |
@@ -142,50 +142,50 @@ Generated: 2026-12-16 02:34
 | 36 | Brookline | 1521.2 |
 | 37 | Haverhill | 1513.9 |
 | 38 | Mansfield | 1509.4 |
-| 39 | Burlington | 1500.0 |
-| 40 | Palmer | 1500.0 |
-| 41 | Springfield Central | 1500.0 |
-| 42 | Reading | 1500.0 |
-| 43 | Lynnfield | 1500.0 |
-| 44 | Longmeadow | 1500.0 |
-| 45 | King Philip | 1500.0 |
-| 46 | Algonquin | 1500.0 |
-| 47 | West Springfield | 1500.0 |
-| 48 | Newton North | 1500.0 |
-| 49 | Dover-Sherborn | 1500.0 |
-| 50 | Chicopee Comp | 1500.0 |
-| 51 | Cambridge | 1500.0 |
-| 52 | Amherst-Pelham | 1500.0 |
+| 39 | North Quincy/Quincy | 1500.0 |
+| 40 | West Springfield | 1500.0 |
+| 41 | Hamilton-Wenham | 1500.0 |
+| 42 | Longmeadow | 1500.0 |
+| 43 | Easthampton/Hampshire | 1500.0 |
+| 44 | Dover-Sherborn | 1500.0 |
+| 45 | Burlington | 1500.0 |
+| 46 | Newton North | 1500.0 |
+| 47 | Springfield Central | 1500.0 |
+| 48 | Monson | 1500.0 |
+| 49 | Hampden Charter East | 1500.0 |
+| 50 | Waltham | 1500.0 |
+| 51 | Triton | 1500.0 |
+| 52 | Hopkinton | 1500.0 |
 | 53 | Northampton/Smith Voc. | 1500.0 |
-| 54 | Westfield/Westfield Tech | 1500.0 |
-| 55 | Turners Falls | 1500.0 |
-| 56 | Monson | 1500.0 |
+| 54 | Deerfield | 1500.0 |
+| 55 | Chicopee | 1500.0 |
+| 56 | Reading | 1500.0 |
 | 57 | Agawam | 1500.0 |
-| 58 | Belchertown | 1500.0 |
-| 59 | Waltham | 1500.0 |
-| 60 | Deerfield | 1500.0 |
-| 61 | Triton | 1500.0 |
-| 62 | Chicopee | 1500.0 |
-| 63 | Easthampton/Hampshire | 1500.0 |
-| 64 | Milford | 1500.0 |
-| 65 | Bromfield | 1500.0 |
-| 66 | Canton (Conn.) | 1500.0 |
-| 67 | Hopkinton | 1500.0 |
-| 68 | Renaissance | 1500.0 |
-| 69 | Weston (Conn) | 1500.0 |
-| 70 | East Longmeadow | 1500.0 |
-| 71 | Worcester | 1500.0 |
-| 72 | Framingham | 1500.0 |
-| 73 | Minnechaug | 1500.0 |
-| 74 | North Reading/Wilmington | 1500.0 |
-| 75 | Arlington/Watertown | 1500.0 |
-| 76 | Hamilton-Wenham | 1500.0 |
-| 77 | Ludlow | 1500.0 |
-| 78 | Whitman-Hanson | 1500.0 |
-| 79 | Grafton | 1500.0 |
-| 80 | Ipswich | 1500.0 |
-| 81 | Hampden Charter East | 1500.0 |
-| 82 | North Quincy/Quincy | 1500.0 |
+| 58 | Canton (Conn.) | 1500.0 |
+| 59 | North Reading/Wilmington | 1500.0 |
+| 60 | Framingham | 1500.0 |
+| 61 | King Philip | 1500.0 |
+| 62 | Milford | 1500.0 |
+| 63 | Weston (Conn) | 1500.0 |
+| 64 | Ipswich | 1500.0 |
+| 65 | Ludlow | 1500.0 |
+| 66 | Turners Falls | 1500.0 |
+| 67 | Worcester | 1500.0 |
+| 68 | Grafton | 1500.0 |
+| 69 | Algonquin | 1500.0 |
+| 70 | Amherst-Pelham | 1500.0 |
+| 71 | Cambridge | 1500.0 |
+| 72 | Minnechaug | 1500.0 |
+| 73 | Renaissance | 1500.0 |
+| 74 | Whitman-Hanson | 1500.0 |
+| 75 | Bromfield | 1500.0 |
+| 76 | Chicopee Comp | 1500.0 |
+| 77 | Lynnfield | 1500.0 |
+| 78 | Palmer | 1500.0 |
+| 79 | Belchertown | 1500.0 |
+| 80 | Westfield/Westfield Tech | 1500.0 |
+| 81 | Arlington/Watertown | 1500.0 |
+| 82 | East Longmeadow | 1500.0 |
 | 83 | Wellesley | 1499.7 |
 | 84 | Hingham/Cohasset | 1499.0 |
 | 85 | BC High | 1494.8 |
@@ -237,18 +237,18 @@ Generated: 2026-12-16 02:34
 |---------------|------|------------|--------------|
 | 1 | Shrewsbury | 1637.3 | 8 |
 | 2 | Gardner | 1522.2 | 34 |
-| 3 | Longmeadow | 1500.0 | 44 |
-| 4 | Algonquin | 1500.0 | 46 |
-| 5 | West Springfield | 1500.0 | 47 |
-| 6 | Chicopee Comp | 1500.0 | 50 |
-| 7 | Amherst-Pelham | 1500.0 | 52 |
-| 8 | Northampton/Smith Voc. | 1500.0 | 53 |
-| 9 | Westfield/Westfield Tech | 1500.0 | 54 |
-| 10 | Agawam | 1500.0 | 57 |
-| 11 | Renaissance | 1500.0 | 68 |
-| 12 | Worcester | 1500.0 | 71 |
-| 13 | Minnechaug | 1500.0 | 73 |
-| 14 | Grafton | 1500.0 | 79 |
+| 3 | West Springfield | 1500.0 | 40 |
+| 4 | Longmeadow | 1500.0 | 42 |
+| 5 | Northampton/Smith Voc. | 1500.0 | 53 |
+| 6 | Agawam | 1500.0 | 57 |
+| 7 | Worcester | 1500.0 | 67 |
+| 8 | Grafton | 1500.0 | 68 |
+| 9 | Algonquin | 1500.0 | 69 |
+| 10 | Amherst-Pelham | 1500.0 | 70 |
+| 11 | Minnechaug | 1500.0 | 72 |
+| 12 | Renaissance | 1500.0 | 73 |
+| 13 | Chicopee Comp | 1500.0 | 76 |
+| 14 | Westfield/Westfield Tech | 1500.0 | 80 |
 | 15 | Westborough | 1491.1 | 86 |
 | 16 | Nashoba | 1367.0 | 117 |
 | 17 | St. John’s (Shrewsbury) | 1354.6 | 120 |
@@ -260,16 +260,16 @@ Generated: 2026-12-16 02:34
 |---------------|------|------------|--------------|
 | 1 | Tantasqua | 1569.6 | 17 |
 | 2 | Advanced Math and Science | 1562.4 | 20 |
-| 3 | Palmer | 1500.0 | 40 |
-| 4 | Turners Falls | 1500.0 | 55 |
-| 5 | Monson | 1500.0 | 56 |
-| 6 | Belchertown | 1500.0 | 58 |
-| 7 | Chicopee | 1500.0 | 62 |
-| 8 | Easthampton/Hampshire | 1500.0 | 63 |
-| 9 | Bromfield | 1500.0 | 65 |
-| 10 | East Longmeadow | 1500.0 | 70 |
-| 11 | Ludlow | 1500.0 | 77 |
-| 12 | Hampden Charter East | 1500.0 | 81 |
+| 3 | Easthampton/Hampshire | 1500.0 | 43 |
+| 4 | Monson | 1500.0 | 48 |
+| 5 | Hampden Charter East | 1500.0 | 49 |
+| 6 | Chicopee | 1500.0 | 55 |
+| 7 | Ludlow | 1500.0 | 65 |
+| 8 | Turners Falls | 1500.0 | 66 |
+| 9 | Bromfield | 1500.0 | 75 |
+| 10 | Palmer | 1500.0 | 78 |
+| 11 | Belchertown | 1500.0 | 79 |
+| 12 | East Longmeadow | 1500.0 | 82 |
 
 ### Division N 1
 
@@ -283,9 +283,9 @@ Generated: 2026-12-16 02:34
 | 6 | Belmont | 1542.6 | 25 |
 | 7 | Andover | 1522.1 | 35 |
 | 8 | Haverhill | 1513.9 | 37 |
-| 9 | Cambridge | 1500.0 | 51 |
-| 10 | Waltham | 1500.0 | 59 |
-| 11 | Arlington/Watertown | 1500.0 | 75 |
+| 9 | Waltham | 1500.0 | 50 |
+| 10 | Cambridge | 1500.0 | 71 |
+| 11 | Arlington/Watertown | 1500.0 | 81 |
 | 12 | Acton-Boxborough | 1488.4 | 87 |
 | 13 | Malden Catholic | 1483.5 | 91 |
 | 14 | Newton South | 1467.0 | 92 |
@@ -298,14 +298,14 @@ Generated: 2026-12-16 02:34
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Marblehead | 1537.2 | 27 |
-| 2 | Wayland | 1537.2 | 28 |
+| 1 | Wayland | 1537.2 | 27 |
+| 2 | Marblehead | 1537.2 | 28 |
 | 3 | Weston | 1533.0 | 29 |
-| 4 | Burlington | 1500.0 | 39 |
-| 5 | Reading | 1500.0 | 42 |
-| 6 | Lynnfield | 1500.0 | 43 |
-| 7 | Triton | 1500.0 | 61 |
-| 8 | Ipswich | 1500.0 | 80 |
+| 4 | Burlington | 1500.0 | 45 |
+| 5 | Triton | 1500.0 | 51 |
+| 6 | Reading | 1500.0 | 56 |
+| 7 | Ipswich | 1500.0 | 64 |
+| 8 | Lynnfield | 1500.0 | 77 |
 | 9 | Swampscott | 1462.8 | 94 |
 | 10 | Melrose | 1449.5 | 101 |
 | 11 | Bedford | 1446.4 | 102 |
@@ -327,12 +327,12 @@ Generated: 2026-12-16 02:34
 | 11 | Oliver Ames | 1523.1 | 33 |
 | 12 | Brookline | 1521.2 | 36 |
 | 13 | Mansfield | 1509.4 | 38 |
-| 14 | King Philip | 1500.0 | 45 |
-| 15 | Newton North | 1500.0 | 48 |
-| 16 | Milford | 1500.0 | 64 |
-| 17 | Hopkinton | 1500.0 | 67 |
-| 18 | Framingham | 1500.0 | 72 |
-| 19 | North Quincy/Quincy | 1500.0 | 82 |
+| 14 | North Quincy/Quincy | 1500.0 | 39 |
+| 15 | Newton North | 1500.0 | 46 |
+| 16 | Hopkinton | 1500.0 | 52 |
+| 17 | Framingham | 1500.0 | 60 |
+| 18 | King Philip | 1500.0 | 61 |
+| 19 | Milford | 1500.0 | 62 |
 | 20 | Wellesley | 1499.7 | 83 |
 | 21 | Hingham/Cohasset | 1499.0 | 84 |
 | 22 | BC High | 1494.8 | 85 |
@@ -359,7 +359,7 @@ Generated: 2026-12-16 02:34
 | 7 | Sandwich | 1552.9 | 21 |
 | 8 | Duxbury | 1543.7 | 24 |
 | 9 | Ashland | 1523.8 | 32 |
-| 10 | Dover-Sherborn | 1500.0 | 49 |
+| 10 | Dover-Sherborn | 1500.0 | 44 |
 | 11 | Foxborough | 1484.7 | 88 |
 | 12 | Bishop Stang | 1484.2 | 89 |
 | 13 | Holliston/Medway | 1483.7 | 90 |
@@ -383,10 +383,10 @@ Non-MIAA opponents and teams without a known division.
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
 | Quincy/North Quincy | 1743.7 | 1 | unknown |
-| Springfield Central | 1500.0 | 41 | unknown |
-| Deerfield | 1500.0 | 60 | non-member |
-| Canton (Conn.) | 1500.0 | 66 | unknown |
-| Weston (Conn) | 1500.0 | 69 | unknown |
-| North Reading/Wilmington | 1500.0 | 74 | unknown |
-| Hamilton-Wenham | 1500.0 | 76 | unknown |
-| Whitman-Hanson | 1500.0 | 78 | unknown |
+| Hamilton-Wenham | 1500.0 | 41 | unknown |
+| Springfield Central | 1500.0 | 47 | unknown |
+| Deerfield | 1500.0 | 54 | non-member |
+| Canton (Conn.) | 1500.0 | 58 | unknown |
+| North Reading/Wilmington | 1500.0 | 59 | unknown |
+| Weston (Conn) | 1500.0 | 63 | unknown |
+| Whitman-Hanson | 1500.0 | 74 | unknown |

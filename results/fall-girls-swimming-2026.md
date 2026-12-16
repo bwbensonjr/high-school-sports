@@ -1,6 +1,6 @@
 # Fall Girls Swimming - 2026 Season
 
-Generated: 2026-12-16 02:34
+Generated: 2026-12-16 17:29
 
 ## Upcoming Games
 
@@ -128,45 +128,45 @@ Generated: 2026-12-16 02:34
 | 43 | Mansfield | 1509.9 |
 | 44 | Acton-Boxborough | 1504.6 |
 | 45 | Sandwich | 1504.3 |
-| 46 | Chicopee | 1501.7 |
-| 47 | Northampton/Smith Voc. | 1501.7 |
-| 48 | Deerfield | 1501.7 |
-| 49 | East Longmeadow | 1501.7 |
-| 50 | Ludlow | 1501.7 |
-| 51 | Springfield Central | 1501.7 |
-| 52 | King Philip | 1501.7 |
-| 53 | Belchertown | 1501.7 |
-| 54 | Cambridge | 1501.7 |
-| 55 | Dover-Sherborn | 1501.7 |
-| 56 | Algonquin | 1501.7 |
+| 46 | Agawam | 1501.7 |
+| 47 | Hamilton-Wenham | 1501.7 |
+| 48 | Wilmington | 1501.7 |
+| 49 | Easthampton/Hampshire | 1501.7 |
+| 50 | Palmer | 1501.7 |
+| 51 | Belchertown | 1501.7 |
+| 52 | Weston (Conn) | 1501.7 |
+| 53 | Duggan Academy | 1501.7 |
+| 54 | Dover-Sherborn | 1501.7 |
+| 55 | Monson | 1501.7 |
+| 56 | Springfield Central | 1501.7 |
 | 57 | Waltham | 1501.7 |
-| 58 | Chicopee Comp | 1501.7 |
-| 59 | Palmer | 1501.7 |
-| 60 | Turners Falls | 1501.7 |
-| 61 | Wilmington | 1501.7 |
-| 62 | Monson | 1501.7 |
-| 63 | Lynnfield | 1501.7 |
-| 64 | Westfield/Westfield Tech | 1501.7 |
-| 65 | Agawam | 1501.7 |
-| 66 | Amherst-Pelham | 1501.7 |
-| 67 | Longmeadow | 1501.7 |
-| 68 | West Springfield | 1501.7 |
-| 69 | Worcester | 1501.7 |
-| 70 | Duggan Academy | 1501.7 |
-| 71 | Bromfield | 1501.7 |
-| 72 | Triton | 1501.7 |
-| 73 | Ashland | 1501.7 |
-| 74 | Weston (Conn) | 1501.7 |
-| 75 | Canton (Conn.) | 1501.7 |
-| 76 | Easthampton/Hampshire | 1501.7 |
-| 77 | Renaissance | 1501.7 |
-| 78 | Ipswich | 1501.7 |
-| 79 | North Reading/Wilmington | 1501.7 |
-| 80 | Hamilton-Wenham | 1501.7 |
-| 81 | Grafton | 1501.7 |
-| 82 | Hampden Charter East | 1501.7 |
-| 83 | Minnechaug | 1501.7 |
-| 84 | Brockton | 1501.7 |
+| 58 | Northampton/Smith Voc. | 1501.7 |
+| 59 | Brockton | 1501.7 |
+| 60 | West Springfield | 1501.7 |
+| 61 | King Philip | 1501.7 |
+| 62 | Ashland | 1501.7 |
+| 63 | Deerfield | 1501.7 |
+| 64 | Hampden Charter East | 1501.7 |
+| 65 | Triton | 1501.7 |
+| 66 | Chicopee | 1501.7 |
+| 67 | Canton (Conn.) | 1501.7 |
+| 68 | North Reading/Wilmington | 1501.7 |
+| 69 | Amherst-Pelham | 1501.7 |
+| 70 | Grafton | 1501.7 |
+| 71 | Algonquin | 1501.7 |
+| 72 | Worcester | 1501.7 |
+| 73 | Ludlow | 1501.7 |
+| 74 | Turners Falls | 1501.7 |
+| 75 | Cambridge | 1501.7 |
+| 76 | Longmeadow | 1501.7 |
+| 77 | Ipswich | 1501.7 |
+| 78 | Minnechaug | 1501.7 |
+| 79 | Renaissance | 1501.7 |
+| 80 | Lynnfield | 1501.7 |
+| 81 | Chicopee Comp | 1501.7 |
+| 82 | Westfield/Westfield Tech | 1501.7 |
+| 83 | East Longmeadow | 1501.7 |
+| 84 | Bromfield | 1501.7 |
 | 85 | Needham | 1501.5 |
 | 86 | Martha’s Vineyard | 1497.9 |
 | 87 | Westford | 1484.1 |
@@ -307,45 +307,45 @@ Non-MIAA opponents and teams without a known division.
 | Quincy | 1517.9 | 42 | unknown |
 | Mansfield | 1509.9 | 43 | unknown |
 | Sandwich | 1504.3 | 45 | unknown |
-| Chicopee | 1501.7 | 46 | unknown |
-| Northampton/Smith Voc. | 1501.7 | 47 | unknown |
-| Deerfield | 1501.7 | 48 | non-member |
-| East Longmeadow | 1501.7 | 49 | unknown |
-| Ludlow | 1501.7 | 50 | unknown |
-| Springfield Central | 1501.7 | 51 | unknown |
-| King Philip | 1501.7 | 52 | unknown |
-| Belchertown | 1501.7 | 53 | unknown |
-| Cambridge | 1501.7 | 54 | unknown |
-| Dover-Sherborn | 1501.7 | 55 | unknown |
-| Algonquin | 1501.7 | 56 | unknown |
+| Agawam | 1501.7 | 46 | unknown |
+| Hamilton-Wenham | 1501.7 | 47 | unknown |
+| Wilmington | 1501.7 | 48 | unknown |
+| Easthampton/Hampshire | 1501.7 | 49 | unknown |
+| Palmer | 1501.7 | 50 | unknown |
+| Belchertown | 1501.7 | 51 | unknown |
+| Weston (Conn) | 1501.7 | 52 | unknown |
+| Duggan Academy | 1501.7 | 53 | unknown |
+| Dover-Sherborn | 1501.7 | 54 | unknown |
+| Monson | 1501.7 | 55 | unknown |
+| Springfield Central | 1501.7 | 56 | unknown |
 | Waltham | 1501.7 | 57 | unknown |
-| Chicopee Comp | 1501.7 | 58 | unknown |
-| Palmer | 1501.7 | 59 | unknown |
-| Turners Falls | 1501.7 | 60 | unknown |
-| Wilmington | 1501.7 | 61 | unknown |
-| Monson | 1501.7 | 62 | unknown |
-| Lynnfield | 1501.7 | 63 | unknown |
-| Westfield/Westfield Tech | 1501.7 | 64 | unknown |
-| Agawam | 1501.7 | 65 | unknown |
-| Amherst-Pelham | 1501.7 | 66 | unknown |
-| Longmeadow | 1501.7 | 67 | unknown |
-| West Springfield | 1501.7 | 68 | unknown |
-| Worcester | 1501.7 | 69 | unknown |
-| Duggan Academy | 1501.7 | 70 | unknown |
-| Bromfield | 1501.7 | 71 | unknown |
-| Triton | 1501.7 | 72 | unknown |
-| Ashland | 1501.7 | 73 | unknown |
-| Weston (Conn) | 1501.7 | 74 | unknown |
-| Canton (Conn.) | 1501.7 | 75 | unknown |
-| Easthampton/Hampshire | 1501.7 | 76 | unknown |
-| Renaissance | 1501.7 | 77 | unknown |
-| Ipswich | 1501.7 | 78 | unknown |
-| North Reading/Wilmington | 1501.7 | 79 | unknown |
-| Hamilton-Wenham | 1501.7 | 80 | unknown |
-| Grafton | 1501.7 | 81 | unknown |
-| Hampden Charter East | 1501.7 | 82 | unknown |
-| Minnechaug | 1501.7 | 83 | unknown |
-| Brockton | 1501.7 | 84 | unknown |
+| Northampton/Smith Voc. | 1501.7 | 58 | unknown |
+| Brockton | 1501.7 | 59 | unknown |
+| West Springfield | 1501.7 | 60 | unknown |
+| King Philip | 1501.7 | 61 | unknown |
+| Ashland | 1501.7 | 62 | unknown |
+| Deerfield | 1501.7 | 63 | non-member |
+| Hampden Charter East | 1501.7 | 64 | unknown |
+| Triton | 1501.7 | 65 | unknown |
+| Chicopee | 1501.7 | 66 | unknown |
+| Canton (Conn.) | 1501.7 | 67 | unknown |
+| North Reading/Wilmington | 1501.7 | 68 | unknown |
+| Amherst-Pelham | 1501.7 | 69 | unknown |
+| Grafton | 1501.7 | 70 | unknown |
+| Algonquin | 1501.7 | 71 | unknown |
+| Worcester | 1501.7 | 72 | unknown |
+| Ludlow | 1501.7 | 73 | unknown |
+| Turners Falls | 1501.7 | 74 | unknown |
+| Cambridge | 1501.7 | 75 | unknown |
+| Longmeadow | 1501.7 | 76 | unknown |
+| Ipswich | 1501.7 | 77 | unknown |
+| Minnechaug | 1501.7 | 78 | unknown |
+| Renaissance | 1501.7 | 79 | unknown |
+| Lynnfield | 1501.7 | 80 | unknown |
+| Chicopee Comp | 1501.7 | 81 | unknown |
+| Westfield/Westfield Tech | 1501.7 | 82 | unknown |
+| East Longmeadow | 1501.7 | 83 | unknown |
+| Bromfield | 1501.7 | 84 | unknown |
 | Martha’s Vineyard | 1497.9 | 86 | unknown |
 | Westford | 1484.1 | 87 | unknown |
 | Plymouth North/South | 1482.8 | 89 | unknown |

@@ -1,6 +1,6 @@
 # Boys Basketball - 2026 Season
 
-Generated: 2026-12-16 02:34
+Generated: 2026-12-16 17:29
 
 ## Upcoming Games
 
@@ -811,21 +811,21 @@ Generated: 2026-12-16 02:34
 | 231 | Woburn | 1503.7 |
 | 232 | N.Y. Military Academy | 1502.5 |
 | 233 | Frederick Gunn (Conn.) | 1502.1 |
-| 234 | East Catholic (Conn.) | 1501.7 |
-| 235 | Nazarene Christian Academy | 1501.7 |
-| 236 | Canton (Conn.) | 1501.7 |
-| 237 | Marie Philip | 1501.7 |
-| 238 | Phoenix Charter | 1501.7 |
-| 239 | Salem (N.J.) | 1501.7 |
-| 240 | St. Anthony’s (N.Y.) | 1501.7 |
-| 241 | Chicopee Comp | 1501.7 |
-| 242 | Green Tech (N.Y.) | 1501.7 |
+| 234 | Melbourne Central Catholic (Fla.) | 1501.7 |
+| 235 | St. Anthony’s (N.Y.) | 1501.7 |
+| 236 | Weston (Conn) | 1501.7 |
+| 237 | Green Tech (N.Y.) | 1501.7 |
+| 238 | East Catholic (Conn.) | 1501.7 |
+| 239 | Waring | 1501.7 |
+| 240 | Marie Philip | 1501.7 |
+| 241 | Canton (Conn.) | 1501.7 |
+| 242 | Nazarene Christian Academy | 1501.7 |
 | 243 | Bishop Connolly | 1501.7 |
-| 244 | Ruth Batson Academy | 1501.7 |
-| 245 | International School | 1501.7 |
-| 246 | Weston (Conn) | 1501.7 |
-| 247 | Melbourne Central Catholic (Fla.) | 1501.7 |
-| 248 | Waring | 1501.7 |
+| 244 | Phoenix Charter | 1501.7 |
+| 245 | Ruth Batson Academy | 1501.7 |
+| 246 | Salem (N.J.) | 1501.7 |
+| 247 | Chicopee Comp | 1501.7 |
+| 248 | International School | 1501.7 |
 | 249 | Athol | 1501.6 |
 | 250 | Pelham (N.H.) | 1501.3 |
 | 251 | Mt. Hope (R.I.) | 1500.8 |
@@ -1187,7 +1187,7 @@ Generated: 2026-12-16 02:34
 | 33 | Westfield | 1520.9 | 205 |
 | 34 | Bishop Stang | 1515.7 | 212 |
 | 35 | Walpole | 1515.6 | 213 |
-| 36 | Chicopee Comp | 1501.7 | 241 |
+| 36 | Chicopee Comp | 1501.7 | 247 |
 | 37 | Chicopee | 1498.3 | 254 |
 | 38 | Fitchburg | 1488.6 | 271 |
 | 39 | Somerville | 1456.9 | 331 |
@@ -1334,7 +1334,7 @@ Generated: 2026-12-16 02:34
 | 31 | Blackstone-Millville | 1516.3 | 211 |
 | 32 | Smith Voc. | 1508.8 | 222 |
 | 33 | Monument Mtn. | 1506.5 | 226 |
-| 34 | Ruth Batson Academy | 1501.7 | 244 |
+| 34 | Ruth Batson Academy | 1501.7 | 245 |
 | 35 | Madison Park | 1495.0 | 260 |
 | 36 | St. Bernard’s | 1487.8 | 274 |
 | 37 | South Hadley | 1484.5 | 279 |
@@ -1521,19 +1521,19 @@ Non-MIAA opponents and teams without a known division.
 | Proctor | 1504.5 | 228 | non-member |
 | N.Y. Military Academy | 1502.5 | 232 | non-member |
 | Frederick Gunn (Conn.) | 1502.1 | 233 | non-member |
-| East Catholic (Conn.) | 1501.7 | 234 | non-member |
-| Nazarene Christian Academy | 1501.7 | 235 | unknown |
-| Canton (Conn.) | 1501.7 | 236 | unknown |
-| Marie Philip | 1501.7 | 237 | non-member |
-| Phoenix Charter | 1501.7 | 238 | unknown |
-| Salem (N.J.) | 1501.7 | 239 | unknown |
-| St. Anthony’s (N.Y.) | 1501.7 | 240 | non-member |
-| Green Tech (N.Y.) | 1501.7 | 242 | unknown |
+| Melbourne Central Catholic (Fla.) | 1501.7 | 234 | unknown |
+| St. Anthony’s (N.Y.) | 1501.7 | 235 | non-member |
+| Weston (Conn) | 1501.7 | 236 | unknown |
+| Green Tech (N.Y.) | 1501.7 | 237 | unknown |
+| East Catholic (Conn.) | 1501.7 | 238 | non-member |
+| Waring | 1501.7 | 239 | non-member |
+| Marie Philip | 1501.7 | 240 | non-member |
+| Canton (Conn.) | 1501.7 | 241 | unknown |
+| Nazarene Christian Academy | 1501.7 | 242 | unknown |
 | Bishop Connolly | 1501.7 | 243 | non-member |
-| International School | 1501.7 | 245 | non-member |
-| Weston (Conn) | 1501.7 | 246 | unknown |
-| Melbourne Central Catholic (Fla.) | 1501.7 | 247 | unknown |
-| Waring | 1501.7 | 248 | non-member |
+| Phoenix Charter | 1501.7 | 244 | unknown |
+| Salem (N.J.) | 1501.7 | 246 | unknown |
+| International School | 1501.7 | 248 | non-member |
 | Pelham (N.H.) | 1501.3 | 250 | non-member |
 | Mt. Hope (R.I.) | 1500.8 | 251 | non-member |
 | Kimball Union | 1497.3 | 255 | non-member |

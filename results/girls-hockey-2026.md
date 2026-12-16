@@ -1,6 +1,6 @@
 # Girls Hockey - 2026 Season
 
-Generated: 2026-12-16 02:34
+Generated: 2026-12-16 17:29
 
 ## Upcoming Games
 
@@ -252,19 +252,19 @@ Generated: 2026-12-16 02:34
 | 66 | Taft | 1514.2 |
 | 67 | Deerfield | 1508.0 |
 | 68 | Arlington | 1506.7 |
-| 69 | Northfield Mt. Hermon | 1501.7 |
-| 70 | Proctor | 1501.7 |
-| 71 | Silver Lake | 1501.7 |
-| 72 | Suffield (Conn.) | 1501.7 |
-| 73 | Quincy | 1501.7 |
-| 74 | Bellows Free Academy (Vt.) | 1501.7 |
-| 75 | Vermont Academy | 1501.7 |
-| 76 | Oakmont | 1501.7 |
-| 77 | Millbrook (N.Y.) | 1501.7 |
-| 78 | Barrington (R.I.) | 1501.7 |
-| 79 | Plymouth North | 1501.7 |
-| 80 | Canton (Conn.) | 1501.7 |
-| 81 | Ashland | 1501.7 |
+| 69 | Quincy | 1501.7 |
+| 70 | Vermont Academy | 1501.7 |
+| 71 | Oakmont | 1501.7 |
+| 72 | Canton (Conn.) | 1501.7 |
+| 73 | Bellows Free Academy (Vt.) | 1501.7 |
+| 74 | Plymouth North | 1501.7 |
+| 75 | Silver Lake | 1501.7 |
+| 76 | Northfield Mt. Hermon | 1501.7 |
+| 77 | Barrington (R.I.) | 1501.7 |
+| 78 | Millbrook (N.Y.) | 1501.7 |
+| 79 | Proctor | 1501.7 |
+| 80 | Ashland | 1501.7 |
+| 81 | Suffield (Conn.) | 1501.7 |
 | 82 | Mount St. Charles (R.I.) | 1498.2 |
 | 83 | Nauset | 1495.5 |
 | 84 | Braintree | 1486.2 |
@@ -373,7 +373,7 @@ Generated: 2026-12-16 02:34
 | 24 | Arlington Catholic | 1550.2 | 55 |
 | 25 | Acton-Boxboro | 1546.3 | 58 |
 | 26 | Arlington | 1506.7 | 68 |
-| 27 | Ashland | 1501.7 | 81 |
+| 27 | Ashland | 1501.7 | 80 |
 | 28 | Braintree | 1486.2 | 84 |
 | 29 | Weymouth | 1452.6 | 95 |
 | 30 | Shawsheen/Bedford/Lowell | 1452.4 | 96 |
@@ -470,18 +470,18 @@ Non-MIAA opponents and teams without a known division.
 | Pomfret | 1515.5 | 65 | non-member |
 | Taft | 1514.2 | 66 | non-member |
 | Deerfield | 1508.0 | 67 | non-member |
-| Northfield Mt. Hermon | 1501.7 | 69 | non-member |
-| Proctor | 1501.7 | 70 | non-member |
-| Silver Lake | 1501.7 | 71 | unknown |
-| Suffield (Conn.) | 1501.7 | 72 | unknown |
-| Quincy | 1501.7 | 73 | unknown |
-| Bellows Free Academy (Vt.) | 1501.7 | 74 | unknown |
-| Vermont Academy | 1501.7 | 75 | non-member |
-| Oakmont | 1501.7 | 76 | unknown |
-| Millbrook (N.Y.) | 1501.7 | 77 | non-member |
-| Barrington (R.I.) | 1501.7 | 78 | non-member |
-| Plymouth North | 1501.7 | 79 | unknown |
-| Canton (Conn.) | 1501.7 | 80 | unknown |
+| Quincy | 1501.7 | 69 | unknown |
+| Vermont Academy | 1501.7 | 70 | non-member |
+| Oakmont | 1501.7 | 71 | unknown |
+| Canton (Conn.) | 1501.7 | 72 | unknown |
+| Bellows Free Academy (Vt.) | 1501.7 | 73 | unknown |
+| Plymouth North | 1501.7 | 74 | unknown |
+| Silver Lake | 1501.7 | 75 | unknown |
+| Northfield Mt. Hermon | 1501.7 | 76 | non-member |
+| Barrington (R.I.) | 1501.7 | 77 | non-member |
+| Millbrook (N.Y.) | 1501.7 | 78 | non-member |
+| Proctor | 1501.7 | 79 | non-member |
+| Suffield (Conn.) | 1501.7 | 81 | unknown |
 | Mount St. Charles (R.I.) | 1498.2 | 82 | non-member |
 | Darien (Conn.) | 1485.5 | 85 | non-member |
 | Glens Falls (N.Y.) | 1474.2 | 87 | non-member |
