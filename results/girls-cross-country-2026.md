@@ -1,6 +1,6 @@
 # Girls Cross Country - 2026 Season
 
-Generated: 2026-12-16 17:29
+Generated: 2026-12-17 13:39
 
 ## Upcoming Games
 
@@ -138,14 +138,14 @@ Generated: 2026-12-16 17:29
 | 120 | Holliston | 1510.8 |
 | 121 | Bristol-Plymouth | 1509.3 |
 | 122 | Winthrop | 1505.0 |
-| 123 | Notre Dame (Worcester) | 1502.8 |
-| 124 | Cape Cod Tech | 1502.8 |
-| 125 | Minnechaug | 1502.8 |
-| 126 | Westfield | 1502.8 |
+| 123 | Minnechaug | 1502.8 |
+| 124 | Longmeadow | 1502.8 |
+| 125 | Notre Dame (Worcester) | 1502.8 |
+| 126 | Atlantis Charter | 1502.8 |
 | 127 | Wachusett | 1502.8 |
-| 128 | Atlantis Charter | 1502.8 |
-| 129 | Amherst-Pelham | 1502.8 |
-| 130 | Longmeadow | 1502.8 |
+| 128 | Amherst-Pelham | 1502.8 |
+| 129 | Cape Cod Tech | 1502.8 |
+| 130 | Westfield | 1502.8 |
 | 131 | Notre Dame (Tyngsborough) | 1502.8 |
 | 132 | Whittier | 1501.9 |
 | 133 | West Bridgewater | 1492.7 |
@@ -411,11 +411,11 @@ Generated: 2026-12-16 17:29
 | 36 | Manchester Essex/Rockport | 1535.8 | 109 |
 | 37 | Holliston | 1510.8 | 120 |
 | 38 | Bristol-Plymouth | 1509.3 | 121 |
-| 39 | Notre Dame (Worcester) | 1502.8 | 123 |
-| 40 | Minnechaug | 1502.8 | 125 |
-| 41 | Westfield | 1502.8 | 126 |
-| 42 | Amherst-Pelham | 1502.8 | 129 |
-| 43 | Longmeadow | 1502.8 | 130 |
+| 39 | Minnechaug | 1502.8 | 123 |
+| 40 | Longmeadow | 1502.8 | 124 |
+| 41 | Notre Dame (Worcester) | 1502.8 | 125 |
+| 42 | Amherst-Pelham | 1502.8 | 128 |
+| 43 | Westfield | 1502.8 | 130 |
 | 44 | Whittier | 1501.9 | 132 |
 | 45 | Danvers | 1481.6 | 138 |
 | 46 | Wilmington | 1481.2 | 139 |
@@ -498,8 +498,8 @@ Generated: 2026-12-16 17:29
 | 24 | Stoneham | 1530.3 | 112 |
 | 25 | Monomoy | 1526.9 | 114 |
 | 26 | Winthrop | 1505.0 | 122 |
-| 27 | Cape Cod Tech | 1502.8 | 124 |
-| 28 | Atlantis Charter | 1502.8 | 128 |
+| 27 | Atlantis Charter | 1502.8 | 126 |
+| 28 | Cape Cod Tech | 1502.8 | 129 |
 | 29 | Notre Dame (Tyngsborough) | 1502.8 | 131 |
 | 30 | West Bridgewater | 1492.7 | 133 |
 | 31 | Littleton | 1486.8 | 135 |

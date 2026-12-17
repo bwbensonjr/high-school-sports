@@ -1,133 +1,135 @@
 team,elo,team_id,overall_rank,division,division_status,division_rank
 Chelmsford,1792.7437129960085,4085,1,N 2,assigned,1
 Milton,1773.0852350838945,4252,2,S 2,assigned,1
-Nantucket,1760.9372387599944,4265,3,,unknown,
+Nantucket,1771.0337329766796,4265,3,,unknown,
 Seekonk,1736.248050573253,4344,4,,unknown,
 Notre Dame (Hingham),1726.9778347314414,4449,5,S 1,assigned,1
 Andover,1707.3052834244106,4009,6,N 1,assigned,1
 Wellesley,1703.3282504698484,4413,7,S 2,assigned,2
 Newton North,1681.4973692531312,4279,8,S 1,assigned,2
-North Andover,1664.3609224779816,4283,9,N 2,assigned,2
-Concord-Carlisle,1640.960762886427,4097,10,,unknown,
+Concord-Carlisle,1672.0883047664693,4097,9,,unknown,
+North Andover,1664.3609224779816,4283,10,N 2,assigned,2
 Methuen/Tewksbury,1627.3379595284866,4246,11,N 1,assigned,2
 Westwood,1617.9440865373167,4424,12,,unknown,
 Hingham,1617.8291266930728,4171,13,,unknown,
-Nashoba,1599.4114273957616,4267,14,,unknown,
-Winchester,1587.2365688583502,4434,15,N 2,assigned,3
-Hopkinton,1578.0573547569816,4180,16,,unknown,
-Sharon,1573.7056783709963,4345,17,,unknown,
-Ursuline,1566.2698676145535,4448,18,S 1,assigned,3
-Taunton,1560.022844648305,4388,19,,unknown,
-Dedham,1554.7545688684245,4108,20,,unknown,
-Westborough,1554.642502693134,4418,21,,unknown,
-New Bedford,1554.1277177738682,4273,22,,unknown,
-Franklin,1551.4547039490246,4144,23,,unknown,
-Apponequet,1548.0804292853209,4011,24,,unknown,
-Bishop Feehan,1545.8774947763663,4042,25,,unknown,
-Lexington,1543.905728418507,4209,26,N 1,assigned,3
-Tantasqua,1542.8806303038791,4387,27,,unknown,
-Archbishop Williams,1542.50739843497,4012,28,,unknown,
-Belmont,1541.3636666782725,4034,29,N 2,assigned,4
-Arlington Catholic,1539.6223596057387,4014,30,,unknown,
-Weston,1538.8089270797905,4423,31,,unknown,
-Wayland,1536.4649817324585,4411,32,,unknown,
-Scituate,1535.641108063398,4343,33,,unknown,
-Oliver Ames,1534.0977727004392,4302,34,,unknown,
-Brookline,1529.1799100894373,4059,35,S 1,assigned,4
-Hingham/Cohasset,1528.3835218740896,4171,36,,unknown,
-Duxbury,1526.6668280723868,4123,37,,unknown,
-Reading,1526.462776887441,4328,38,N 2,assigned,5
-Milford,1525.892881205544,4249,39,,unknown,
-Marshfield/Hanover,1523.0282716186073,4234,40,,unknown,
-St. Mary’s,1521.7781763683183,4374,41,,unknown,
-Quincy,1517.907138492793,4326,42,,unknown,
-Mansfield,1509.8537359551437,4230,43,,unknown,
-Acton-Boxborough,1504.58757078137,4003,44,N 1,assigned,4
-Sandwich,1504.3204539531441,4340,45,,unknown,
-Agawam,1501.65,4004,46,,unknown,
-Hamilton-Wenham,1501.65,4163,47,,unknown,
-Wilmington,1501.65,4432,48,,unknown,
-Easthampton/Hampshire,1501.65,4130,49,,unknown,
-Palmer,1501.65,4304,50,,unknown,
-Belchertown,1501.65,4032,51,,unknown,
-Weston (Conn),1501.65,4944,52,,unknown,
-Duggan Academy,1501.65,4843,53,,unknown,
-Dover-Sherborn,1501.65,4118,54,,unknown,
-Monson,1501.65,4429,55,,unknown,
-Springfield Central,1501.65,4360,56,,unknown,
-Waltham,1501.65,4405,57,,unknown,
-Northampton/Smith Voc.,1501.65,4291,58,,unknown,
-Brockton,1501.65,4058,59,,unknown,
-West Springfield,1501.65,4417,60,,unknown,
-King Philip,1501.65,4197,61,,unknown,
-Ashland,1501.65,4015,62,,unknown,
-Deerfield,1501.65,4110,63,,non-member,
-Hampden Charter East,1501.65,4712,64,,unknown,
-Triton,1501.65,4395,65,,unknown,
-Chicopee,1501.65,4088,66,,unknown,
-Canton (Conn.),1501.65,4941,67,,unknown,
-North Reading/Wilmington,1501.65,4288,68,,unknown,
-Amherst-Pelham,1501.65,4008,69,,unknown,
-Grafton,1501.65,4153,70,,unknown,
-Algonquin,1501.65,4005,71,,unknown,
-Worcester,1501.65,4116,72,,unknown,
-Ludlow,1501.65,4218,73,,unknown,
-Turners Falls,1501.65,4396,74,,unknown,
-Cambridge,1501.65,4067,75,,unknown,
-Longmeadow,1501.65,4214,76,,unknown,
-Ipswich,1501.65,4190,77,,unknown,
-Minnechaug,1501.65,4254,78,,unknown,
-Renaissance,1501.65,4664,79,,unknown,
-Lynnfield,1501.65,4223,80,,unknown,
-Chicopee Comp,1501.65,4089,81,,unknown,
-Westfield/Westfield Tech,1501.65,4419,82,,unknown,
-East Longmeadow,1501.65,4127,83,,unknown,
-Bromfield,1501.65,4505,84,,unknown,
-Needham,1501.4967188369374,4272,85,S 1,assigned,5
-Martha’s Vineyard,1497.8716713637377,4235,86,,unknown,
-Westford,1484.0678495284963,4421,87,,unknown,
-Wakefield/Wakefield,1483.7854853065949,4402,88,N 2,assigned,6
-Plymouth North/South,1482.815507900837,4315,89,,unknown,
-Arlington/Watertown,1476.5673186937718,4013,90,,unknown,
-Barnstable,1475.3609315746482,4024,91,,unknown,
-Foxborough,1475.3381040856082,4142,92,,unknown,
-North Attleborough,1475.1772223327066,4284,93,,unknown,
-Quincy/North Quincy,1474.9164781259105,4326,94,,unknown,
-Gardner,1474.600677684672,4147,95,,unknown,
-Norton,1470.9322664420686,4295,96,,unknown,
-Medfield/Norwood,1466.8140824342527,4241,97,,unknown,
-Newton South,1464.4910729202097,4280,98,,unknown,
-Silver Lake/Whitman-Hanson,1464.1792310562864,4349,99,,unknown,
-Norwell,1461.6317429373794,4296,100,,unknown,
-Boston Latin,1460.5734362433766,4049,101,S 1,assigned,6
-Bedford,1460.5522470431158,4031,102,,unknown,
-Bishop Stang,1458.4890338754583,4045,103,,unknown,
-Wachusett,1457.3162816854697,4400,104,,unknown,
-North Quincy/Quincy,1455.2549003090062,4287,105,,unknown,
-Canton,1448.5821001214515,4071,106,,unknown,
-Advanced Math and Science,1445.9535814972414,4595,107,,unknown,
-Bridgewater-Raynham,1443.1216461247152,4053,108,,unknown,
-Shrewsbury,1436.7448987398427,4348,109,,unknown,
-Framingham,1435.758821712324,4143,110,S 1,assigned,7
-Haverhill,1432.768817498421,4167,111,N 1,assigned,5
-Attleboro,1430.6751808995693,4018,112,,unknown,
-Central Catholic,1426.1947877715597,4081,113,N 1,assigned,6
-Lincoln-Sudbury,1421.0191405419614,4211,114,,unknown,
-Wakefield,1417.5590340108167,4402,115,N 2,assigned,7
-Bishop Fenwick,1402.6920655909735,4043,116,,unknown,
-Natick,1399.96208959057,4270,117,S 2,assigned,3
-Durfee,1396.2820422859222,4122,118,,unknown,
-Stoughton,1394.9530534093496,4381,119,,unknown,
-Woburn,1392.297049516981,4438,120,N 2,assigned,8
-Pembroke,1391.5278877936134,4308,121,,unknown,
-Lowell,1383.804073595687,4216,122,N 1,assigned,7
-Notre Dame (T)/Dracut,1358.9792967172882,4540,123,N 2,assigned,9
-Weymouth,1357.7253505232704,4425,124,S 2,assigned,4
-Stoneham,1356.4898968430105,4380,125,N 2,assigned,10
-Holliston/Medway,1342.5489217345448,4174,126,,unknown,
+Algonquin,1592.526590729741,4005,14,,unknown,
+New Bedford,1591.2306456396227,4273,15,,unknown,
+Winchester,1587.2365688583502,4434,16,N 2,assigned,3
+Dedham,1574.0634296872877,4108,17,,unknown,
+Sharon,1573.7056783709963,4345,18,,unknown,
+Ursuline,1566.2698676145535,4448,19,S 1,assigned,3
+Easthampton/Hampshire,1564.3260558871089,4130,20,,unknown,
+Longmeadow,1562.1055493550903,4214,21,,unknown,
+Taunton,1560.022844648305,4388,22,,unknown,
+Westborough,1554.642502693134,4418,23,,unknown,
+Nashoba,1553.2242645021095,4267,24,,unknown,
+Franklin,1551.4547039490246,4144,25,,unknown,
+Turners Falls,1551.4185723929997,4396,26,,unknown,
+Springfield Central,1549.701878591297,4360,27,,unknown,
+Monson,1548.7491386104386,4429,28,,unknown,
+Latin Academy,1548.076524300608,4202,29,,unknown,
+Bishop Feehan,1545.8774947763663,4042,30,,unknown,
+Foxborough,1545.403273738469,4142,31,,unknown,
+Lexington,1543.905728418507,4209,32,N 1,assigned,3
+Archbishop Williams,1542.50739843497,4012,33,,unknown,
+Belmont,1541.3636666782725,4034,34,N 2,assigned,4
+Arlington Catholic,1539.6223596057387,4014,35,,unknown,
+Weston,1538.8089270797905,4423,36,,unknown,
+Wayland,1536.4649817324585,4411,37,,unknown,
+Scituate,1535.641108063398,4343,38,,unknown,
+Oliver Ames,1534.0977727004392,4302,39,,unknown,
+Triton,1533.59622447694,4395,40,,unknown,
+Bedford,1531.4331443477251,4031,41,,unknown,
+Medfield/Norwood,1531.355176734338,4241,42,,unknown,
+Brookline,1529.1799100894373,4059,43,S 1,assigned,4
+Hingham/Cohasset,1528.3835218740896,4171,44,,unknown,
+Duxbury,1526.6668280723868,4123,45,,unknown,
+Reading,1526.462776887441,4328,46,N 2,assigned,5
+Milford,1525.892881205544,4249,47,,unknown,
+Marshfield/Hanover,1523.0282716186073,4234,48,,unknown,
+St. Mary’s,1521.7781763683183,4374,49,,unknown,
+Quincy,1517.907138492793,4326,50,,unknown,
+Hopkinton,1513.5162604568961,4180,51,,unknown,
+Apponequet,1510.9775014195664,4011,52,,unknown,
+Mansfield,1509.8537359551437,4230,53,,unknown,
+Acton-Boxborough,1504.58757078137,4003,54,N 1,assigned,4
+Northampton/Smith Voc.,1501.65,4291,55,,unknown,
+Weston (Conn),1501.65,4944,56,,unknown,
+Worcester,1501.65,4116,57,,unknown,
+North Reading/Wilmington,1501.65,4288,58,,unknown,
+West Springfield,1501.65,4417,59,,unknown,
+East Longmeadow,1501.65,4127,60,,unknown,
+Brockton,1501.65,4058,61,,unknown,
+Belchertown,1501.65,4032,62,,unknown,
+Agawam,1501.65,4004,63,,unknown,
+Westfield/Westfield Tech,1501.65,4419,64,,unknown,
+Lynnfield,1501.65,4223,65,,unknown,
+Palmer,1501.65,4304,66,,unknown,
+Ipswich,1501.65,4190,67,,unknown,
+Ashland,1501.65,4015,68,,unknown,
+Canton (Conn.),1501.65,4941,69,,unknown,
+Dover-Sherborn,1501.65,4118,70,,unknown,
+King Philip,1501.65,4197,71,,unknown,
+Deerfield,1501.65,4110,72,,non-member,
+Wilmington,1501.65,4432,73,,unknown,
+Chicopee Comp,1501.65,4089,74,,unknown,
+Duggan Academy,1501.65,4843,75,,unknown,
+Grafton,1501.65,4153,76,,unknown,
+Minnechaug,1501.65,4254,77,,unknown,
+Bromfield,1501.65,4505,78,,unknown,
+Needham,1501.4967188369374,4272,79,S 1,assigned,5
+Tantasqua,1498.1912024677904,4387,80,,unknown,
+Martha’s Vineyard,1497.8716713637377,4235,81,,unknown,
+Sandwich,1494.223959736459,4340,82,,unknown,
+Westford,1484.0678495284963,4421,83,,unknown,
+Wakefield/Wakefield,1483.7854853065949,4402,84,N 2,assigned,6
+Plymouth North/South,1482.815507900837,4315,85,,unknown,
+Arlington/Watertown,1476.5673186937718,4013,86,,unknown,
+Barnstable,1475.3609315746482,4024,87,,unknown,
+North Attleborough,1475.1772223327066,4284,88,,unknown,
+Quincy/North Quincy,1474.9164781259105,4326,89,,unknown,
+Gardner,1474.600677684672,4147,90,,unknown,
+Norton,1470.9322664420686,4295,91,,unknown,
+Cambridge,1470.5224581199577,4067,92,,unknown,
+Hamilton-Wenham,1469.7037755230601,4163,93,,unknown,
+Newton South,1464.4910729202097,4280,94,,unknown,
+Silver Lake/Whitman-Hanson,1464.1792310562864,4349,95,,unknown,
+Norwell,1461.6317429373794,4296,96,,unknown,
+Boston Latin,1460.5734362433766,4049,97,S 1,assigned,6
+Bishop Stang,1458.4890338754583,4045,98,,unknown,
+Wachusett,1457.3162816854697,4400,99,,unknown,
+North Quincy/Quincy,1455.2549003090062,4287,100,,unknown,
+East Boston,1455.223475699392,4125,101,,unknown,
+Chicopee,1454.5508613895615,4088,102,,unknown,
+Ludlow,1453.5981214087033,4218,103,,unknown,
+Hampden Charter East,1451.8814276070004,4712,104,,unknown,
+Canton,1448.5821001214515,4071,105,,unknown,
+Advanced Math and Science,1445.9535814972414,4595,106,,unknown,
+Bridgewater-Raynham,1443.1216461247152,4053,107,,unknown,
+Amherst-Pelham,1441.19445064491,4008,108,,unknown,
+Renaissance,1438.9739441128913,4664,109,,unknown,
+Shrewsbury,1436.7448987398427,4348,110,,unknown,
+Framingham,1435.758821712324,4143,111,S 1,assigned,7
+Haverhill,1432.768817498421,4167,112,N 1,assigned,5
+Waltham,1430.7691026953908,4405,113,,unknown,
+Attleboro,1430.6751808995693,4018,114,,unknown,
+Central Catholic,1426.1947877715597,4081,115,N 1,assigned,6
+Lincoln-Sudbury,1421.0191405419614,4211,116,,unknown,
+Wakefield,1417.5590340108167,4402,117,N 2,assigned,7
+Bishop Fenwick,1402.6920655909735,4043,118,,unknown,
+Natick,1399.96208959057,4270,119,S 2,assigned,3
+Stoughton,1394.9530534093496,4381,120,,unknown,
+Woburn,1392.297049516981,4438,121,N 2,assigned,8
+Pembroke,1391.5278877936134,4308,122,,unknown,
+Lowell,1383.804073595687,4216,123,N 1,assigned,7
+Notre Dame (T)/Dracut,1358.9792967172882,4540,124,N 2,assigned,9
+Weymouth,1357.7253505232704,4425,125,S 2,assigned,4
+Stoneham,1356.4898968430105,4380,126,N 2,assigned,10
 Billerica,1342.2012092841746,4040,127,N 2,assigned,11
 Old Rochester,1341.3634451267314,4301,128,,unknown,
-Nauset,1306.0614426108218,4271,129,,unknown,
-Malden Catholic,1281.4542219303223,4228,130,N 1,assigned,8
-Braintree,1276.3768288035485,4051,131,S 2,assigned,5
-Walpole,1270.5700246226684,4404,132,S 2,assigned,6
+Durfee,1326.2168726330615,4122,129,,unknown,
+Holliston/Medway,1323.2400609156816,4174,130,,unknown,
+Nauset,1306.0614426108218,4271,131,,unknown,
+Malden Catholic,1281.4542219303223,4228,132,N 1,assigned,8
+Braintree,1276.3768288035485,4051,133,S 2,assigned,5
+Walpole,1270.5700246226684,4404,134,S 2,assigned,6
