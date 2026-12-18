@@ -1,6 +1,6 @@
 # Girls Gymnastics - 2026 Season
 
-Generated: 2026-12-17 13:39
+Generated: 2026-12-18 13:13
 
 ## Upcoming Games
 
@@ -9,9 +9,8 @@ Generated: 2026-12-17 13:39
 
 ## Recent Games
 
-| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
-|------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-12-10 | Andover/North Reading | 140 | Methuen | 115 | +6.4 | +24.8 |
+*No games in the last 7 days*
+
 
 ## Current Elo Ratings
 

@@ -1,6 +1,6 @@
 # Boys Lacrosse - 2026 Season
 
-Generated: 2026-12-17 13:39
+Generated: 2026-12-18 13:13
 
 ## Upcoming Games
 
@@ -160,10 +160,10 @@ Generated: 2026-12-17 13:39
 | 142 | Whittier | 1509.2 |
 | 143 | Melrose | 1508.7 |
 | 144 | Xaverian | 1501.7 |
-| 145 | Latin Academy | 1500.0 |
-| 146 | Everett | 1500.0 |
+| 145 | Everett | 1500.0 |
+| 146 | St. Anthony’s (N.Y.) | 1500.0 |
 | 147 | Bourne | 1500.0 |
-| 148 | St. Anthony’s (N.Y.) | 1500.0 |
+| 148 | Latin Academy | 1500.0 |
 | 149 | Mashpee | 1500.0 |
 | 150 | Bancroft | 1499.6 |
 | 151 | Wilmington | 1497.2 |
@@ -582,9 +582,9 @@ Non-MIAA opponents and teams without a known division.
 | Bishop Guertin (N.H.) | 1526.2 | 135 | non-member |
 | Tilton | 1523.0 | 137 | non-member |
 | Providence Country Day | 1520.8 | 138 | non-member |
-| Latin Academy | 1500.0 | 145 | unknown |
-| Everett | 1500.0 | 146 | unknown |
-| St. Anthony’s (N.Y.) | 1500.0 | 148 | non-member |
+| Everett | 1500.0 | 145 | unknown |
+| St. Anthony’s (N.Y.) | 1500.0 | 146 | non-member |
+| Latin Academy | 1500.0 | 148 | unknown |
 | Bancroft | 1499.6 | 150 | non-member |
 | Ward Melville (N.Y.) | 1489.2 | 154 | non-member |
 | Glastonbury (Conn.) | 1483.4 | 156 | non-member |

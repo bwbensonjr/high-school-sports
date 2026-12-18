@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-17 13:39
+Generated: 2026-12-18 13:13
 
 ## Upcoming Games
 
@@ -11,7 +11,8 @@ Generated: 2026-12-17 13:39
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-12-16 | Malden | 10 | Somerville | 81 | -0.9 | -71.0 |
+| 2026-12-16 | Tri-County | 22 | Bishop Feehan | 78 | -5.2 | -56.0 |
+| 2026-12-16 | East Boston | 39 | Brighton | 44 | -3.3 | -5.0 |
 | 2026-12-16 | Everett | 14 | Somerville | 81 | +2.0 | -67.0 |
 | 2026-12-16 | Charlestown | 2 | Green Academy | 52 | +0.9 | -50.0 |
 | 2026-12-16 | Madison Park | 13 | New Mission | 22 | +4.2 | -9.0 |
@@ -19,8 +20,7 @@ Generated: 2026-12-17 13:39
 | 2026-12-16 | CASH | 1 | Boston International | 69 | -6.7 | -68.0 |
 | 2026-12-16 | TechBoston | 21 | Latin Academy | 67 | -5.3 | -46.0 |
 | 2026-12-16 | English High | 0 | Madison Park | 15 | +4.9 | -15.0 |
-| 2026-12-16 | East Boston | 39 | Brighton | 44 | -3.3 | -5.0 |
-| 2026-12-16 | Tri-County | 22 | Bishop Feehan | 78 | -5.2 | -56.0 |
+| 2026-12-16 | Malden | 10 | Somerville | 81 | -0.9 | -71.0 |
 | 2026-12-16 | Wareham | 15 | Diman | 83 | +0.4 | -68.0 |
 | 2026-12-15 | Whitman-Hanson | 16 | Hingham | 79 | +3.5 | -63.0 |
 | 2026-12-14 | Stoneham | 41 | Wilmington | 59 | +2.0 | -18.0 |
@@ -31,13 +31,6 @@ Generated: 2026-12-17 13:39
 | 2026-12-12 | Lexington | 70 | Woburn | 29 | +2.0 | +41.0 |
 | 2026-12-11 | Apponequet | 18 | Somerset Berkley | 73 | -4.3 | -55.0 |
 | 2026-12-11 | North Quincy | 48 | Quincy | 14 | +2.0 | +34.0 |
-| 2026-12-10 | Needham | 34 | Milton | 62 | +3.0 | -28.0 |
-| 2026-12-10 | Westwood | 49 | Norwood | 46 | +2.0 | +3.0 |
-| 2026-12-10 | Beverly | 28 | Peabody | 58 | -6.3 | -30.0 |
-| 2026-12-10 | Weymouth | 47 | Braintree | 53 | -12.3 | -6.0 |
-| 2026-12-10 | Natick | 28 | Brookline | 71 | +6.9 | -43.0 |
-| 2026-12-10 | Framingham | 17 | Wellesley | 82 | -7.5 | -65.0 |
-| 2026-12-10 | Walpole | 20 | Newton North | 79 | -11.9 | -59.0 |
 
 ## Current Elo Ratings
 
@@ -78,8 +71,8 @@ Generated: 2026-12-17 13:39
 | 33 | Wakefield | 1554.3 |
 | 34 | Lowell | 1553.3 |
 | 35 | Hopkinton | 1553.0 |
-| 36 | Arlington | 1552.1 |
-| 37 | Wilmington | 1552.1 |
+| 36 | Wilmington | 1552.1 |
+| 37 | Arlington | 1552.1 |
 | 38 | Norton | 1551.4 |
 | 39 | Lexington | 1549.7 |
 | 40 | Malden Catholic | 1547.6 |
@@ -125,8 +118,8 @@ Generated: 2026-12-17 13:39
 | 80 | Woburn | 1453.6 |
 | 81 | Stoughton | 1453.1 |
 | 82 | Medfield | 1451.9 |
-| 83 | Stoneham | 1451.2 |
-| 84 | Belmont | 1451.2 |
+| 83 | Belmont | 1451.2 |
+| 84 | Stoneham | 1451.2 |
 | 85 | Watertown | 1449.0 |
 | 86 | Needham | 1447.5 |
 | 87 | Salem | 1446.5 |
@@ -179,7 +172,7 @@ Generated: 2026-12-17 13:39
 | 2 | Braintree | 1679.9 | 6 |
 | 3 | Central Catholic | 1624.5 | 15 |
 | 4 | Lowell | 1553.3 | 34 |
-| 5 | Arlington | 1552.1 | 36 |
+| 5 | Arlington | 1552.1 | 37 |
 | 6 | Lexington | 1549.7 | 39 |
 | 7 | Andover | 1538.7 | 46 |
 | 8 | Franklin | 1522.7 | 50 |
@@ -212,7 +205,7 @@ Generated: 2026-12-17 13:39
 | 15 | Chelmsford | 1493.9 | 62 |
 | 16 | North Quincy/Quincy | 1474.1 | 72 |
 | 17 | Woburn | 1453.6 | 80 |
-| 18 | Belmont | 1451.2 | 84 |
+| 18 | Belmont | 1451.2 | 83 |
 | 19 | Malden | 1441.6 | 91 |
 | 20 | Beverly | 1434.2 | 98 |
 | 21 | Everett | 1429.3 | 100 |
@@ -295,7 +288,7 @@ Generated: 2026-12-17 13:39
 | 7 | Brighton | 1588.7 | 21 |
 | 8 | Manchester Essex | 1571.7 | 24 |
 | 9 | Green Academy | 1564.5 | 29 |
-| 10 | Wilmington | 1552.1 | 37 |
+| 10 | Wilmington | 1552.1 | 36 |
 | 11 | Triton | 1542.0 | 45 |
 | 12 | North Reading | 1501.7 | 56 |
 | 13 | Winthrop | 1501.7 | 57 |
@@ -305,7 +298,7 @@ Generated: 2026-12-17 13:39
 | 17 | Joseph Case | 1469.1 | 74 |
 | 18 | Fairhaven | 1466.0 | 75 |
 | 19 | Martha’s Vineyard | 1455.6 | 79 |
-| 20 | Stoneham | 1451.2 | 83 |
+| 20 | Stoneham | 1451.2 | 84 |
 | 21 | West Bridgewater | 1438.8 | 94 |
 | 22 | Millis | 1436.8 | 96 |
 | 23 | Hamilton-Wenham | 1422.3 | 103 |

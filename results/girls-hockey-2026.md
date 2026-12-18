@@ -1,6 +1,6 @@
 # Girls Hockey - 2026 Season
 
-Generated: 2026-12-17 13:39
+Generated: 2026-12-18 13:13
 
 ## Upcoming Games
 
@@ -117,79 +117,73 @@ Generated: 2026-12-17 13:39
 | 2026-12-16 | Shawsheen/Bedford/Lowell | 6 | Cambridge | 1 | +2.1 | +5.0 |
 | 2026-12-16 | Framingham | 5 | Newton North | 3 | +2.4 | +2.0 |
 | 2026-12-16 | Franklin | 1 | Stoughton | 3 | -1.3 | -2.0 |
-| 2026-12-16 | Melrose | 3 | Reading | 8 | -2.2 | -5.0 |
+| 2026-12-16 | Bishop Stang | 4 | Nauset | 1 | +2.9 | +3.0 |
 | 2026-12-16 | Norwood | 2 | Ashland | 2 | -2.3 | 0.0 |
 | 2026-12-16 | Waltham | 1 | Westford | 5 | +1.7 | -4.0 |
 | 2026-12-16 | Bishop Feehan | 1 | Mansfield/OA/Foxboro | 0 | +3.7 | +1.0 |
 | 2026-12-16 | Concord-Carlisle | 0 | Wayland/Weston | 3 | -2.3 | -3.0 |
 | 2026-12-16 | HPNA | 2 | Billerica/Chelmsford | 3 | +0.3 | -1.0 |
 | 2026-12-16 | Martha’s Vineyard | 3 | Falmouth | 2 | +0.3 | +1.0 |
-| 2026-12-16 | Bishop Stang | 4 | Nauset | 1 | +2.9 | +3.0 |
 | 2026-12-16 | Stoneham | 0 | Winchester | 2 | -5.2 | -2.0 |
-| 2026-12-16 | Hingham | 2 | Pembroke | 1 | +0.1 | +1.0 |
+| 2026-12-16 | Melrose | 3 | Reading | 8 | -2.2 | -5.0 |
 | 2026-12-16 | Newburyport | 1 | Andover | 3 | -1.2 | -2.0 |
-| 2026-12-16 | Arlington Catholic | 2 | Ursuline | 1 | +1.7 | +1.0 |
+| 2026-12-16 | Hingham | 2 | Pembroke | 1 | +0.1 | +1.0 |
 | 2026-12-16 | Needham | 4 | Walpole | 3 | -1.0 | +1.0 |
 | 2026-12-16 | Malden Catholic | 2 | Belmont | 0 | +0.2 | +2.0 |
 | 2026-12-16 | Bishop Fenwick | 7 | Marblehead | 3 | +2.9 | +4.0 |
 | 2026-12-16 | Silver Lake | 7 | Plymouth | 1 | +3.3 | +6.0 |
-| 2026-12-16 | Braintree | 2 | Milton | 1 | -3.0 | +1.0 |
-| 2026-12-16 | St. Mary’s | 5 | Beverly/Danvers | 2 | +2.5 | +3.0 |
 | 2026-12-16 | Medfield | 5 | Dedham | 1 | +1.8 | +4.0 |
+| 2026-12-16 | St. Mary’s | 5 | Beverly/Danvers | 2 | +2.5 | +3.0 |
 | 2026-12-16 | Brookline | 0 | Natick | 2 | +0.5 | -2.0 |
 | 2026-12-16 | Oakmont | 0 | Shrewsbury | 3 | -1.2 | -3.0 |
 | 2026-12-16 | Wellesley/L-S | 0 | Algonquin | 2 | -4.3 | -2.0 |
 | 2026-12-16 | Winthrop | 1 | Medford | 3 | +1.4 | -2.0 |
 | 2026-12-16 | Grafton | 2 | Longmeadow | 2 | +2.3 | 0.0 |
 | 2026-12-16 | Gloucester | 2 | Arlington | 3 | -0.7 | -1.0 |
+| 2026-12-16 | Braintree | 2 | Milton | 1 | -3.0 | +1.0 |
+| 2026-12-16 | Arlington Catholic | 2 | Ursuline | 1 | +1.7 | +1.0 |
 | 2026-12-15 | Wakefield/Wilmington | 0 | Woburn | 2 | -1.2 | -2.0 |
 | 2026-12-14 | Burlington | 2 | Lexington | 2 | -1.5 | 0.0 |
 | 2026-12-13 | Bishop Stang | 5 | Hanover | 1 | +1.7 | +4.0 |
 | 2026-12-13 | Nauset | 1 | Pope Francis | 2 | -0.1 | -1.0 |
 | 2026-12-13 | Sandwich | 2 | Pembroke | 1 | -2.6 | +1.0 |
-| 2026-12-12 | Pomfret | 3 | Austin Prep | 0 | +0.6 | +3.0 |
-| 2026-12-12 | Nobles | 1 | Choate | 0 | +2.9 | +1.0 |
+| 2026-12-12 | Woburn | 7 | Shawsheen/Bedford/Lowell | 2 | +2.7 | +5.0 |
+| 2026-12-12 | Masconomet | 0 | Grafton | 3 | -1.6 | -3.0 |
+| 2026-12-12 | Notre Dame (Hingham) | 5 | Darien (Conn.) | 3 | +4.3 | +2.0 |
+| 2026-12-12 | HPNA | 1 | Reading | 2 | -0.9 | -1.0 |
 | 2026-12-12 | Cambridge | 3 | Latin Academy/Fontbonne | 0 | +0.9 | +3.0 |
-| 2026-12-12 | Methuen/Tewksbury | 3 | Westford | 1 | +4.4 | +2.0 |
-| 2026-12-12 | Arlington Catholic | 2 | Lexington | 3 | +2.0 | -1.0 |
 | 2026-12-12 | Burlington | 2 | Waltham | 2 | -4.1 | 0.0 |
 | 2026-12-12 | Medford | 2 | Wayland/Weston | 3 | +0.7 | -1.0 |
 | 2026-12-12 | Malden Catholic | 4 | Winchester | 1 | -1.3 | +3.0 |
-| 2026-12-12 | Brookline | 4 | Braintree | 2 | +0.8 | +2.0 |
+| 2026-12-12 | Pembroke | 6 | Hanover | 0 | +1.4 | +6.0 |
 | 2026-12-12 | Boston Latin | 3 | NSA | 4 | -2.1 | -1.0 |
+| 2026-12-12 | Methuen/Tewksbury | 3 | Westford | 1 | +4.4 | +2.0 |
 | 2026-12-12 | Winthrop | 2 | Arlington | 6 | +1.9 | -4.0 |
-| 2026-12-12 | Masconomet | 0 | Grafton | 3 | -1.6 | -3.0 |
 | 2026-12-12 | Martha’s Vineyard | 2 | Marshfield | 5 | +0.8 | -3.0 |
 | 2026-12-12 | Newton North | 3 | Walpole | 2 | -1.1 | +1.0 |
 | 2026-12-12 | Newburyport | 1 | Peabody | 7 | +1.0 | -6.0 |
 | 2026-12-12 | Plymouth | 3 | Whitman-Hanson/Silver Lake | 6 | +0.7 | -3.0 |
-| 2026-12-12 | Bishop Feehan | 0 | King Philip | 4 | +0.2 | -4.0 |
-| 2026-12-12 | Woburn | 7 | Shawsheen/Bedford/Lowell | 2 | +2.7 | +5.0 |
-| 2026-12-12 | HPNA | 1 | Reading | 2 | -0.9 | -1.0 |
-| 2026-12-12 | Notre Dame (Hingham) | 5 | Darien (Conn.) | 3 | +4.3 | +2.0 |
-| 2026-12-12 | Acton-Boxboro | 1 | Auburn | 5 | -0.2 | -4.0 |
-| 2026-12-12 | Pembroke | 6 | Hanover | 0 | +1.4 | +6.0 |
+| 2026-12-12 | Brookline | 4 | Braintree | 2 | +0.8 | +2.0 |
+| 2026-12-12 | Falmouth | 0 | Belmont | 2 | +0.3 | -2.0 |
+| 2026-12-12 | Oakmont | 2 | Algonquin | 2 | -3.0 | 0.0 |
+| 2026-12-12 | Sandwich | 3 | Bishop Stang | 2 | -3.2 | +1.0 |
+| 2026-12-12 | Pomfret | 3 | Austin Prep | 0 | +0.6 | +3.0 |
+| 2026-12-12 | Nobles | 1 | Choate | 0 | +2.9 | +1.0 |
+| 2026-12-12 | Arlington Catholic | 2 | Lexington | 3 | +2.0 | -1.0 |
 | 2026-12-12 | East/West Bridgewater | 1 | Ursuline | 3 | -1.7 | -2.0 |
 | 2026-12-12 | Wellesley/L-S | 6 | Concord-Carlisle | 2 | +2.6 | +4.0 |
 | 2026-12-12 | Billerica/Chelmsford | 3 | Longmeadow | 0 | +3.1 | +3.0 |
-| 2026-12-12 | Sandwich | 3 | Bishop Stang | 2 | -3.2 | +1.0 |
 | 2026-12-12 | Canton | 5 | Franklin | 0 | +4.7 | +5.0 |
+| 2026-12-12 | Natick | 4 | Needham | 3 | +3.0 | +1.0 |
 | 2026-12-12 | Ashland/Medway | 0 | Medfield | 1 | -4.6 | -1.0 |
+| 2026-12-12 | Acton-Boxboro | 1 | Auburn | 5 | -0.2 | -4.0 |
 | 2026-12-12 | Dedham | 4 | Hopkinton | 1 | +0.7 | +3.0 |
 | 2026-12-12 | Milton | 1 | Framingham | 2 | +3.7 | -1.0 |
 | 2026-12-12 | Stoughton | 7 | Mansfield/OA/Foxboro | 7 | -0.6 | 0.0 |
 | 2026-12-12 | Barnstable | 2 | Pope Francis | 6 | -2.9 | -4.0 |
-| 2026-12-12 | Natick | 4 | Needham | 3 | +3.0 | +1.0 |
-| 2026-12-12 | Oakmont | 2 | Algonquin | 2 | -3.0 | 0.0 |
-| 2026-12-12 | Falmouth | 0 | Belmont | 2 | +0.3 | -2.0 |
-| 2026-12-11 | Beverly/Danvers | 2 | Gloucester | 1 | +2.0 | +1.0 |
+| 2026-12-12 | Bishop Feehan | 0 | King Philip | 4 | +0.2 | -4.0 |
 | 2026-12-11 | Duxbury | 3 | Darien (Conn.) | 0 | +3.0 | +3.0 |
-| 2026-12-10 | Nauset | 2 | La Salle (R.I.) | 0 | +1.2 | +2.0 |
-| 2026-12-10 | Norwood | 0 | Westwood | 6 | -5.8 | -6.0 |
-| 2026-12-10 | Concord-Carlisle | 0 | Lexington | 7 | -2.2 | -7.0 |
-| 2026-12-10 | Marblehead | 1 | Auburn | 6 | -4.1 | -5.0 |
-| 2026-12-10 | Framingham | 5 | Arlington | 4 | +1.3 | +1.0 |
-| 2026-12-10 | Quincy/North Quincy | 0 | Duxbury | 7 | -4.1 | -7.0 |
+| 2026-12-11 | Beverly/Danvers | 2 | Gloucester | 1 | +2.0 | +1.0 |
 
 ## Current Elo Ratings
 
@@ -265,17 +259,17 @@ Generated: 2026-12-17 13:39
 | 68 | Taft | 1514.2 |
 | 69 | Deerfield | 1508.0 |
 | 70 | Falmouth | 1503.4 |
-| 71 | Suffield (Conn.) | 1501.7 |
+| 71 | Northfield Mt. Hermon | 1501.7 |
 | 72 | Proctor | 1501.7 |
-| 73 | Chariho (R.I.) | 1501.7 |
-| 74 | Millbrook (N.Y.) | 1501.7 |
-| 75 | Canton (Conn.) | 1501.7 |
-| 76 | Ashland | 1501.7 |
-| 77 | Barrington (R.I.) | 1501.7 |
-| 78 | Plymouth North | 1501.7 |
-| 79 | Northfield Mt. Hermon | 1501.7 |
-| 80 | Bellows Free Academy (Vt.) | 1501.7 |
-| 81 | Vermont Academy | 1501.7 |
+| 73 | Plymouth North | 1501.7 |
+| 74 | Chariho (R.I.) | 1501.7 |
+| 75 | Barrington (R.I.) | 1501.7 |
+| 76 | Bellows Free Academy (Vt.) | 1501.7 |
+| 77 | Canton (Conn.) | 1501.7 |
+| 78 | Millbrook (N.Y.) | 1501.7 |
+| 79 | Suffield (Conn.) | 1501.7 |
+| 80 | Vermont Academy | 1501.7 |
+| 81 | Ashland | 1501.7 |
 | 82 | Mount St. Charles (R.I.) | 1498.2 |
 | 83 | Dedham | 1487.9 |
 | 84 | Darien (Conn.) | 1485.5 |
@@ -386,7 +380,7 @@ Generated: 2026-12-17 13:39
 | 25 | Braintree | 1562.8 | 55 |
 | 26 | Acton-Boxboro | 1546.3 | 60 |
 | 27 | Arlington | 1536.6 | 62 |
-| 28 | Ashland | 1501.7 | 76 |
+| 28 | Ashland | 1501.7 | 81 |
 | 29 | Shawsheen/Bedford/Lowell | 1484.6 | 85 |
 | 30 | Lexington | 1478.2 | 87 |
 | 31 | Weymouth | 1463.6 | 93 |
@@ -484,16 +478,16 @@ Non-MIAA opponents and teams without a known division.
 | Silver Lake | 1515.5 | 67 | unknown |
 | Taft | 1514.2 | 68 | non-member |
 | Deerfield | 1508.0 | 69 | non-member |
-| Suffield (Conn.) | 1501.7 | 71 | unknown |
+| Northfield Mt. Hermon | 1501.7 | 71 | non-member |
 | Proctor | 1501.7 | 72 | non-member |
-| Chariho (R.I.) | 1501.7 | 73 | unknown |
-| Millbrook (N.Y.) | 1501.7 | 74 | non-member |
-| Canton (Conn.) | 1501.7 | 75 | unknown |
-| Barrington (R.I.) | 1501.7 | 77 | non-member |
-| Plymouth North | 1501.7 | 78 | unknown |
-| Northfield Mt. Hermon | 1501.7 | 79 | non-member |
-| Bellows Free Academy (Vt.) | 1501.7 | 80 | unknown |
-| Vermont Academy | 1501.7 | 81 | non-member |
+| Plymouth North | 1501.7 | 73 | unknown |
+| Chariho (R.I.) | 1501.7 | 74 | unknown |
+| Barrington (R.I.) | 1501.7 | 75 | non-member |
+| Bellows Free Academy (Vt.) | 1501.7 | 76 | unknown |
+| Canton (Conn.) | 1501.7 | 77 | unknown |
+| Millbrook (N.Y.) | 1501.7 | 78 | non-member |
+| Suffield (Conn.) | 1501.7 | 79 | unknown |
+| Vermont Academy | 1501.7 | 80 | non-member |
 | Mount St. Charles (R.I.) | 1498.2 | 82 | non-member |
 | Darien (Conn.) | 1485.5 | 84 | non-member |
 | Glens Falls (N.Y.) | 1474.2 | 89 | non-member |

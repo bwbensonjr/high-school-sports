@@ -1,6 +1,6 @@
 # Coed Swimming - 2026 Season
 
-Generated: 2026-12-17 13:39
+Generated: 2026-12-18 13:13
 
 ## Upcoming Games
 
@@ -12,9 +12,6 @@ Generated: 2026-12-17 13:39
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
 | 2026-12-14 | O’Bryant | 95 | Brockton | 68 | +7.7 | +27.0 |
-| 2026-12-10 | O’Bryant | 84 | Somerville | 85 | +4.6 | -1.0 |
-| 2026-12-10 | East Boston | 51 | Revere | 32 | +2.6 | +19.0 |
-| 2026-12-10 | Algonquin | 98 | Worcester | 57 | +2.0 | +41.0 |
 
 ## Current Elo Ratings
 

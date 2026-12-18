@@ -46,37 +46,37 @@ Brookline,1521.2371885532084,4059,44,S 1,assigned,13
 Haverhill,1513.8806943270163,4167,45,N 1,assigned,8
 Bedford,1509.4368733177153,4031,46,N 2,assigned,5
 Mansfield,1509.3849445894102,4230,47,S 1,assigned,14
-Cambridge,1500.0,4067,48,N 1,assigned,9
-East Longmeadow,1500.0,4127,49,CW 2,assigned,5
-Palmer,1500.0,4304,50,CW 2,assigned,6
-Amherst-Pelham,1500.0,4008,51,CW 1,assigned,5
-North Reading/Wilmington,1500.0,4432,52,,unknown,
-Whitman-Hanson,1500.0,4427,53,,unknown,
-Worcester,1500.0,4116,54,CW 1,assigned,6
-Canton (Conn.),1500.0,4941,55,,unknown,
-Agawam,1500.0,4004,56,CW 1,assigned,7
-Dover-Sherborn,1500.0,4118,57,S 2,assigned,11
-Westfield/Westfield Tech,1500.0,4419,58,CW 1,assigned,8
-Ipswich,1500.0,4190,59,N 2,assigned,6
-Northampton/Smith Voc.,1500.0,4291,60,CW 1,assigned,9
-Arlington/Watertown,1500.0,4013,61,N 1,assigned,10
-Longmeadow,1500.0,4214,62,CW 1,assigned,10
-Chicopee Comp,1500.0,4089,63,CW 1,assigned,11
-Milford,1500.0,4249,64,S 1,assigned,15
-Grafton,1500.0,4153,65,CW 1,assigned,12
-Weston (Conn),1500.0,4944,66,,unknown,
-Minnechaug,1500.0,4254,67,CW 1,assigned,13
-Burlington,1500.0,4065,68,N 2,assigned,7
-Deerfield,1500.0,4110,69,,non-member,
-King Philip,1500.0,4197,70,S 1,assigned,16
-West Springfield,1500.0,4417,71,CW 1,assigned,14
-Framingham,1500.0,4143,72,S 1,assigned,17
-Reading,1500.0,4328,73,N 2,assigned,8
-Bromfield,1500.0,4505,74,CW 2,assigned,7
-North Quincy/Quincy,1500.0,4287,75,S 1,assigned,18
-Newton North,1500.0,4279,76,S 1,assigned,19
+Amherst-Pelham,1500.0,4008,48,CW 1,assigned,5
+Bromfield,1500.0,4505,49,CW 2,assigned,5
+Agawam,1500.0,4004,50,CW 1,assigned,6
+Cambridge,1500.0,4067,51,N 1,assigned,9
+Grafton,1500.0,4153,52,CW 1,assigned,7
+Westfield/Westfield Tech,1500.0,4419,53,CW 1,assigned,8
+Milford,1500.0,4249,54,S 1,assigned,15
+King Philip,1500.0,4197,55,S 1,assigned,16
+Reading,1500.0,4328,56,N 2,assigned,6
+Whitman-Hanson,1500.0,4427,57,,unknown,
+Palmer,1500.0,4304,58,CW 2,assigned,6
+Ipswich,1500.0,4190,59,N 2,assigned,7
+Arlington/Watertown,1500.0,4013,60,N 1,assigned,10
+Burlington,1500.0,4065,61,N 2,assigned,8
+Chicopee Comp,1500.0,4089,62,CW 1,assigned,9
+Minnechaug,1500.0,4254,63,CW 1,assigned,10
+Deerfield,1500.0,4110,64,,non-member,
+Newton North,1500.0,4279,65,S 1,assigned,17
+North Quincy/Quincy,1500.0,4287,66,S 1,assigned,18
+North Reading/Wilmington,1500.0,4432,67,,unknown,
+Longmeadow,1500.0,4214,68,CW 1,assigned,11
+Worcester,1500.0,4116,69,CW 1,assigned,12
+Northampton/Smith Voc.,1500.0,4291,70,CW 1,assigned,13
+Canton (Conn.),1500.0,4941,71,,unknown,
+East Longmeadow,1500.0,4127,72,CW 2,assigned,7
+West Springfield,1500.0,4417,73,CW 1,assigned,14
+Dover-Sherborn,1500.0,4118,74,S 2,assigned,11
+Framingham,1500.0,4143,75,S 1,assigned,19
+Belchertown,1500.0,4032,76,CW 2,assigned,8
 Lynnfield,1500.0,4223,77,N 2,assigned,9
-Belchertown,1500.0,4032,78,CW 2,assigned,8
+Weston (Conn),1500.0,4944,78,,unknown,
 Wellesley,1499.7222381558875,4413,79,S 1,assigned,20
 Hingham/Cohasset,1498.9702198614755,4171,80,S 1,assigned,21
 Dedham,1497.1876890951646,4108,81,S 2,assigned,12
