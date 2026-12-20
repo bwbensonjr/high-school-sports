@@ -1,20 +1,16 @@
 # Fall Girls Swimming - 2026 Season
 
-Generated: 2026-12-19 12:40
+Generated: 2026-12-20 12:46
 
 ## Upcoming Games
 
 | Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
 |------|------|-----------|-----------|------------|------------------|
-| 2026-12-19 | 12:00 P.M. | Nashoba | Worcester | 57.9% | +5.5 |
-| 2026-12-19 | 3:00 P.M. | Westford | Bedford | 63.5% | +9.6 |
-| 2026-12-19 | 4:30 P.M. | Nauset | Nantucket | 8.4% | -41.5 |
-| 2026-12-19 | 5:30 P.M. | Lynnfield | Wilmington | 57.1% | +5.0 |
 | 2026-12-20 | 12:00 P.M. | Bromfield | Grafton | 48.5% | -1.1 |
-| 2026-12-21 | 7:30 P.M. | Ipswich | Triton | 56.7% | +4.7 |
 | 2026-12-21 | 7:00 P.M. | Hopkinton | Dedham | 48.5% | -1.1 |
-| 2026-12-21 | 4:30 P.M. | Weston (Conn) | Wayland | 52.2% | +1.5 |
 | 2026-12-21 | 5:30 P.M. | Northampton/Smith Voc. | Springfield Central | 44.2% | -4.0 |
+| 2026-12-21 | 4:30 P.M. | Weston (Conn) | Wayland | 52.2% | +1.5 |
+| 2026-12-21 | 7:30 P.M. | Ipswich | Triton | 56.7% | +4.7 |
 | 2026-12-21 | 4:00 P.M. | Brockton | Old Rochester | 73.0% | +17.3 |
 | 2026-12-21 | 4:00 P.M. | West Springfield | Ludlow | 68.4% | +13.4 |
 | 2026-12-21 | 4:00 P.M. | Chicopee | Turners Falls | 52.0% | +1.4 |
@@ -27,9 +23,9 @@ Generated: 2026-12-19 12:40
 | 2026-12-22 | 6:45 P.M. | Franklin | Attleboro | 64.5% | +10.3 |
 | 2026-12-22 | 5:30 P.M. | Belchertown | Westfield/Westfield Tech | 57.1% | +5.0 |
 | 2026-12-22 | 5:00 P.M. | Minnechaug | Amherst-Pelham | 60.9% | +7.7 |
-| 2026-12-22 | 4:00 P.M. | Chicopee Comp | Palmer | 65.4% | +11.1 |
 | 2026-12-22 | 4:00 P.M. | Bedford | Newton South | 62.8% | +9.1 |
 | 2026-12-22 | 4:00 P.M. | Nashoba | Tantasqua | 58.4% | +5.9 |
+| 2026-12-22 | 4:00 P.M. | Chicopee Comp | Palmer | 65.4% | +11.1 |
 | 2026-12-22 | 4:00 P.M. | Longmeadow | Agawam | 70.6% | +15.3 |
 | 2026-12-22 | 4:00 P.M. | Durfee | Taunton | 24.8% | -19.3 |
 | 2026-12-22 | 3:30 P.M. | Worcester | Wachusett | 70.9% | +15.5 |
@@ -76,14 +72,13 @@ Generated: 2026-12-19 12:40
 | 2026-12-15 | New Bedford | 90 | Apponequet | 72 | +5.6 | +18.0 |
 | 2026-12-15 | Seekonk | 98 | Old Rochester | 50 | +44.5 | +48.0 |
 | 2026-12-14 | Durfee | 63 | Foxborough | 94 | -2.9 | -31.0 |
-| 2026-12-14 | Turners Falls | 62 | Hampden Charter East | 15 | +5.0 | +47.0 |
 | 2026-12-14 | Springfield Central | 97 | Ludlow | 56 | +5.0 | +41.0 |
 | 2026-12-14 | Nashoba | 86 | Algonquin | 94 | +14.8 | -8.0 |
-| 2026-12-14 | Monson | 85 | Chicopee | 47 | +5.0 | +38.0 |
+| 2026-12-14 | Turners Falls | 62 | Hampden Charter East | 15 | +5.0 | +47.0 |
 | 2026-12-14 | Easthampton/Hampshire | 134 | Renaissance | 4 | +5.0 | +130.0 |
 | 2026-12-14 | Amherst-Pelham | 71 | Longmeadow | 104 | +5.0 | -33.0 |
 | 2026-12-14 | Foxborough | 94 | Durfee | 63 | +22.4 | +31.0 |
-| 2026-12-12 | Westford | 97 | Lincoln-Sudbury | 86 | +4.9 | +11.0 |
+| 2026-12-14 | Monson | 85 | Chicopee | 47 | +5.0 | +38.0 |
 
 ## Current Elo Ratings
 
@@ -144,26 +139,26 @@ Generated: 2026-12-19 12:40
 | 53 | Nashoba | 1507.0 |
 | 54 | Triton | 1504.8 |
 | 55 | Acton-Boxborough | 1504.6 |
-| 56 | Deerfield | 1501.7 |
-| 57 | North Reading/Wilmington | 1501.7 |
-| 58 | Canton (Conn.) | 1501.7 |
-| 59 | Weston (Conn) | 1501.7 |
-| 60 | Palmer | 1501.7 |
-| 61 | Belchertown | 1501.7 |
-| 62 | Brockton | 1501.7 |
-| 63 | Dover-Sherborn | 1501.7 |
-| 64 | Duggan Academy | 1501.7 |
-| 65 | Lynnfield | 1501.7 |
-| 66 | Worcester | 1501.7 |
-| 67 | King Philip | 1501.7 |
-| 68 | Northampton/Smith Voc. | 1501.7 |
-| 69 | Ashland | 1501.7 |
-| 70 | Westfield/Westfield Tech | 1501.7 |
-| 71 | East Longmeadow | 1501.7 |
-| 72 | Wilmington | 1501.7 |
-| 73 | Bromfield | 1501.7 |
-| 74 | Ipswich | 1501.7 |
-| 75 | Minnechaug | 1501.7 |
+| 56 | Duggan Academy | 1501.7 |
+| 57 | Deerfield | 1501.7 |
+| 58 | Brockton | 1501.7 |
+| 59 | Ashland | 1501.7 |
+| 60 | Westfield/Westfield Tech | 1501.7 |
+| 61 | Northampton/Smith Voc. | 1501.7 |
+| 62 | Wilmington | 1501.7 |
+| 63 | King Philip | 1501.7 |
+| 64 | Canton (Conn.) | 1501.7 |
+| 65 | Ipswich | 1501.7 |
+| 66 | Palmer | 1501.7 |
+| 67 | Dover-Sherborn | 1501.7 |
+| 68 | North Reading/Wilmington | 1501.7 |
+| 69 | Minnechaug | 1501.7 |
+| 70 | East Longmeadow | 1501.7 |
+| 71 | Bromfield | 1501.7 |
+| 72 | Weston (Conn) | 1501.7 |
+| 73 | Worcester | 1501.7 |
+| 74 | Belchertown | 1501.7 |
+| 75 | Lynnfield | 1501.7 |
 | 76 | Needham | 1501.5 |
 | 77 | Tantasqua | 1498.2 |
 | 78 | Attleboro | 1498.0 |
@@ -326,26 +321,26 @@ Non-MIAA opponents and teams without a known division.
 | Mansfield | 1509.9 | 52 | unknown |
 | Nashoba | 1507.0 | 53 | unknown |
 | Triton | 1504.8 | 54 | unknown |
-| Deerfield | 1501.7 | 56 | non-member |
-| North Reading/Wilmington | 1501.7 | 57 | unknown |
-| Canton (Conn.) | 1501.7 | 58 | unknown |
-| Weston (Conn) | 1501.7 | 59 | unknown |
-| Palmer | 1501.7 | 60 | unknown |
-| Belchertown | 1501.7 | 61 | unknown |
-| Brockton | 1501.7 | 62 | unknown |
-| Dover-Sherborn | 1501.7 | 63 | unknown |
-| Duggan Academy | 1501.7 | 64 | unknown |
-| Lynnfield | 1501.7 | 65 | unknown |
-| Worcester | 1501.7 | 66 | unknown |
-| King Philip | 1501.7 | 67 | unknown |
-| Northampton/Smith Voc. | 1501.7 | 68 | unknown |
-| Ashland | 1501.7 | 69 | unknown |
-| Westfield/Westfield Tech | 1501.7 | 70 | unknown |
-| East Longmeadow | 1501.7 | 71 | unknown |
-| Wilmington | 1501.7 | 72 | unknown |
-| Bromfield | 1501.7 | 73 | unknown |
-| Ipswich | 1501.7 | 74 | unknown |
-| Minnechaug | 1501.7 | 75 | unknown |
+| Duggan Academy | 1501.7 | 56 | unknown |
+| Deerfield | 1501.7 | 57 | non-member |
+| Brockton | 1501.7 | 58 | unknown |
+| Ashland | 1501.7 | 59 | unknown |
+| Westfield/Westfield Tech | 1501.7 | 60 | unknown |
+| Northampton/Smith Voc. | 1501.7 | 61 | unknown |
+| Wilmington | 1501.7 | 62 | unknown |
+| King Philip | 1501.7 | 63 | unknown |
+| Canton (Conn.) | 1501.7 | 64 | unknown |
+| Ipswich | 1501.7 | 65 | unknown |
+| Palmer | 1501.7 | 66 | unknown |
+| Dover-Sherborn | 1501.7 | 67 | unknown |
+| North Reading/Wilmington | 1501.7 | 68 | unknown |
+| Minnechaug | 1501.7 | 69 | unknown |
+| East Longmeadow | 1501.7 | 70 | unknown |
+| Bromfield | 1501.7 | 71 | unknown |
+| Weston (Conn) | 1501.7 | 72 | unknown |
+| Worcester | 1501.7 | 73 | unknown |
+| Belchertown | 1501.7 | 74 | unknown |
+| Lynnfield | 1501.7 | 75 | unknown |
 | Tantasqua | 1498.2 | 77 | unknown |
 | Attleboro | 1498.0 | 78 | unknown |
 | Martha’s Vineyard | 1497.9 | 79 | unknown |

@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-19 12:40
+Generated: 2026-12-20 12:46
 
 ## Upcoming Games
 
@@ -24,27 +24,24 @@ Generated: 2026-12-19 12:40
 | 2026-12-17 | Weymouth | 45 | Milton | 55 | -8.9 | -10.0 |
 | 2026-12-17 | Natick | 23 | Wellesley | 77 | -8.4 | -54.0 |
 | 2026-12-17 | Walpole | 40 | Needham | 60 | -0.0 | -20.0 |
-| 2026-12-16 | Hopkinton | 61 | Westwood | 34 | +3.3 | +27.0 |
-| 2026-12-16 | Wellesley | 82 | Framingham | 17 | +14.1 | +65.0 |
 | 2026-12-16 | Newton North | 79 | Walpole | 20 | +17.4 | +59.0 |
+| 2026-12-16 | Wellesley | 82 | Framingham | 17 | +14.1 | +65.0 |
+| 2026-12-16 | Hopkinton | 61 | Westwood | 34 | +3.3 | +27.0 |
 | 2026-12-16 | Malden | 10 | Somerville | 81 | -0.9 | -71.0 |
-| 2026-12-16 | East Boston | 39 | Brighton | 44 | -3.3 | -5.0 |
+| 2026-12-16 | Everett | 14 | Somerville | 81 | +2.0 | -67.0 |
 | 2026-12-16 | Charlestown | 2 | Green Academy | 52 | +0.9 | -50.0 |
 | 2026-12-16 | Madison Park | 13 | New Mission | 22 | +4.2 | -9.0 |
 | 2026-12-16 | O’Bryant | 12 | Snowden/Quincy Upper | 29 | -2.9 | -17.0 |
 | 2026-12-16 | CASH | 1 | Boston International | 69 | -6.7 | -68.0 |
 | 2026-12-16 | TechBoston | 21 | Latin Academy | 67 | -5.3 | -46.0 |
 | 2026-12-16 | English High | 0 | Madison Park | 15 | +4.9 | -15.0 |
-| 2026-12-16 | Everett | 14 | Somerville | 81 | +2.0 | -67.0 |
+| 2026-12-16 | East Boston | 39 | Brighton | 44 | -3.3 | -5.0 |
 | 2026-12-16 | Tri-County | 22 | Bishop Feehan | 78 | -5.2 | -56.0 |
 | 2026-12-16 | Wareham | 15 | Diman | 83 | +0.4 | -68.0 |
 | 2026-12-15 | Whitman-Hanson | 16 | Hingham | 79 | +3.5 | -63.0 |
-| 2026-12-14 | Stoneham | 41 | Wilmington | 59 | +2.0 | -18.0 |
 | 2026-12-14 | Belmont | 41 | Arlington | 59 | +2.0 | -18.0 |
+| 2026-12-14 | Stoneham | 41 | Wilmington | 59 | +2.0 | -18.0 |
 | 2026-12-14 | Burlington | 49 | Melrose | 51 | +2.0 | -2.0 |
-| 2026-12-12 | Wakefield | 71 | Watertown | 12 | +2.0 | +59.0 |
-| 2026-12-12 | Winchester | 63 | Reading | 36 | +2.0 | +27.0 |
-| 2026-12-12 | Lexington | 70 | Woburn | 29 | +2.0 | +41.0 |
 
 ## Current Elo Ratings
 
@@ -85,8 +82,8 @@ Generated: 2026-12-19 12:40
 | 33 | Gloucester | 1556.8 |
 | 34 | Wakefield | 1554.3 |
 | 35 | Lowell | 1553.3 |
-| 36 | Wilmington | 1552.1 |
-| 37 | Arlington | 1552.1 |
+| 36 | Arlington | 1552.1 |
+| 37 | Wilmington | 1552.1 |
 | 38 | Norton | 1551.4 |
 | 39 | Lexington | 1549.7 |
 | 40 | Malden Catholic | 1547.6 |
@@ -106,9 +103,9 @@ Generated: 2026-12-19 12:40
 | 54 | Brookline | 1507.0 |
 | 55 | Holliston | 1505.9 |
 | 56 | Canton | 1503.5 |
-| 57 | Essex Tech | 1501.7 |
+| 57 | Winthrop | 1501.7 |
 | 58 | North Reading | 1501.7 |
-| 59 | Winthrop | 1501.7 |
+| 59 | Essex Tech | 1501.7 |
 | 60 | Hingham | 1501.5 |
 | 61 | Medfield | 1497.8 |
 | 62 | Nauset | 1495.0 |
@@ -134,8 +131,8 @@ Generated: 2026-12-19 12:40
 | 82 | Dighton-Rehoboth | 1454.9 |
 | 83 | Woburn | 1453.6 |
 | 84 | Stoughton | 1453.1 |
-| 85 | Stoneham | 1451.2 |
-| 86 | Belmont | 1451.2 |
+| 85 | Belmont | 1451.2 |
+| 86 | Stoneham | 1451.2 |
 | 87 | Watertown | 1449.0 |
 | 88 | Salem | 1446.5 |
 | 89 | English High | 1445.9 |
@@ -186,7 +183,7 @@ Generated: 2026-12-19 12:40
 | 2 | Braintree | 1701.3 | 4 |
 | 3 | Central Catholic | 1624.5 | 15 |
 | 4 | Lowell | 1553.3 | 35 |
-| 5 | Arlington | 1552.1 | 37 |
+| 5 | Arlington | 1552.1 | 36 |
 | 6 | Lexington | 1549.7 | 39 |
 | 7 | Andover | 1538.7 | 46 |
 | 8 | Franklin | 1522.7 | 50 |
@@ -215,11 +212,11 @@ Generated: 2026-12-19 12:40
 | 11 | Winchester | 1544.5 | 44 |
 | 12 | Marshfield | 1538.1 | 47 |
 | 13 | Billerica | 1516.8 | 52 |
-| 14 | Essex Tech | 1501.7 | 57 |
+| 14 | Essex Tech | 1501.7 | 59 |
 | 15 | Chelmsford | 1493.9 | 63 |
 | 16 | North Quincy/Quincy | 1474.1 | 72 |
 | 17 | Woburn | 1453.6 | 83 |
-| 18 | Belmont | 1451.2 | 86 |
+| 18 | Belmont | 1451.2 | 85 |
 | 19 | Malden | 1441.6 | 91 |
 | 20 | Beverly | 1434.2 | 97 |
 | 21 | Everett | 1429.3 | 98 |
@@ -302,17 +299,17 @@ Generated: 2026-12-19 12:40
 | 7 | Brighton | 1588.7 | 23 |
 | 8 | Manchester Essex | 1571.7 | 26 |
 | 9 | Green Academy | 1564.5 | 30 |
-| 10 | Wilmington | 1552.1 | 36 |
+| 10 | Wilmington | 1552.1 | 37 |
 | 11 | Triton | 1542.0 | 45 |
-| 12 | North Reading | 1501.7 | 58 |
-| 13 | Winthrop | 1501.7 | 59 |
+| 12 | Winthrop | 1501.7 | 57 |
+| 13 | North Reading | 1501.7 | 58 |
 | 14 | New Mission | 1473.4 | 73 |
 | 15 | Joseph Case | 1469.1 | 74 |
 | 16 | Fairhaven | 1466.0 | 75 |
 | 17 | Amesbury | 1462.5 | 77 |
 | 18 | Martha’s Vineyard | 1455.6 | 81 |
 | 19 | Dighton-Rehoboth | 1454.9 | 82 |
-| 20 | Stoneham | 1451.2 | 85 |
+| 20 | Stoneham | 1451.2 | 86 |
 | 21 | West Bridgewater | 1438.8 | 93 |
 | 22 | Hamilton-Wenham | 1422.3 | 101 |
 | 23 | East Boston | 1414.2 | 104 |

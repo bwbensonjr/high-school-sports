@@ -1,6 +1,6 @@
 # Girls Wrestling - 2026 Season
 
-Generated: 2026-12-19 12:40
+Generated: 2026-12-20 12:46
 
 ## Upcoming Games
 
@@ -20,10 +20,10 @@ Generated: 2026-12-19 12:40
 |------|------|------------|
 | 1 | Springfield Central | 1550.2 |
 | 2 | North Andover | 1509.2 |
-| 3 | Agawam | 1500.0 |
+| 3 | Lowell | 1500.0 |
 | 4 | Duggan Academy | 1500.0 |
-| 5 | Lowell | 1500.0 |
-| 6 | Natick | 1500.0 |
+| 5 | Natick | 1500.0 |
+| 6 | Agawam | 1500.0 |
 | 7 | Greater Lawrence | 1470.4 |
 | 8 | Framingham | 1470.2 |
 
