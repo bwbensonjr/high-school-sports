@@ -2,9 +2,9 @@ team,elo,team_id,overall_rank,division,division_status,division_rank
 Quincy/North Quincy,1743.7084757865985,4326,1,,unknown,
 Chelmsford,1697.2232787715227,4085,2,N 1,assigned,1
 Sharon,1688.0127811904401,4345,3,S 1,assigned,1
-Shrewsbury,1670.2051295397307,4348,4,CW 1,assigned,1
-Old Rochester,1668.797183001013,4301,5,S 2,assigned,1
-Martha’s Vineyard,1667.760647408838,4235,6,S 2,assigned,2
+Martha’s Vineyard,1681.8098877553368,4235,4,S 2,assigned,1
+Shrewsbury,1670.2051295397307,4348,5,CW 1,assigned,1
+Old Rochester,1668.797183001013,4301,6,S 2,assigned,2
 St. John’s Prep,1656.6004139342813,4369,7,N 1,assigned,2
 Westford,1655.3312582156882,4421,8,N 1,assigned,3
 Nantucket,1637.5326618220965,4265,9,S 2,assigned,3
@@ -31,93 +31,93 @@ Hopkinton,1545.4352400275031,4180,29,S 1,assigned,8
 Bishop Feehan,1544.8407901854825,4042,30,S 1,assigned,9
 Duxbury,1543.7261556904882,4123,31,S 2,assigned,9
 Belmont,1542.6009750167,4034,32,N 1,assigned,6
-Marblehead,1537.1589270797904,4231,33,N 2,assigned,1
-Wayland,1537.1589270797904,4411,34,N 2,assigned,2
-Weston,1532.9752620495583,4423,35,N 2,assigned,3
-North Quincy/Quincy,1532.9651656744898,4287,36,S 1,assigned,10
-Bridgewater-Raynham,1531.3734123007014,4053,37,S 1,assigned,11
-Tantasqua,1529.4187254464032,4387,38,CW 2,assigned,3
-Milford,1528.2835290432608,4249,39,S 1,assigned,12
-Natick,1528.0645487153758,4270,40,S 1,assigned,13
-Ashland,1523.766482917537,4015,41,S 2,assigned,10
-Andover,1522.1307036340072,4009,42,N 1,assigned,7
-Westborough,1515.6074767874104,4418,43,CW 1,assigned,6
-Haverhill,1513.8806943270163,4167,44,N 1,assigned,8
-Renaissance,1513.596902642175,4664,45,CW 1,assigned,7
-Mansfield,1509.3849445894102,4230,46,S 1,assigned,14
-Brookline,1507.3642091247598,4059,47,S 1,assigned,15
-Turners Falls,1500.591314130484,4396,48,CW 2,assigned,4
-Longmeadow,1500.0,4214,49,CW 1,assigned,8
-Ipswich,1500.0,4190,50,N 2,assigned,4
-East Longmeadow,1500.0,4127,51,CW 2,assigned,5
-Worcester,1500.0,4116,52,CW 1,assigned,9
-Dover-Sherborn,1500.0,4118,53,S 2,assigned,11
-King Philip,1500.0,4197,54,S 1,assigned,16
-Palmer,1500.0,4304,55,CW 2,assigned,6
-Minnechaug,1500.0,4254,56,CW 1,assigned,10
-North Reading/Wilmington,1500.0,4432,57,,unknown,
-Cambridge,1500.0,4067,58,N 1,assigned,9
-Deerfield,1500.0,4110,59,,non-member,
-Burlington,1500.0,4065,60,N 2,assigned,5
-Lynnfield,1500.0,4223,61,N 2,assigned,6
-Belchertown,1500.0,4032,62,CW 2,assigned,7
-Bromfield,1500.0,4505,63,CW 2,assigned,8
-Arlington/Watertown,1500.0,4013,64,N 1,assigned,10
-Northampton/Smith Voc.,1500.0,4291,65,CW 1,assigned,11
-Framingham,1500.0,4143,66,S 1,assigned,17
-Newton North,1500.0,4279,67,S 1,assigned,18
-Whitman-Hanson,1500.0,4427,68,,unknown,
-Weston (Conn),1500.0,4944,69,,unknown,
-Reading,1500.0,4328,70,N 2,assigned,7
-Westfield/Westfield Tech,1500.0,4419,71,CW 1,assigned,12
-Wellesley,1499.7222381558875,4413,72,S 1,assigned,19
-Hingham/Cohasset,1498.9702198614755,4171,73,S 1,assigned,20
-Dedham,1497.1876890951646,4108,74,S 2,assigned,12
-Lincoln-Sudbury,1494.9807670289351,4211,75,N 1,assigned,11
-North Attleborough,1493.9888244088174,4284,76,S 1,assigned,21
-Gardner,1489.3329130730156,4147,77,CW 1,assigned,13
-Springfield Central,1488.8334670002837,4360,78,,unknown,
-Acton-Boxborough,1488.3857310741037,4003,79,N 1,assigned,12
-Triton,1487.1377351882018,4395,80,N 2,assigned,8
-Bishop Stang,1484.2023277598119,4045,81,S 2,assigned,13
-Malden Catholic,1483.4501594099358,4228,82,N 1,assigned,13
-Bedford,1483.3740529387912,4031,83,N 2,assigned,9
-Amherst-Pelham,1481.1623343422134,4008,84,CW 1,assigned,14
-Hamilton-Wenham,1469.1724030504142,4163,85,,unknown,
-O’Bryant,1466.2831045598255,4298,86,S 2,assigned,14
-Apponequet/Old Colony,1465.5062627324407,4011,87,S 2,assigned,15
-Chicopee,1465.1850182675416,4088,88,CW 2,assigned,9
-Lexington,1464.320753771354,4209,89,N 1,assigned,14
-Swampscott,1462.8410729202096,4383,90,N 2,assigned,10
-Cardinal Spellman,1459.9386597910297,4075,91,S 1,assigned,22
-Ludlow,1457.6283703173592,4218,92,CW 2,assigned,10
-Scituate,1456.057039270362,4343,93,S 2,assigned,16
-Latin Academy,1455.2766524335702,4202,94,S 2,assigned,17
-Hampden Charter East,1449.9663438552266,4712,95,CW 2,assigned,11
-Melrose,1449.520851658404,4244,96,N 2,assigned,11
-Silver Lake/Whitman-Hanson,1443.1909146379678,4349,97,S 2,assigned,18
-Franklin,1439.734297730687,4144,98,S 1,assigned,23
-Holliston/Medway,1437.2319722796888,4174,99,S 2,assigned,19
-Waltham,1436.9743572850607,4405,100,N 1,assigned,15
-Grafton,1431.255567159457,4153,101,CW 1,assigned,15
+Grafton,1538.7611353131404,4153,33,CW 1,assigned,6
+Wayland,1537.1589270797904,4411,34,N 2,assigned,1
+Marblehead,1537.1589270797904,4231,35,N 2,assigned,2
+Weston,1532.9752620495583,4423,36,N 2,assigned,3
+North Quincy/Quincy,1532.9651656744898,4287,37,S 1,assigned,10
+Bridgewater-Raynham,1531.3734123007014,4053,38,S 1,assigned,11
+Tantasqua,1529.4187254464032,4387,39,CW 2,assigned,3
+Milford,1528.2835290432608,4249,40,S 1,assigned,12
+Natick,1528.0645487153758,4270,41,S 1,assigned,13
+Ashland,1523.766482917537,4015,42,S 2,assigned,10
+Andover,1522.1307036340072,4009,43,N 1,assigned,7
+Westborough,1515.6074767874104,4418,44,CW 1,assigned,7
+Haverhill,1513.8806943270163,4167,45,N 1,assigned,8
+Renaissance,1513.596902642175,4664,46,CW 1,assigned,8
+Mansfield,1509.3849445894102,4230,47,S 1,assigned,14
+Brookline,1507.3642091247598,4059,48,S 1,assigned,15
+Turners Falls,1500.591314130484,4396,49,CW 2,assigned,4
+King Philip,1500.0,4197,50,S 1,assigned,16
+Newton North,1500.0,4279,51,S 1,assigned,17
+Framingham,1500.0,4143,52,S 1,assigned,18
+Ipswich,1500.0,4190,53,N 2,assigned,4
+Westfield/Westfield Tech,1500.0,4419,54,CW 1,assigned,9
+Palmer,1500.0,4304,55,CW 2,assigned,5
+Belchertown,1500.0,4032,56,CW 2,assigned,6
+Whitman-Hanson,1500.0,4427,57,,unknown,
+Northampton/Smith Voc.,1500.0,4291,58,CW 1,assigned,10
+Burlington,1500.0,4065,59,N 2,assigned,5
+Worcester,1500.0,4116,60,CW 1,assigned,11
+Weston (Conn),1500.0,4944,61,,unknown,
+Deerfield,1500.0,4110,62,,non-member,
+Arlington/Watertown,1500.0,4013,63,N 1,assigned,9
+Dover-Sherborn,1500.0,4118,64,S 2,assigned,11
+Cambridge,1500.0,4067,65,N 1,assigned,10
+Longmeadow,1500.0,4214,66,CW 1,assigned,12
+North Reading/Wilmington,1500.0,4432,67,,unknown,
+East Longmeadow,1500.0,4127,68,CW 2,assigned,7
+Bromfield,1500.0,4505,69,CW 2,assigned,8
+Minnechaug,1500.0,4254,70,CW 1,assigned,13
+Lynnfield,1500.0,4223,71,N 2,assigned,6
+Reading,1500.0,4328,72,N 2,assigned,7
+Wellesley,1499.7222381558875,4413,73,S 1,assigned,19
+Hingham/Cohasset,1498.9702198614755,4171,74,S 1,assigned,20
+Dedham,1497.1876890951646,4108,75,S 2,assigned,12
+Lincoln-Sudbury,1494.9807670289351,4211,76,N 1,assigned,11
+North Attleborough,1493.9888244088174,4284,77,S 1,assigned,21
+Gardner,1489.3329130730156,4147,78,CW 1,assigned,14
+Springfield Central,1488.8334670002837,4360,79,,unknown,
+Acton-Boxborough,1488.3857310741037,4003,80,N 1,assigned,12
+Triton,1487.1377351882018,4395,81,N 2,assigned,8
+Bishop Stang,1484.2023277598119,4045,82,S 2,assigned,13
+Malden Catholic,1483.4501594099358,4228,83,N 1,assigned,13
+Bedford,1483.3740529387912,4031,84,N 2,assigned,9
+Amherst-Pelham,1481.1623343422134,4008,85,CW 1,assigned,15
+Hamilton-Wenham,1469.1724030504142,4163,86,,unknown,
+O’Bryant,1466.2831045598255,4298,87,S 2,assigned,14
+Apponequet/Old Colony,1465.5062627324407,4011,88,S 2,assigned,15
+Chicopee,1465.1850182675416,4088,89,CW 2,assigned,9
+Lexington,1464.320753771354,4209,90,N 1,assigned,14
+Swampscott,1462.8410729202096,4383,91,N 2,assigned,10
+Cardinal Spellman,1459.9386597910297,4075,92,S 1,assigned,22
+Ludlow,1457.6283703173592,4218,93,CW 2,assigned,10
+Scituate,1456.057039270362,4343,94,S 2,assigned,16
+Latin Academy,1455.2766524335702,4202,95,S 2,assigned,17
+Hampden Charter East,1449.9663438552266,4712,96,CW 2,assigned,11
+Melrose,1449.520851658404,4244,97,N 2,assigned,11
+Silver Lake/Whitman-Hanson,1443.1909146379678,4349,98,S 2,assigned,18
+Franklin,1439.734297730687,4144,99,S 1,assigned,23
+Holliston/Medway,1437.2319722796888,4174,100,S 2,assigned,19
+Waltham,1436.9743572850607,4405,101,N 1,assigned,15
 Newton South,1429.4429959048066,4280,102,N 1,assigned,16
-Wachusett,1419.2080151492928,4400,103,CW 1,assigned,16
-Brockton,1415.5676150210943,4058,104,S 1,assigned,24
-BC High,1414.9197720632797,4029,105,S 1,assigned,25
-Taunton,1410.9605614856087,4388,106,S 1,assigned,26
-Boston Latin,1404.1266497704614,4049,107,N 1,assigned,17
-Easthampton/Hampshire,1398.2635394225254,4130,108,CW 2,assigned,12
-Medfield/Norwood,1397.5920023894876,4241,109,S 2,assigned,20
-Plymouth North/South,1395.9161904857158,4315,110,S 1,assigned,27
-Attleboro,1395.682620385501,4018,111,S 1,assigned,28
-Nauset,1395.188630468867,4271,112,S 2,assigned,21
-Pembroke,1392.3183550291897,4308,113,S 2,assigned,22
-Marshfield/Hanover,1387.9572325149625,4234,114,S 1,assigned,29
-Norwell,1385.2147347033642,4296,115,S 2,assigned,23
-Medfield,1361.4510522175003,4241,116,S 2,assigned,24
-Barnstable,1357.6932277756275,4024,117,S 1,assigned,30
-St. John’s (Shrewsbury),1343.494692239272,4368,118,CW 1,assigned,17
-Stoughton,1316.2234652889676,4381,119,S 2,assigned,25
+Brockton,1415.5676150210943,4058,103,S 1,assigned,24
+BC High,1414.9197720632797,4029,104,S 1,assigned,25
+Taunton,1410.9605614856087,4388,105,S 1,assigned,26
+Boston Latin,1404.1266497704614,4049,106,N 1,assigned,17
+Easthampton/Hampshire,1398.2635394225254,4130,107,CW 2,assigned,12
+Medfield/Norwood,1397.5920023894876,4241,108,S 2,assigned,20
+Plymouth North/South,1395.9161904857158,4315,109,S 1,assigned,27
+Attleboro,1395.682620385501,4018,110,S 1,assigned,28
+Nauset,1395.188630468867,4271,111,S 2,assigned,21
+Pembroke,1392.3183550291897,4308,112,S 2,assigned,22
+Marshfield/Hanover,1387.9572325149625,4234,113,S 1,assigned,29
+Norwell,1385.2147347033642,4296,114,S 2,assigned,23
+Medfield,1361.4510522175003,4241,115,S 2,assigned,24
+Barnstable,1343.6439874291286,4024,116,S 1,assigned,30
+St. John’s (Shrewsbury),1343.494692239272,4368,117,CW 1,assigned,16
+Stoughton,1316.2234652889676,4381,118,S 2,assigned,25
+Wachusett,1311.7024469956095,4400,119,CW 1,assigned,17
 Durfee,1302.8018538631145,4122,120,S 1,assigned,31
 Nashoba,1299.8096615699951,4267,121,CW 1,assigned,18
 Central Catholic,1246.6124310515584,4081,122,N 1,assigned,18

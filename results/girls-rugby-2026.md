@@ -1,6 +1,6 @@
 # Girls Rugby - 2026 Season
 
-Generated: 2026-12-20 12:46
+Generated: 2026-12-21 15:59
 
 ## Upcoming Games
 

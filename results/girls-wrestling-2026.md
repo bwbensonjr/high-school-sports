@@ -1,6 +1,6 @@
 # Girls Wrestling - 2026 Season
 
-Generated: 2026-12-20 12:46
+Generated: 2026-12-21 15:59
 
 ## Upcoming Games
 
@@ -22,8 +22,8 @@ Generated: 2026-12-20 12:46
 | 2 | North Andover | 1509.2 |
 | 3 | Lowell | 1500.0 |
 | 4 | Duggan Academy | 1500.0 |
-| 5 | Natick | 1500.0 |
-| 6 | Agawam | 1500.0 |
+| 5 | Agawam | 1500.0 |
+| 6 | Natick | 1500.0 |
 | 7 | Greater Lawrence | 1470.4 |
 | 8 | Framingham | 1470.2 |
 
