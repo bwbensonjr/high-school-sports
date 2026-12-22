@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-21 15:59
+Generated: 2026-12-22 14:30
 
 ## Upcoming Games
 
@@ -11,6 +11,8 @@ Generated: 2026-12-21 15:59
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-21 | Bishop Feehan | 82 | Diman | 14 | +6.2 | +68.0 |
+| 2026-12-17 | Walpole | 40 | Needham | 60 | -0.0 | -20.0 |
 | 2026-12-17 | Danvers | 24 | Masconomet | 24 | -4.5 | -0.5 |
 | 2026-12-17 | Millis | 13 | Dedham | 75 | +1.6 | -62.0 |
 | 2026-12-17 | Norwood | 42 | Medfield | 53 | +3.3 | -11.0 |
@@ -23,9 +25,9 @@ Generated: 2026-12-21 15:59
 | 2026-12-17 | Framingham | 19 | Newton North | 77 | -15.8 | -58.0 |
 | 2026-12-17 | Weymouth | 45 | Milton | 55 | -8.9 | -10.0 |
 | 2026-12-17 | Natick | 23 | Wellesley | 77 | -8.4 | -54.0 |
-| 2026-12-17 | Walpole | 40 | Needham | 60 | -0.0 | -20.0 |
-| 2026-12-16 | Newton North | 79 | Walpole | 20 | +17.4 | +59.0 |
 | 2026-12-16 | Wellesley | 82 | Framingham | 17 | +14.1 | +65.0 |
+| 2026-12-16 | Wareham | 15 | Diman | 83 | +0.4 | -68.0 |
+| 2026-12-16 | Newton North | 79 | Walpole | 20 | +17.4 | +59.0 |
 | 2026-12-16 | Hopkinton | 61 | Westwood | 34 | +3.3 | +27.0 |
 | 2026-12-16 | Malden | 10 | Somerville | 81 | -0.9 | -71.0 |
 | 2026-12-16 | Everett | 14 | Somerville | 81 | +2.0 | -67.0 |
@@ -37,11 +39,7 @@ Generated: 2026-12-21 15:59
 | 2026-12-16 | English High | 0 | Madison Park | 15 | +4.9 | -15.0 |
 | 2026-12-16 | East Boston | 39 | Brighton | 44 | -3.3 | -5.0 |
 | 2026-12-16 | Tri-County | 22 | Bishop Feehan | 78 | -5.2 | -56.0 |
-| 2026-12-16 | Wareham | 15 | Diman | 83 | +0.4 | -68.0 |
 | 2026-12-15 | Whitman-Hanson | 16 | Hingham | 79 | +3.5 | -63.0 |
-| 2026-12-14 | Belmont | 41 | Arlington | 59 | +2.0 | -18.0 |
-| 2026-12-14 | Stoneham | 41 | Wilmington | 59 | +2.0 | -18.0 |
-| 2026-12-14 | Burlington | 49 | Melrose | 51 | +2.0 | -2.0 |
 
 ## Current Elo Ratings
 
@@ -49,13 +47,13 @@ Generated: 2026-12-21 15:59
 |------|------|------------|
 | 1 | St. Mary’s | 1787.3 |
 | 2 | Newton North | 1780.9 |
-| 3 | Peabody | 1701.6 |
-| 4 | Braintree | 1701.3 |
-| 5 | Cardinal Spellman | 1693.4 |
-| 6 | Boston International | 1684.9 |
-| 7 | Wellesley | 1684.4 |
-| 8 | Ipswich | 1677.1 |
-| 9 | Bishop Feehan | 1671.2 |
+| 3 | Bishop Feehan | 1708.2 |
+| 4 | Peabody | 1701.6 |
+| 5 | Braintree | 1701.3 |
+| 6 | Cardinal Spellman | 1693.4 |
+| 7 | Boston International | 1684.9 |
+| 8 | Wellesley | 1684.4 |
+| 9 | Ipswich | 1677.1 |
 | 10 | Latin Academy | 1644.2 |
 | 11 | Somerville | 1634.0 |
 | 12 | Seekonk | 1632.7 |
@@ -73,29 +71,29 @@ Generated: 2026-12-21 15:59
 | 24 | Plymouth North | 1576.2 |
 | 25 | Pembroke | 1574.0 |
 | 26 | Manchester Essex | 1571.7 |
-| 27 | Diman | 1567.1 |
-| 28 | Duxbury | 1566.9 |
-| 29 | Dover-Sherborn | 1566.5 |
-| 30 | Green Academy | 1564.5 |
-| 31 | Sharon | 1564.3 |
-| 32 | Newburyport | 1561.6 |
-| 33 | Gloucester | 1556.8 |
-| 34 | Wakefield | 1554.3 |
-| 35 | Lowell | 1553.3 |
-| 36 | Arlington | 1552.1 |
-| 37 | Wilmington | 1552.1 |
-| 38 | Norton | 1551.4 |
-| 39 | Lexington | 1549.7 |
-| 40 | Malden Catholic | 1547.6 |
-| 41 | North Quincy | 1547.4 |
-| 42 | Masconomet | 1545.1 |
-| 43 | Archbishop Williams | 1544.7 |
-| 44 | Winchester | 1544.5 |
-| 45 | Triton | 1542.0 |
-| 46 | Andover | 1538.7 |
-| 47 | Marshfield | 1538.1 |
-| 48 | Southeastern | 1533.2 |
-| 49 | Arlington Catholic | 1532.4 |
+| 27 | Duxbury | 1566.9 |
+| 28 | Dover-Sherborn | 1566.5 |
+| 29 | Green Academy | 1564.5 |
+| 30 | Sharon | 1564.3 |
+| 31 | Newburyport | 1561.6 |
+| 32 | Gloucester | 1556.8 |
+| 33 | Wakefield | 1554.3 |
+| 34 | Lowell | 1553.3 |
+| 35 | Arlington | 1552.1 |
+| 36 | Wilmington | 1552.1 |
+| 37 | Norton | 1551.4 |
+| 38 | Lexington | 1549.7 |
+| 39 | Malden Catholic | 1547.6 |
+| 40 | North Quincy | 1547.4 |
+| 41 | Masconomet | 1545.1 |
+| 42 | Archbishop Williams | 1544.7 |
+| 43 | Winchester | 1544.5 |
+| 44 | Triton | 1542.0 |
+| 45 | Andover | 1538.7 |
+| 46 | Marshfield | 1538.1 |
+| 47 | Southeastern | 1533.2 |
+| 48 | Arlington Catholic | 1532.4 |
+| 49 | Diman | 1530.0 |
 | 50 | Franklin | 1522.7 |
 | 51 | Melrose | 1520.5 |
 | 52 | Billerica | 1516.8 |
@@ -180,12 +178,12 @@ Generated: 2026-12-21 15:59
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Newton North | 1780.9 | 2 |
-| 2 | Braintree | 1701.3 | 4 |
+| 2 | Braintree | 1701.3 | 5 |
 | 3 | Central Catholic | 1624.5 | 15 |
-| 4 | Lowell | 1553.3 | 35 |
-| 5 | Arlington | 1552.1 | 36 |
-| 6 | Lexington | 1549.7 | 39 |
-| 7 | Andover | 1538.7 | 46 |
+| 4 | Lowell | 1553.3 | 34 |
+| 5 | Arlington | 1552.1 | 35 |
+| 6 | Lexington | 1549.7 | 38 |
+| 7 | Andover | 1538.7 | 45 |
 | 8 | Franklin | 1522.7 | 50 |
 | 9 | Brookline | 1507.0 | 54 |
 | 10 | Taunton | 1476.7 | 69 |
@@ -199,18 +197,18 @@ Generated: 2026-12-21 15:59
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Peabody | 1701.6 | 3 |
-| 2 | Wellesley | 1684.4 | 7 |
-| 3 | Bishop Feehan | 1671.2 | 9 |
+| 1 | Bishop Feehan | 1708.2 | 3 |
+| 2 | Peabody | 1701.6 | 4 |
+| 3 | Wellesley | 1684.4 | 8 |
 | 4 | King Philip | 1608.1 | 19 |
 | 5 | Hopkinton | 1591.2 | 21 |
 | 6 | Plymouth North | 1576.2 | 24 |
-| 7 | Diman | 1567.1 | 27 |
-| 8 | Sharon | 1564.3 | 31 |
-| 9 | Malden Catholic | 1547.6 | 40 |
-| 10 | North Quincy | 1547.4 | 41 |
-| 11 | Winchester | 1544.5 | 44 |
-| 12 | Marshfield | 1538.1 | 47 |
+| 7 | Sharon | 1564.3 | 30 |
+| 8 | Malden Catholic | 1547.6 | 39 |
+| 9 | North Quincy | 1547.4 | 40 |
+| 10 | Winchester | 1544.5 | 43 |
+| 11 | Marshfield | 1538.1 | 46 |
+| 12 | Diman | 1530.0 | 49 |
 | 13 | Billerica | 1516.8 | 52 |
 | 14 | Essex Tech | 1501.7 | 58 |
 | 15 | Chelmsford | 1493.9 | 63 |
@@ -231,9 +229,9 @@ Generated: 2026-12-21 15:59
 | 3 | Oliver Ames | 1622.5 | 16 |
 | 4 | Somerset Berkley | 1617.2 | 18 |
 | 5 | Milton | 1590.3 | 22 |
-| 6 | Duxbury | 1566.9 | 28 |
-| 7 | Masconomet | 1545.1 | 42 |
-| 8 | Southeastern | 1533.2 | 48 |
+| 6 | Duxbury | 1566.9 | 27 |
+| 7 | Masconomet | 1545.1 | 41 |
+| 8 | Southeastern | 1533.2 | 47 |
 | 9 | Melrose | 1520.5 | 51 |
 | 10 | Canton | 1503.5 | 56 |
 | 11 | Hingham | 1501.5 | 60 |
@@ -256,16 +254,16 @@ Generated: 2026-12-21 15:59
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | St. Mary’s | 1787.3 | 1 |
-| 2 | Cardinal Spellman | 1693.4 | 5 |
+| 2 | Cardinal Spellman | 1693.4 | 6 |
 | 3 | Foxborough | 1594.7 | 20 |
 | 4 | Pembroke | 1574.0 | 25 |
-| 5 | Dover-Sherborn | 1566.5 | 29 |
-| 6 | Newburyport | 1561.6 | 32 |
-| 7 | Gloucester | 1556.8 | 33 |
-| 8 | Wakefield | 1554.3 | 34 |
-| 9 | Norton | 1551.4 | 38 |
-| 10 | Archbishop Williams | 1544.7 | 43 |
-| 11 | Arlington Catholic | 1532.4 | 49 |
+| 5 | Dover-Sherborn | 1566.5 | 28 |
+| 6 | Newburyport | 1561.6 | 31 |
+| 7 | Gloucester | 1556.8 | 32 |
+| 8 | Wakefield | 1554.3 | 33 |
+| 9 | Norton | 1551.4 | 37 |
+| 10 | Archbishop Williams | 1544.7 | 42 |
+| 11 | Arlington Catholic | 1532.4 | 48 |
 | 12 | Dedham | 1515.4 | 53 |
 | 13 | Holliston | 1505.9 | 55 |
 | 14 | Medfield | 1497.8 | 61 |
@@ -290,17 +288,17 @@ Generated: 2026-12-21 15:59
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Boston International | 1684.9 | 6 |
-| 2 | Ipswich | 1677.1 | 8 |
+| 1 | Boston International | 1684.9 | 7 |
+| 2 | Ipswich | 1677.1 | 9 |
 | 3 | Seekonk | 1632.7 | 12 |
 | 4 | Dennis-Yarmouth | 1631.3 | 13 |
 | 5 | Snowden/Quincy Upper | 1630.9 | 14 |
 | 6 | Old Rochester | 1619.1 | 17 |
 | 7 | Brighton | 1588.7 | 23 |
 | 8 | Manchester Essex | 1571.7 | 26 |
-| 9 | Green Academy | 1564.5 | 30 |
-| 10 | Wilmington | 1552.1 | 37 |
-| 11 | Triton | 1542.0 | 45 |
+| 9 | Green Academy | 1564.5 | 29 |
+| 10 | Wilmington | 1552.1 | 36 |
+| 11 | Triton | 1542.0 | 44 |
 | 12 | North Reading | 1501.7 | 57 |
 | 13 | Winthrop | 1501.7 | 59 |
 | 14 | New Mission | 1473.4 | 73 |

@@ -1,6 +1,6 @@
 # Coed Swimming - 2026 Season
 
-Generated: 2026-12-21 15:59
+Generated: 2026-12-22 14:30
 
 ## Upcoming Games
 
@@ -15,7 +15,6 @@ Generated: 2026-12-21 15:59
 | 2026-12-17 | East Boston | 44 | Archbishop Williams | 50 | -0.9 | -6.0 |
 | 2026-12-17 | Revere | 32 | Medford | 77 | -7.8 | -45.0 |
 | 2026-12-17 | Peabody | 85 | Danvers | 99 | +2.8 | -14.0 |
-| 2026-12-14 | O’Bryant | 95 | Brockton | 68 | +7.7 | +27.0 |
 
 ## Current Elo Ratings
 
