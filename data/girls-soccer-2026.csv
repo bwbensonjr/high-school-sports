@@ -3054,18 +3054,18 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-11-18,158852,FINAL,Christian Heritage,4641,4.0,1.0,Covenant Christian,4629,3.0,0.0,Independent,IGC,2:00 P.M.,,0,NEPSAC Class D,Quarterfinals,,
 2026-11-18,158854,FINAL,Tilton,4391,2.0,1.0,Williams (Conn.),4430,0.0,0.0,Independent,Independent,3:30 P.M.,,0,NEPSAC Class D,Quarterfinals,,
 2026-11-20,157987,FINAL,Medfield,4241,3.0,1.0,Norwell,4296,2.0,0.0,Tri-Valley,South Shore,7:00 P.M.,,0,MIAA Division 3,Final,"Worcester State University, Worcester","Worcester State University, Worcester"
-2026-11-21,157768,FINAL,Bishop Feehan,4042,1,1,Needham,4272,0,0,Independent,Bay State,4:45 P.M.,,0,MIAA Division 1,Final,"Worcester State University, Worcester","Worcester State University, Worcester"
-2026-11-21,157867,FINAL,Duxbury,4123,1,1,Hingham,4171,0,0,Patriot,Patriot,12:15 P.M.,,0,MIAA Division 2,Final,"Worcester State University, Worcester","Worcester State University, Worcester"
-2026-11-21,158122,FINAL,Cohasset,4094,2,1,Douglas,4506,0,0,South Shore,CMAC,12:15 P.M.,,0,MIAA Division 4,Final,"Curry College, Milton","Curry College, Milton"
-2026-11-21,158263,FINAL,Granby,4520,2,1,Hull,4184,1,0,Central,South Shore,2:30 P.M.,,0,MIAA Division 5,Final,"Curry College, Milton","Curry College, Milton"
-2026-11-21,167008,FINAL,Brewster Academy,4052,2,1,Holderness,4173,0,0,Independent,Independent,12:00 P.M.,,0,NEPSAC Class C,Semifinals,,
-2026-11-21,167013,FINAL,Austin Prep,4020,1,1,Loomis Chaffee (Conn.),4215,0,0,Independent,Independent,2:00 P.M.,,0,NEPSAC Class A,Semifinals,,
-2026-11-21,167018,FINAL,Worcester Academy,4441,3,0,Taft,4386,4,1,Independent,Independent,1:00 P.M.,,0,NEPSAC Class A,Semifinals,,
-2026-11-21,167022,FINAL,Dexter Southfield,4113,6,1,Pingree,4312,0,0,Independent,EIL,2:00 P.M.,,0,NEPSAC Class B,Semifinals,,
-2026-11-21,167030,FINAL,Lawrence Academy,4204,1,1,Suffield Academy,4382,0,0,ISL,Independent,1:00 P.M.,,0,NEPSAC Class B,Semifinals,,
-2026-11-21,167038,FINAL,Greens Farms,4158,3,1,New Hampton,4275,2,0,Independent,Independent,1:00 P.M.,,0,NEPSAC Class C,Semifinals,,
-2026-11-21,167044,FINAL,St. Andrew’s,4364,6,1,Landmark,4200,0,0,Independent,IGC,2:00 P.M.,,0,NEPSAC Class D,Semifinals,,
-2026-11-21,167045,FINAL,Tilton,4391,2,1,Christian Heritage,4641,1,0,Independent,Independent,2:00 P.M.,,0,NEPSAC Class D,Semifinals,,
+2026-11-21,157768,FINAL,Bishop Feehan,4042,1.0,1.0,Needham,4272,0.0,0.0,Independent,Bay State,4:45 P.M.,,0,MIAA Division 1,Final,"Worcester State University, Worcester","Worcester State University, Worcester"
+2026-11-21,157867,FINAL,Duxbury,4123,1.0,1.0,Hingham,4171,0.0,0.0,Patriot,Patriot,12:15 P.M.,,0,MIAA Division 2,Final,"Worcester State University, Worcester","Worcester State University, Worcester"
+2026-11-21,158122,FINAL,Cohasset,4094,2.0,1.0,Douglas,4506,0.0,0.0,South Shore,CMAC,12:15 P.M.,,0,MIAA Division 4,Final,"Curry College, Milton","Curry College, Milton"
+2026-11-21,158263,FINAL,Granby,4520,2.0,1.0,Hull,4184,1.0,0.0,Central,South Shore,2:30 P.M.,,0,MIAA Division 5,Final,"Curry College, Milton","Curry College, Milton"
+2026-11-21,167008,FINAL,Brewster Academy,4052,2.0,1.0,Holderness,4173,0.0,0.0,Independent,Independent,12:00 P.M.,,0,NEPSAC Class C,Semifinals,,
+2026-11-21,167013,FINAL,Austin Prep,4020,1.0,1.0,Loomis Chaffee (Conn.),4215,0.0,0.0,Independent,Independent,2:00 P.M.,,0,NEPSAC Class A,Semifinals,,
+2026-11-21,167018,FINAL,Worcester Academy,4441,3.0,0.0,Taft,4386,4.0,1.0,Independent,Independent,1:00 P.M.,,0,NEPSAC Class A,Semifinals,,
+2026-11-21,167022,FINAL,Dexter Southfield,4113,6.0,1.0,Pingree,4312,0.0,0.0,Independent,EIL,2:00 P.M.,,0,NEPSAC Class B,Semifinals,,
+2026-11-21,167030,FINAL,Lawrence Academy,4204,1.0,1.0,Suffield Academy,4382,0.0,0.0,ISL,Independent,1:00 P.M.,,0,NEPSAC Class B,Semifinals,,
+2026-11-21,167038,FINAL,Greens Farms,4158,3.0,1.0,New Hampton,4275,2.0,0.0,Independent,Independent,1:00 P.M.,,0,NEPSAC Class C,Semifinals,,
+2026-11-21,167044,FINAL,St. Andrew’s,4364,6.0,1.0,Landmark,4200,0.0,0.0,Independent,IGC,2:00 P.M.,,0,NEPSAC Class D,Semifinals,,
+2026-11-21,167045,FINAL,Tilton,4391,2.0,1.0,Christian Heritage,4641,1.0,0.0,Independent,Independent,2:00 P.M.,,0,NEPSAC Class D,Semifinals,,
 2026-11-22,167087,FINAL,St. Andrew’s,4364,3,1,Tilton,4391,0,0,Independent,Independent,11:00 A.M.,,0,NEPSAC Class D,Final,"Rivers School, Weston","Rivers School, Weston"
 2026-11-22,167088,FINAL,Greens Farms,4158,3,1,Brewster Academy,4052,0,0,Independent,Independent,1:00 P.M.,,0,NEPSAC Class C,Final,"Rivers School, Weston","Rivers School, Weston"
 2026-11-22,167090,FINAL,Dexter Southfield,4113,3,1,Lawrence Academy,4204,1,0,Independent,ISL,11:00 A.M.,,0,NEPSAC Class B,Final,"Rivers School, Weston","Rivers School, Weston"

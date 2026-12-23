@@ -8,7 +8,7 @@ St. John’s Prep,2039.003452720861,4369,6,1,assigned,3
 Canton,2020.781789614845,4071,7,2,assigned,2
 Westwood,1998.211346421905,4424,8,2,assigned,3
 Hopkinton,1944.8041797739727,4180,9,2,assigned,4
-St. Bernard’s,1929.3201251170078,4365,10,4,assigned,1
+St. Bernard’s,1935.4009821395816,4365,10,4,assigned,1
 Arlington,1927.0187738980496,4013,11,1,assigned,4
 Littleton/Bromfield,1920.214415098248,4212,12,4,assigned,2
 Dracut/Tyngsborough,1914.0880797461691,4119,13,3,assigned,3
@@ -22,7 +22,7 @@ Falmouth,1860.0883064441384,4134,20,2,assigned,6
 Essex Tech,1850.5018269131606,4745,21,3,assigned,4
 Nauset,1815.0590639614115,4271,22,3,assigned,5
 St. John’s (Shrewsbury),1811.7714250138365,4368,23,1,assigned,9
-Whitman-Hanson,1800.3899854806289,4427,24,2,assigned,7
+Whitman-Hanson,1806.3388544421734,4427,24,2,assigned,7
 Pembroke,1799.8460028300003,4308,25,3,assigned,6
 Hudson,1791.448686152444,4182,26,4,assigned,3
 Medfield,1790.436808978978,4241,27,3,assigned,7
@@ -45,12 +45,12 @@ Martha’s Vineyard,1727.5846752994219,4235,43,4,assigned,7
 Weymouth,1722.1373217875573,4425,44,1,assigned,14
 Dover-Sherborn/Weston,1717.432688600044,4118,45,4,assigned,8
 Scituate,1716.496180632955,4343,46,3,assigned,12
-Arlington Catholic,1704.4195337445594,4014,47,1,assigned,15
-Diman,1702.0810670742733,4115,48,3,assigned,13
-Newburyport,1701.3602999004231,4276,49,2,assigned,9
-East Longmeadow,1700.881423220651,4127,50,3,assigned,14
-Berkshire,1698.9898766528547,4036,51,,non-member,
-Monomoy/Mashpee,1698.3037864700796,4706,52,4,assigned,9
+Monomoy/Mashpee,1710.2795834909086,4706,47,4,assigned,9
+Arlington Catholic,1704.4195337445594,4014,48,1,assigned,15
+Diman,1702.0810670742733,4115,49,3,assigned,13
+Newburyport,1701.3602999004231,4276,50,2,assigned,9
+East Longmeadow,1700.881423220651,4127,51,3,assigned,14
+Berkshire,1698.9898766528547,4036,52,,non-member,
 Tabor,1688.3194677920717,4384,53,,non-member,
 Kimball Union,1687.9345883585781,4196,54,,non-member,
 Dexter Southfield,1686.159063995051,4113,55,,non-member,
@@ -82,30 +82,30 @@ St. Joseph’s Collegiate (N.Y.),1615.2181108545587,4900,80,,unknown,
 Falmouth (Maine),1612.3374546131952,4855,81,,non-member,
 Belmont Hill,1612.1440413519256,4035,82,,non-member,
 St. George’s,1609.1012214787481,4367,83,,non-member,
-Thayer,1605.255219047274,4390,84,,non-member,
-Bishop Guertin (N.H.),1595.081146963505,4501,85,,non-member,
-Canterbury,1592.3335910431556,4070,86,,non-member,
-Cohasset/Hull,1588.611548973094,4094,87,4,assigned,13
-Walpole,1586.310932263569,4404,88,2,assigned,13
-Salisbury (Conn.),1581.0088157509413,4339,89,,non-member,
-Methuen,1580.080367341024,4246,90,3,assigned,19
-Wakefield,1576.1148487686658,4402,91,3,assigned,20
-Braintree,1574.593283952939,4051,92,1,assigned,23
-Southeastern/B-P,1574.0460275735195,4358,93,3,assigned,21
-Berwick,1572.9904690229948,4037,94,,non-member,
-Waltham,1572.1138775152062,4405,95,1,assigned,24
-North Attleborough,1571.4398748725976,4284,96,2,assigned,14
+Shrewsbury,1608.2128818506537,4348,84,1,assigned,23
+Thayer,1605.255219047274,4390,85,,non-member,
+Bishop Guertin (N.H.),1595.081146963505,4501,86,,non-member,
+Canterbury,1592.3335910431556,4070,87,,non-member,
+Cohasset/Hull,1588.611548973094,4094,88,4,assigned,13
+Walpole,1586.310932263569,4404,89,2,assigned,13
+Salisbury (Conn.),1581.0088157509413,4339,90,,non-member,
+Methuen,1580.080367341024,4246,91,3,assigned,19
+Wakefield,1576.1148487686658,4402,92,3,assigned,20
+Braintree,1574.593283952939,4051,93,1,assigned,24
+Southeastern/B-P,1574.0460275735195,4358,94,3,assigned,21
+Berwick,1572.9904690229948,4037,95,,non-member,
+Waltham,1572.1138775152062,4405,96,1,assigned,25
 Don Bosco Prep (N.J.),1568.837494228797,4852,97,,non-member,
 Northeast,1565.3065317454282,4293,98,4,assigned,14
 Frederick Gunn (Conn.),1563.0196385848712,4161,99,,non-member,
 Canisius (N.Y.),1562.6134662534425,4956,100,,unknown,
-Lexington,1562.1403268674956,4209,101,1,assigned,25
+Lexington,1562.1403268674956,4209,101,1,assigned,26
 Groton-Dunstable,1559.126272541946,4160,102,3,assigned,22
 Keene (N.H.),1554.5603792110478,4192,103,,non-member,
 Middleborough,1550.6167725344587,4247,104,3,assigned,23
 Wilmington,1547.7804275430221,4432,105,4,assigned,15
 Saugus,1546.7075295264262,4341,106,,unknown,
-Amesbury/Whittier,1542.9088771478887,4007,107,2,assigned,15
+Amesbury/Whittier,1542.9088771478887,4007,107,2,assigned,14
 Middlebury (Vt.),1542.6964174722877,4727,108,,non-member,
 Williston Northampton,1541.9457732033688,4431,109,,non-member,
 Lynnfield,1533.5475495987755,4223,110,3,assigned,24
@@ -113,50 +113,50 @@ Delbarton (N.J.),1532.1663872476745,4825,111,,unknown,
 Dracut,1530.3647868170965,4119,112,3,assigned,25
 North Quincy/Quincy,1529.5509388444684,4287,113,3,assigned,26
 Governor’s Academy,1521.4117172677968,4152,114,,non-member,
-St. Mary’s,1518.9987994586172,4374,115,1,assigned,26
+St. Mary’s,1518.9987994586172,4374,115,1,assigned,27
 Greenfield,1517.1162785831161,4157,116,4,assigned,16
-Franklin,1517.0466979459006,4144,117,1,assigned,27
+Franklin,1517.0466979459006,4144,117,1,assigned,28
 Assabet,1514.5985210697072,4016,118,3,assigned,27
 Northwood (N.Y.),1508.956611792068,4676,119,,non-member,
 Bourne,1507.3683961615013,4050,120,4,assigned,17
-Minnechaug,1506.2258727484318,4254,121,2,assigned,16
+Minnechaug,1506.2258727484318,4254,121,2,assigned,15
 Medway,1503.0925627650163,4243,122,4,assigned,18
 Fairfield Prep (Conn.),1502.1062297927774,4640,123,,non-member,
 La Salle Institute (N.Y.),1501.65,5314,124,,unknown,
-Darien (Conn.),1501.65,4668,125,,non-member,
-Windham (N.H.),1501.65,4718,126,,non-member,
-Timberlane (N.H.),1501.65,4502,127,,non-member,
+Windham (N.H.),1501.65,4718,125,,non-member,
+Timberlane (N.H.),1501.65,4502,126,,non-member,
+Darien (Conn.),1501.65,4668,127,,non-member,
 Medway/Bellingham,1497.1433435574875,4243,128,4,assigned,19
 Danvers,1494.7692192942527,4103,129,3,assigned,28
-Central Catholic,1494.4219398939763,4081,130,1,assigned,28
+Central Catholic,1494.4219398939763,4081,130,1,assigned,29
 Westminster,1491.7606401126673,4422,131,,non-member,
-Algonquin,1491.2055329679245,4005,132,2,assigned,17
+Algonquin,1491.2055329679245,4005,132,2,assigned,16
 St. Sebastian’s,1489.4967488695986,4378,133,,non-member,
-Shrewsbury,1487.9864857551045,4348,134,1,assigned,29
-Brunswick,1484.910545926957,4062,135,,non-member,
-Roxbury Latin,1484.8228110589866,4334,136,,non-member,
-Melrose,1484.3050689150111,4244,137,2,assigned,18
-Nichols (N.Y.),1481.9262883899266,5134,138,,non-member,
-King Philip,1480.631690142496,4197,139,2,assigned,19
-Weston,1479.9737401455284,4423,140,,unknown,
-Deerfield,1475.5401443589499,4110,141,,non-member,
-North Middlesex,1473.4534746505894,4286,142,3,assigned,29
-Billerica,1471.3705196926896,4040,143,2,assigned,20
-Bishop Hendricken (R.I.),1471.1116481848378,4044,144,,non-member,
-St. Thomas Aquinas (N.H.),1469.1324070858536,4856,145,,non-member,
-Bridgton Academy,1468.986389089949,4054,146,,non-member,
-Smithfield (R.I.),1467.8721985171949,4657,147,,non-member,
-North Andover,1467.0815007191848,4283,148,1,assigned,30
-Pingree,1466.6552768190716,4312,149,,non-member,
-Phillips Exeter,1464.6205525257876,4311,150,,non-member,
-Woburn,1463.7934131569593,4438,151,2,assigned,21
-Hull/Cohasset,1460.3666774712021,4094,152,4,assigned,20
-Millbrook (N.Y.),1459.747334315125,4616,153,,non-member,
-Worcester Academy,1458.2448432416295,4441,154,,non-member,
-East Catholic (Conn.),1457.364170668837,4834,155,,non-member,
-Sandwich,1455.307323822226,4340,156,4,assigned,21
-Swampcott,1454.7016235186056,4383,157,,unknown,
-Holliston/Ashland,1451.482795873231,4174,158,3,assigned,30
+Brunswick,1484.910545926957,4062,134,,non-member,
+Roxbury Latin,1484.8228110589866,4334,135,,non-member,
+Melrose,1484.3050689150111,4244,136,2,assigned,17
+Nichols (N.Y.),1481.9262883899266,5134,137,,non-member,
+King Philip,1480.631690142496,4197,138,2,assigned,18
+Weston,1479.9737401455284,4423,139,,unknown,
+Deerfield,1475.5401443589499,4110,140,,non-member,
+North Middlesex,1473.4534746505894,4286,141,3,assigned,29
+Billerica,1471.3705196926896,4040,142,2,assigned,19
+Bishop Hendricken (R.I.),1471.1116481848378,4044,143,,non-member,
+St. Thomas Aquinas (N.H.),1469.1324070858536,4856,144,,non-member,
+Bridgton Academy,1468.986389089949,4054,145,,non-member,
+Smithfield (R.I.),1467.8721985171949,4657,146,,non-member,
+North Andover,1467.0815007191848,4283,147,1,assigned,30
+Pingree,1466.6552768190716,4312,148,,non-member,
+Phillips Exeter,1464.6205525257876,4311,149,,non-member,
+Woburn,1463.7934131569593,4438,150,2,assigned,20
+Hull/Cohasset,1460.3666774712021,4094,151,4,assigned,20
+Millbrook (N.Y.),1459.747334315125,4616,152,,non-member,
+Worcester Academy,1458.2448432416295,4441,153,,non-member,
+East Catholic (Conn.),1457.364170668837,4834,154,,non-member,
+Sandwich,1455.307323822226,4340,155,4,assigned,21
+Swampcott,1454.7016235186056,4383,156,,unknown,
+Holliston/Ashland,1451.482795873231,4174,157,3,assigned,30
+North Attleborough,1451.2134787770483,4284,158,2,assigned,21
 Westborough,1450.3910917302817,4418,159,2,assigned,22
 Norton,1450.3237216733469,4295,160,3,assigned,31
 Kent,1448.733142522859,4193,161,,non-member,
@@ -166,14 +166,14 @@ Scarborough (Maine),1444.622112077402,4859,164,,non-member,
 Stoneham,1444.3059487914602,4380,165,4,assigned,22
 Beverly,1444.2459221931672,4038,166,2,assigned,24
 St. Paul’s,1442.4827984729552,4375,167,,non-member,
-Loomis Chaffee (Conn.),1440.280361415129,4215,168,,non-member,
-Stanstead (Canada),1440.280361415129,4931,169,,non-member,
+Stanstead (Canada),1440.280361415129,4931,168,,non-member,
+Loomis Chaffee (Conn.),1440.280361415129,4215,169,,non-member,
 Latin Academy,1436.7988627870307,4202,170,4,assigned,23
 La Salle (R.I.),1436.3362670835818,4201,171,,non-member,
-Worcester,1433.9560113578234,4066,172,4,assigned,24
-Taconic,1433.8719469796436,4385,173,4,assigned,25
-Academie Saint-Louis (Que.),1430.422304145057,5066,174,,non-member,
-Harvey (N.Y.),1428.3148320615742,4166,175,,non-member,
+Taconic,1433.8719469796436,4385,172,4,assigned,24
+Academie Saint-Louis (Que.),1430.422304145057,5066,173,,non-member,
+Harvey (N.Y.),1428.3148320615742,4166,174,,non-member,
+Worcester,1427.8751543352496,4066,175,4,assigned,25
 Portsmouth Abbey,1426.8831127624346,4320,176,,non-member,
 Hoosac School,1422.9087110983035,4688,177,,non-member,
 East Greenwich (R.I.),1422.4712859235296,4835,178,,non-member,
@@ -191,14 +191,14 @@ Groton,1396.6943148419953,4544,189,,non-member,
 Rockland,1394.9323463698063,4331,190,4,assigned,27
 Milton,1394.8344960926904,4252,191,2,assigned,25
 Pomfret,1392.348913642521,4317,192,,non-member,
-Malden Catholic,1389.4216430371036,4228,193,1,assigned,33
-Auburn,1389.4196404521115,4019,194,2,assigned,26
-Moses Brown (R.I.),1388.8600938722132,4261,195,,non-member,
-Mount St. Charles (R.I.),1386.122072401655,4488,196,,non-member,
-Leominster,1385.455722724497,4208,197,2,assigned,27
-Middlesex,1384.5711450708868,4248,198,,non-member,
-Amherst-Pelham,1383.8893017998048,4008,199,3,assigned,33
-Bedford,1383.6343495170033,4031,200,3,assigned,34
+Auburn,1389.4196404521115,4019,193,2,assigned,26
+Moses Brown (R.I.),1388.8600938722132,4261,194,,non-member,
+Mount St. Charles (R.I.),1386.122072401655,4488,195,,non-member,
+Leominster,1385.455722724497,4208,196,2,assigned,27
+Middlesex,1384.5711450708868,4248,197,,non-member,
+Amherst-Pelham,1383.8893017998048,4008,198,3,assigned,33
+Bedford,1383.6343495170033,4031,199,3,assigned,34
+Malden Catholic,1383.472774075559,4228,200,1,assigned,33
 Oyster River (N.H.),1383.2866561347073,4833,201,,non-member,
 Watertown,1376.9501396309274,4409,202,3,assigned,35
 Dedham,1375.5812900097849,4108,203,3,assigned,36
@@ -233,8 +233,8 @@ Boston Latin,1307.2452573007527,4049,231,2,assigned,31
 Nashoba  Tech/Greater Lowell,1305.0673033491905,4268,232,3,assigned,44
 East/West Bridgewater,1302.952649380888,4126,233,4,assigned,34
 Oakmont,1295.817961165504,4299,234,4,assigned,35
-ORR/Fairhaven,1293.3383326009125,4301,235,4,assigned,36
-Lawrence Academy,1286.2915011003352,4204,236,,non-member,
+Lawrence Academy,1286.2915011003352,4204,235,,non-member,
+ORR/Fairhaven,1281.3625355800834,4301,236,4,assigned,36
 Masconomet,1271.036758970338,4236,237,2,assigned,32
 Brooks,1260.2656404748225,4060,238,,non-member,
 Andover,1247.8038889986553,4009,239,1,assigned,37

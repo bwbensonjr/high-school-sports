@@ -1,6 +1,6 @@
 # Girls Gymnastics - 2026 Season
 
-Generated: 2026-12-22 14:30
+Generated: 2026-12-23 14:13
 
 ## Upcoming Games
 
@@ -11,6 +11,8 @@ Generated: 2026-12-22 14:30
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-22 | Newton North | 145 | Natick | 127 | +12.7 | +18.1 |
+| 2026-12-21 | Newton North | 144 | Newton South | 124 | +15.5 | +19.8 |
 | 2026-12-20 | Masconomet | 135 | Danvers | 128 | +2.0 | +7.4 |
 | 2026-12-18 | Marshfield | 127 | Plymouth North/South | 117 | +6.9 | +9.8 |
 | 2026-12-16 | Central Catholic | 138 | Billerica | 129 | +8.0 | +8.8 |
@@ -19,7 +21,7 @@ Generated: 2026-12-22 14:30
 
 | Rank | Team | Elo Rating |
 |------|------|------------|
-| 1 | Newton North | 1723.2 |
+| 1 | Newton North | 1744.2 |
 | 2 | Hingham/Hull | 1682.9 |
 | 3 | Central Catholic | 1665.6 |
 | 4 | Andover | 1616.3 |
@@ -67,9 +69,9 @@ Generated: 2026-12-22 14:30
 | 46 | Algonquin | 1467.8 |
 | 47 | Wayland | 1467.5 |
 | 48 | Stoneham | 1465.1 |
-| 49 | Natick | 1463.6 |
-| 50 | Peabody | 1453.8 |
-| 51 | Norwood | 1453.4 |
+| 49 | Peabody | 1453.8 |
+| 50 | Norwood | 1453.4 |
+| 51 | Natick | 1451.4 |
 | 52 | Bishop Fenwick | 1450.4 |
 | 53 | Norton | 1446.3 |
 | 54 | Needham | 1444.6 |
@@ -77,8 +79,8 @@ Generated: 2026-12-22 14:30
 | 56 | Plymouth North/South | 1435.3 |
 | 57 | Framingham | 1426.3 |
 | 58 | Hanover | 1398.0 |
-| 59 | Newton South | 1385.6 |
-| 60 | Scituate | 1379.1 |
+| 59 | Scituate | 1379.1 |
+| 60 | Newton South | 1376.8 |
 | 61 | Dracut | 1367.9 |
 | 62 | Methuen | 1361.7 |
 | 63 | Lowell | 1336.4 |
@@ -114,9 +116,9 @@ Generated: 2026-12-22 14:30
 | 22 | Danvers | 1472.6 | 43 |
 | 23 | Wakefield | 1469.7 | 45 |
 | 24 | Stoneham | 1465.1 | 48 |
-| 25 | Peabody | 1453.8 | 50 |
+| 25 | Peabody | 1453.8 | 49 |
 | 26 | Bishop Fenwick | 1450.4 | 52 |
-| 27 | Newton South | 1385.6 | 59 |
+| 27 | Newton South | 1376.8 | 60 |
 | 28 | Dracut | 1367.9 | 61 |
 | 29 | Methuen | 1361.7 | 62 |
 | 30 | Lowell | 1336.4 | 63 |
@@ -125,7 +127,7 @@ Generated: 2026-12-22 14:30
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | Newton North | 1723.2 | 1 |
+| 1 | Newton North | 1744.2 | 1 |
 | 2 | Hingham/Hull | 1682.9 | 2 |
 | 3 | Marshfield | 1595.5 | 5 |
 | 4 | Mansfield | 1543.8 | 13 |
@@ -144,15 +146,15 @@ Generated: 2026-12-22 14:30
 | 17 | King Philip | 1479.3 | 40 |
 | 18 | Foxborough | 1476.8 | 42 |
 | 19 | Algonquin | 1467.8 | 46 |
-| 20 | Natick | 1463.6 | 49 |
-| 21 | Norwood | 1453.4 | 51 |
+| 20 | Norwood | 1453.4 | 50 |
+| 21 | Natick | 1451.4 | 51 |
 | 22 | Norton | 1446.3 | 53 |
 | 23 | Needham | 1444.6 | 54 |
 | 24 | Cohasset/Norwell | 1437.4 | 55 |
 | 25 | Plymouth North/South | 1435.3 | 56 |
 | 26 | Framingham | 1426.3 | 57 |
 | 27 | Hanover | 1398.0 | 58 |
-| 28 | Scituate | 1379.1 | 60 |
+| 28 | Scituate | 1379.1 | 59 |
 
 ### Other teams
 

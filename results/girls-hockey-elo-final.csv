@@ -13,9 +13,9 @@ Bishop Stang,1925.495062957983,4045,11,1,assigned,7
 Billerica/Chelmsford,1899.352223474562,4040,12,1,assigned,8
 Pembroke,1863.3443749843589,4308,13,2,assigned,5
 Bishop Feehan,1857.1817365484749,4042,14,1,assigned,9
-NSA,1821.4641935438217,4343,15,2,assigned,6
-Nobles,1820.8574402640857,4282,16,,non-member,
-Algonquin,1818.830410666761,4005,17,1,assigned,10
+Nobles,1820.8574402640857,4282,15,,non-member,
+Algonquin,1818.830410666761,4005,16,1,assigned,10
+NSA,1816.7321534538019,4343,17,2,assigned,6
 Hingham,1814.7240314917715,4171,18,1,assigned,11
 Canton,1797.287017850117,4071,19,2,assigned,7
 Auburn,1793.835078007921,4019,20,2,assigned,8
@@ -57,31 +57,31 @@ Dexter Southfield,1546.1052404157488,4113,55,,non-member,
 Quincy,1530.6931009757711,4326,56,,unknown,
 Arlington Catholic,1527.3045839126264,4014,57,1,assigned,25
 St. Mark’s,1523.6919017561236,4372,58,,non-member,
-Silver Lake,1523.048560820686,4349,59,,unknown,
-Tabor,1520.6944083202982,4384,60,,non-member,
-Wakefield/Wilmington,1520.1506356587543,4402,61,2,assigned,15
-Worcester Academy,1517.0029678258259,4441,62,,non-member,
-Pomfret,1515.544726328148,4317,63,,non-member,
+Tabor,1520.6944083202982,4384,59,,non-member,
+Wakefield/Wilmington,1520.1506356587543,4402,60,2,assigned,15
+Worcester Academy,1517.0029678258259,4441,61,,non-member,
+Pomfret,1515.544726328148,4317,62,,non-member,
+Silver Lake,1515.5237120302559,4349,63,,unknown,
 Taft,1514.248505345131,4386,64,,non-member,
 Nauset,1509.93141506197,4271,65,2,assigned,16
-Whitman-Hanson/SL,1508.6743627523442,4427,66,2,assigned,17
-Deerfield,1507.9580279366176,4110,67,,non-member,
-Hanover,1507.6025055880802,4164,68,2,assigned,18
-Suffield (Conn.),1501.65,5043,69,,unknown,
-Chariho (R.I.),1501.65,4778,70,,unknown,
-Northfield Mt. Hermon,1501.65,4294,71,,non-member,
-Bellows Free Academy (Vt.),1501.65,4730,72,,unknown,
-Millbrook (N.Y.),1501.65,4616,73,,non-member,
-Vermont Academy,1501.65,4399,74,,non-member,
-Proctor,1501.65,4321,75,,non-member,
-Tewksbury,1501.65,4389,76,,unknown,
-Canton (Conn.),1501.65,4941,77,,unknown,
-Boston Latin,1499.058186094561,4049,78,1,assigned,26
-Mount St. Charles (R.I.),1498.2087972075637,4488,79,,non-member,
-Lexington,1497.8911239809647,4209,80,1,assigned,27
-Acton-Boxboro,1493.994597379559,4003,81,1,assigned,28
-Shawsheen/Bedford/Lowell,1489.2247889375135,4346,82,1,assigned,29
-Darien (Conn.),1485.5045249019313,4668,83,,non-member,
+Deerfield,1507.9580279366176,4110,66,,non-member,
+Hanover,1507.6025055880802,4164,67,2,assigned,17
+Canton (Conn.),1501.65,4941,68,,unknown,
+Proctor,1501.65,4321,69,,non-member,
+Tewksbury,1501.65,4389,70,,unknown,
+Suffield (Conn.),1501.65,5043,71,,unknown,
+Northfield Mt. Hermon,1501.65,4294,72,,non-member,
+Bellows Free Academy (Vt.),1501.65,4730,73,,unknown,
+Millbrook (N.Y.),1501.65,4616,74,,non-member,
+Chariho (R.I.),1501.65,4778,75,,unknown,
+Vermont Academy,1501.65,4399,76,,non-member,
+Boston Latin,1499.058186094561,4049,77,1,assigned,26
+Mount St. Charles (R.I.),1498.2087972075637,4488,78,,non-member,
+Lexington,1497.8911239809647,4209,79,1,assigned,27
+Acton-Boxboro,1493.994597379559,4003,80,1,assigned,28
+Shawsheen/Bedford/Lowell,1489.2247889375135,4346,81,1,assigned,29
+Darien (Conn.),1485.5045249019313,4668,82,,non-member,
+Whitman-Hanson/SL,1484.5981891765734,4427,83,2,assigned,18
 Plymouth North,1481.4006477376154,4315,84,,unknown,
 Dedham,1480.713734453871,4108,85,2,assigned,19
 Wakefield,1475.5099244315616,4402,86,2,assigned,20
@@ -105,7 +105,7 @@ Bishop Fenwick,1441.9763933535273,4043,103,1,assigned,33
 Governor’s Academy,1441.154904520292,4152,104,,non-member,
 Portsmouth Abbey,1440.1584703685282,4320,105,,non-member,
 South County Storm (R.I.).,1437.3087330239573,5089,106,,non-member,
-Martha’s Vineyard,1427.9895798805285,4235,107,2,assigned,21
+Martha’s Vineyard,1427.499195410858,4235,107,2,assigned,21
 Choate,1426.8914607328686,4090,108,,non-member,
 Newton Country Day,1423.628853173212,4278,109,,non-member,
 Norwell,1416.1524671980228,4296,110,,unknown,
@@ -142,18 +142,18 @@ Wellesley/L-S,1260.1430910300194,4413,140,1,assigned,43
 Quincy/North Quincy,1258.233162048391,4287,141,2,assigned,31
 Needham,1258.1114453241514,4272,142,1,assigned,44
 Newton North,1225.2295935834873,4279,143,1,assigned,45
-Stoughton,1210.0721100126768,4381,144,1,assigned,46
-Winsor,1147.934518419823,4436,145,,non-member,
-Cambridge,1129.8544381740674,4067,146,1,assigned,47
-Norwood,1122.4016903755844,4297,147,2,assigned,32
-Marblehead,1113.9017285732364,4231,148,2,assigned,33
-Plymouth,1105.1326405570137,4316,149,1,assigned,48
-Whitman-Hanson/Silver Lake,1105.0708450785025,4427,150,2,assigned,34
-Concord-Carlisle,1063.7966904354644,4097,151,1,assigned,49
-Newburyport,1043.9997976698605,4276,152,1,assigned,50
+Whitman-Hanson/Silver Lake,1212.4659919522946,4427,144,2,assigned,32
+Stoughton,1210.0721100126768,4381,145,1,assigned,46
+Winsor,1147.934518419823,4436,146,,non-member,
+Cambridge,1129.8544381740674,4067,147,1,assigned,47
+Norwood,1122.4016903755844,4297,148,2,assigned,33
+Marblehead,1113.9017285732364,4231,149,2,assigned,34
+Concord-Carlisle,1063.7966904354644,4097,150,1,assigned,48
+Newburyport,1043.9997976698605,4276,151,1,assigned,49
+Plymouth,1035.1048584177897,4316,152,1,assigned,50
 Ashland/Medway,1032.1085857627504,4243,153,,unknown,
 East/West Bridgewater,1003.8226767986044,4126,154,1,assigned,51
 Franklin,956.4722046514806,4144,155,1,assigned,52
 Latin Academy/Fontbonne,952.3143933123325,4202,156,2,assigned,35
 Stoneham,944.3661757276465,4380,157,2,assigned,36
-Nantucket,821.1238623489935,4265,158,2,assigned,37
+Nantucket,820.5799445403165,4265,158,2,assigned,37
