@@ -1,6 +1,6 @@
 team,elo,team_id,overall_rank,division,division_status,division_rank
 Newton North,1744.203161281723,4279,1,S 1,assigned,1
-Hingham/Hull,1682.862961190985,4171,2,S 1,assigned,2
+Hingham/Hull,1696.0506346894113,4171,2,S 1,assigned,2
 Central Catholic,1665.550607715459,4081,3,N 1,assigned,1
 Andover,1616.2958849957113,4009,4,N 1,assigned,2
 Marshfield,1595.4739505928924,4234,5,S 1,assigned,3
@@ -53,9 +53,9 @@ Natick,1451.3866662657467,4270,51,S 1,assigned,21
 Bishop Fenwick,1450.381852178179,4043,52,N 1,assigned,26
 Norton,1446.2616883460082,4295,53,S 1,assigned,22
 Needham,1444.5594608457975,4272,54,S 1,assigned,23
-Cohasset/Norwell,1437.4030519445453,4094,55,S 1,assigned,24
-Plymouth North/South,1435.331251255962,4315,56,S 1,assigned,25
-Framingham,1426.3453038457033,4143,57,S 1,assigned,26
+Plymouth North/South,1435.331251255962,4315,55,S 1,assigned,24
+Framingham,1426.3453038457033,4143,56,S 1,assigned,25
+Cohasset/Norwell,1424.215378446119,4094,57,S 1,assigned,26
 Hanover,1397.955175505304,4164,58,S 1,assigned,27
 Scituate,1379.113517785596,4343,59,S 1,assigned,28
 Newton South,1376.7955376169589,4280,60,N 1,assigned,27

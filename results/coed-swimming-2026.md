@@ -1,6 +1,6 @@
 # Coed Swimming - 2026 Season
 
-Generated: 2026-12-23 14:13
+Generated: 2026-12-24 14:15
 
 ## Upcoming Games
 
@@ -11,6 +11,7 @@ Generated: 2026-12-23 14:13
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-23 | Marblehead | 97 | Danvers | 78 | +3.7 | +19.0 |
 | 2026-12-22 | O’Bryant | 83 | Norwell | 82 | +2.1 | +1.0 |
 | 2026-12-18 | Blue Hills | 95 | Northeast | 62 | +4.4 | +33.0 |
 | 2026-12-17 | East Boston | 44 | Archbishop Williams | 50 | -0.9 | -6.0 |
@@ -23,7 +24,7 @@ Generated: 2026-12-23 14:13
 |------|------|------------|
 | 1 | Latin Academy | 1681.2 |
 | 2 | Medford | 1626.9 |
-| 3 | Marblehead | 1593.6 |
+| 3 | Marblehead | 1626.9 |
 | 4 | North Andover | 1590.5 |
 | 5 | Malden | 1588.4 |
 | 6 | Bishop Feehan | 1565.0 |
@@ -31,16 +32,16 @@ Generated: 2026-12-23 14:13
 | 8 | O’Bryant | 1556.9 |
 | 9 | Boston Latin | 1556.2 |
 | 10 | Cambridge | 1552.1 |
-| 11 | Danvers | 1551.3 |
-| 12 | Algonquin | 1549.7 |
-| 13 | Methuen/Tewksbury | 1544.7 |
-| 14 | Archbishop Williams | 1541.6 |
-| 15 | Blue Hills | 1538.2 |
-| 16 | Norwell | 1536.2 |
-| 17 | Haverhill | 1535.9 |
-| 18 | Catholic Memorial | 1535.0 |
-| 19 | Salem | 1525.9 |
-| 20 | Lynn Tech | 1518.9 |
+| 11 | Algonquin | 1549.7 |
+| 12 | Methuen/Tewksbury | 1544.7 |
+| 13 | Archbishop Williams | 1541.6 |
+| 14 | Blue Hills | 1538.2 |
+| 15 | Norwell | 1536.2 |
+| 16 | Haverhill | 1535.9 |
+| 17 | Catholic Memorial | 1535.0 |
+| 18 | Salem | 1525.9 |
+| 19 | Lynn Tech | 1518.9 |
+| 20 | Danvers | 1518.0 |
 | 21 | Somerville | 1485.7 |
 | 22 | Masconomet | 1473.9 |
 | 23 | Peabody | 1473.8 |

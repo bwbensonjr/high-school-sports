@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-23 14:13
+Generated: 2026-12-24 14:15
 
 ## Upcoming Games
 
@@ -11,52 +11,40 @@ Generated: 2026-12-23 14:13
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-12-22 | Central Catholic | 58 | Chelmsford | 42 | +7.2 | +16.0 |
-| 2026-12-22 | Arlington Catholic | 24 | St. Mary’s | 75 | -11.4 | -51.0 |
-| 2026-12-22 | Bishop Fenwick | 37 | Ursuline | 43 | +5.1 | -6.0 |
+| 2026-12-23 | St. Mary’s | 98 | Cristo Rey | 0 | +27.8 | +98.0 |
+| 2026-12-23 | St. Mary’s | 75 | Arlington Catholic | 24 | +15.7 | +51.0 |
 | 2026-12-22 | Bishop Fenwick | 63 | Arlington Catholic | 0 | -2.4 | +63.0 |
-| 2026-12-22 | Lowell | 77 | North Andover | 23 | +12.8 | +54.0 |
+| 2026-12-22 | Central Catholic | 58 | Chelmsford | 42 | +7.2 | +16.0 |
+| 2026-12-22 | Cristo Rey | 9 | Arlington Catholic | 58 | -7.2 | -49.0 |
+| 2026-12-22 | Archbishop Williams | 41 | Malden Catholic | 58 | +2.0 | -17.0 |
+| 2026-12-22 | Bishop Fenwick | 37 | Fontbonne | 43 | +7.8 | -6.0 |
+| 2026-12-22 | Archbishop Williams | 26 | Cardinal Spellman | 73 | -5.5 | -47.0 |
+| 2026-12-22 | Malden Catholic | 24 | Cardinal Spellman | 55 | -3.8 | -31.0 |
+| 2026-12-22 | Arlington Catholic | 24 | St. Mary’s | 75 | -11.4 | -51.0 |
 | 2026-12-22 | Cristo Rey | 5 | St. Mary’s | 98 | -20.9 | -93.0 |
 | 2026-12-22 | Billerica | 78 | North Andover | 21 | +12.0 | +57.0 |
-| 2026-12-22 | Malden Catholic | 24 | Cardinal Spellman | 55 | -3.8 | -31.0 |
-| 2026-12-22 | Archbishop Williams | 26 | Cardinal Spellman | 73 | -5.5 | -47.0 |
-| 2026-12-22 | Bishop Fenwick | 37 | Fontbonne | 43 | +7.8 | -6.0 |
-| 2026-12-22 | Archbishop Williams | 41 | Malden Catholic | 58 | +2.0 | -17.0 |
-| 2026-12-22 | Cristo Rey | 9 | Arlington Catholic | 58 | -7.2 | -49.0 |
+| 2026-12-22 | Lowell | 77 | North Andover | 23 | +12.8 | +54.0 |
+| 2026-12-22 | Bishop Fenwick | 37 | Ursuline | 43 | +5.1 | -6.0 |
 | 2026-12-21 | Bishop Feehan | 82 | Diman | 14 | +6.2 | +68.0 |
-| 2026-12-17 | Swampscott | 28 | Masconomet | 24 | -3.6 | +4.0 |
+| 2026-12-17 | Natick | 23 | Wellesley | 77 | -8.4 | -54.0 |
 | 2026-12-17 | Danvers | 24 | Masconomet | 24 | -4.5 | -0.5 |
 | 2026-12-17 | Millis | 13 | Dedham | 75 | +1.6 | -62.0 |
 | 2026-12-17 | Norwood | 42 | Medfield | 53 | +3.3 | -11.0 |
 | 2026-12-17 | Amesbury | 38 | Ipswich | 61 | -3.8 | -23.0 |
 | 2026-12-17 | Swampscott | 28 | Danvers | 24 | +4.6 | +4.5 |
+| 2026-12-17 | Swampscott | 28 | Masconomet | 24 | -3.6 | +4.0 |
 | 2026-12-17 | Apponequet | 34 | Old Rochester | 65 | -7.6 | -31.0 |
+| 2026-12-17 | Somerset Berkley | 58 | Dighton-Rehoboth | 42 | +6.6 | +16.0 |
 | 2026-12-17 | Brookline | 48 | Braintree | 52 | -4.4 | -4.0 |
 | 2026-12-17 | Framingham | 19 | Newton North | 77 | -15.8 | -58.0 |
 | 2026-12-17 | Weymouth | 45 | Milton | 55 | -8.9 | -10.0 |
-| 2026-12-17 | Natick | 23 | Wellesley | 77 | -8.4 | -54.0 |
 | 2026-12-17 | Walpole | 40 | Needham | 60 | -0.0 | -20.0 |
-| 2026-12-17 | Somerset Berkley | 58 | Dighton-Rehoboth | 42 | +6.6 | +16.0 |
-| 2026-12-16 | Tri-County | 22 | Bishop Feehan | 78 | -5.2 | -56.0 |
-| 2026-12-16 | Madison Park | 13 | New Mission | 22 | +4.2 | -9.0 |
-| 2026-12-16 | East Boston | 39 | Brighton | 44 | -3.3 | -5.0 |
-| 2026-12-16 | English High | 0 | Madison Park | 15 | +4.9 | -15.0 |
-| 2026-12-16 | TechBoston | 21 | Latin Academy | 67 | -5.3 | -46.0 |
-| 2026-12-16 | CASH | 1 | Boston International | 69 | -6.7 | -68.0 |
-| 2026-12-16 | O’Bryant | 12 | Snowden/Quincy Upper | 29 | -2.9 | -17.0 |
-| 2026-12-16 | Malden | 10 | Somerville | 81 | -0.9 | -71.0 |
-| 2026-12-16 | Charlestown | 2 | Green Academy | 52 | +0.9 | -50.0 |
-| 2026-12-16 | Everett | 14 | Somerville | 81 | +2.0 | -67.0 |
-| 2026-12-16 | Hopkinton | 61 | Westwood | 34 | +3.3 | +27.0 |
-| 2026-12-16 | Newton North | 79 | Walpole | 20 | +17.4 | +59.0 |
-| 2026-12-16 | Wellesley | 82 | Framingham | 17 | +14.1 | +65.0 |
-| 2026-12-16 | Wareham | 15 | Diman | 83 | +0.4 | -68.0 |
 
 ## Current Elo Ratings
 
 | Rank | Team | Elo Rating |
 |------|------|------------|
-| 1 | St. Mary’s | 1813.0 |
+| 1 | St. Mary’s | 1826.7 |
 | 2 | Newton North | 1780.9 |
 | 3 | Cardinal Spellman | 1767.7 |
 | 4 | Bishop Feehan | 1708.2 |
@@ -91,8 +79,8 @@ Generated: 2026-12-23 14:13
 | 33 | Malden Catholic | 1559.0 |
 | 34 | Gloucester | 1556.8 |
 | 35 | Wakefield | 1554.3 |
-| 36 | Wilmington | 1552.1 |
-| 37 | Arlington | 1552.1 |
+| 36 | Arlington | 1552.1 |
+| 37 | Wilmington | 1552.1 |
 | 38 | Norton | 1551.4 |
 | 39 | Lexington | 1549.7 |
 | 40 | North Quincy | 1547.4 |
@@ -111,8 +99,8 @@ Generated: 2026-12-23 14:13
 | 53 | Holliston | 1505.9 |
 | 54 | Canton | 1503.5 |
 | 55 | North Reading | 1501.7 |
-| 56 | Essex Tech | 1501.7 |
-| 57 | Winthrop | 1501.7 |
+| 56 | Winthrop | 1501.7 |
+| 57 | Essex Tech | 1501.7 |
 | 58 | Hingham | 1501.5 |
 | 59 | Medfield | 1497.8 |
 | 60 | Nauset | 1495.0 |
@@ -127,11 +115,11 @@ Generated: 2026-12-23 14:13
 | 69 | North Quincy/Quincy | 1474.1 |
 | 70 | New Mission | 1473.4 |
 | 71 | Chelmsford | 1471.7 |
-| 72 | Arlington Catholic | 1470.6 |
-| 73 | Joseph Case | 1469.1 |
-| 74 | Fairhaven | 1466.0 |
-| 75 | Needham | 1462.7 |
-| 76 | Amesbury | 1462.5 |
+| 72 | Joseph Case | 1469.1 |
+| 73 | Fairhaven | 1466.0 |
+| 74 | Needham | 1462.7 |
+| 75 | Amesbury | 1462.5 |
+| 76 | Arlington Catholic | 1459.3 |
 | 77 | Archbishop Williams | 1459.0 |
 | 78 | Reading | 1458.8 |
 | 79 | Quincy | 1455.9 |
@@ -179,7 +167,7 @@ Generated: 2026-12-23 14:13
 | 121 | Framingham | 1313.9 |
 | 122 | Weymouth | 1285.7 |
 | 123 | North Andover | 1248.0 |
-| 124 | Cristo Rey | 1178.4 |
+| 124 | Cristo Rey | 1176.0 |
 
 ## Elo Ratings by Division
 
@@ -192,13 +180,13 @@ Generated: 2026-12-23 14:13
 | 2 | Braintree | 1701.3 | 6 |
 | 3 | Central Catholic | 1646.7 | 10 |
 | 4 | Lowell | 1569.7 | 27 |
-| 5 | Arlington | 1552.1 | 37 |
+| 5 | Arlington | 1552.1 | 36 |
 | 6 | Lexington | 1549.7 | 39 |
 | 7 | Andover | 1538.7 | 44 |
 | 8 | Franklin | 1522.7 | 49 |
 | 9 | Brookline | 1507.0 | 52 |
 | 10 | Taunton | 1476.7 | 66 |
-| 11 | Needham | 1462.7 | 75 |
+| 11 | Needham | 1462.7 | 74 |
 | 12 | Attleboro | 1401.5 | 108 |
 | 13 | Natick | 1369.5 | 117 |
 | 14 | Framingham | 1313.9 | 121 |
@@ -221,7 +209,7 @@ Generated: 2026-12-23 14:13
 | 11 | Marshfield | 1538.1 | 45 |
 | 12 | Billerica | 1535.1 | 46 |
 | 13 | Diman | 1530.0 | 48 |
-| 14 | Essex Tech | 1501.7 | 56 |
+| 14 | Essex Tech | 1501.7 | 57 |
 | 15 | North Quincy/Quincy | 1474.1 | 69 |
 | 16 | Chelmsford | 1471.7 | 71 |
 | 17 | Woburn | 1453.6 | 82 |
@@ -264,7 +252,7 @@ Generated: 2026-12-23 14:13
 
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
-| 1 | St. Mary’s | 1813.0 | 1 |
+| 1 | St. Mary’s | 1826.7 | 1 |
 | 2 | Cardinal Spellman | 1767.7 | 3 |
 | 3 | Foxborough | 1594.7 | 20 |
 | 4 | Pembroke | 1574.0 | 25 |
@@ -280,7 +268,7 @@ Generated: 2026-12-23 14:13
 | 14 | Scituate | 1483.3 | 62 |
 | 15 | Swampscott | 1479.4 | 65 |
 | 16 | Hanover | 1475.2 | 67 |
-| 17 | Arlington Catholic | 1470.6 | 72 |
+| 17 | Arlington Catholic | 1459.3 | 76 |
 | 18 | Archbishop Williams | 1459.0 | 77 |
 | 19 | Bishop Fenwick | 1450.8 | 86 |
 | 20 | Watertown | 1449.0 | 87 |
@@ -293,7 +281,7 @@ Generated: 2026-12-23 14:13
 | 27 | Fontbonne | 1393.0 | 112 |
 | 28 | Danvers | 1375.2 | 115 |
 | 29 | Apponequet | 1326.2 | 119 |
-| 30 | Cristo Rey | 1178.4 | 124 |
+| 30 | Cristo Rey | 1176.0 | 124 |
 
 ### Division 5
 
@@ -308,14 +296,14 @@ Generated: 2026-12-23 14:13
 | 7 | Brighton | 1588.7 | 23 |
 | 8 | Manchester Essex | 1571.7 | 26 |
 | 9 | Green Academy | 1564.5 | 30 |
-| 10 | Wilmington | 1552.1 | 36 |
+| 10 | Wilmington | 1552.1 | 37 |
 | 11 | Triton | 1542.0 | 43 |
 | 12 | North Reading | 1501.7 | 55 |
-| 13 | Winthrop | 1501.7 | 57 |
+| 13 | Winthrop | 1501.7 | 56 |
 | 14 | New Mission | 1473.4 | 70 |
-| 15 | Joseph Case | 1469.1 | 73 |
-| 16 | Fairhaven | 1466.0 | 74 |
-| 17 | Amesbury | 1462.5 | 76 |
+| 15 | Joseph Case | 1469.1 | 72 |
+| 16 | Fairhaven | 1466.0 | 73 |
+| 17 | Amesbury | 1462.5 | 75 |
 | 18 | Martha’s Vineyard | 1455.6 | 80 |
 | 19 | Dighton-Rehoboth | 1454.9 | 81 |
 | 20 | Stoneham | 1451.2 | 85 |

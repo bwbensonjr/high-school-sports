@@ -2,7 +2,7 @@ team,elo,team_id,overall_rank,division,division_status,division_rank
 Newton North,1774.8872135021672,4279,1,1,assigned,1
 Brookline,1757.8203602222525,4059,2,1,assigned,2
 Attleboro,1730.2010229066436,4018,3,1,assigned,3
-St. Mary’s,1712.3120610736103,4374,4,4,assigned,1
+St. Mary’s,1725.3320848228404,4374,4,4,assigned,1
 Stoughton,1686.809282820398,4381,5,3,assigned,1
 O’Bryant,1682.3238043637157,4298,6,4,assigned,2
 Bishop Feehan,1676.8600368250657,4042,7,2,assigned,1
@@ -19,10 +19,10 @@ Snowden/Quincy Upper,1607.0695633529572,4452,17,5,assigned,3
 North Andover,1601.9069851423856,4283,18,2,assigned,2
 Lynnfield,1594.2375830927735,4223,19,5,assigned,4
 Masconomet,1592.9122911411773,4236,20,3,assigned,6
-Cardinal Spellman,1589.2285090314704,4075,21,4,assigned,6
-Latin Academy,1588.7109496129344,4202,22,3,assigned,7
-Franklin,1583.7866779683907,4144,23,1,assigned,4
-Dover-Sherborn,1576.5593487337248,4118,24,4,assigned,7
+Latin Academy,1588.7109496129344,4202,21,3,assigned,7
+Franklin,1583.7866779683907,4144,22,1,assigned,4
+Dover-Sherborn,1576.5593487337248,4118,23,4,assigned,6
+Cardinal Spellman,1576.2084852822402,4075,24,4,assigned,7
 Falmouth,1575.4384336707317,4134,25,4,assigned,8
 Amesbury,1571.470281159199,4007,26,5,assigned,5
 Central Catholic,1570.3803451736526,4081,27,1,assigned,5
@@ -55,39 +55,39 @@ Diman,1517.7665090441694,4115,53,2,assigned,7
 Needham,1513.1415546905557,4272,54,1,assigned,9
 TechBoston,1512.1601292297426,4117,55,5,assigned,11
 Madison Park,1505.526217892202,4225,56,4,assigned,16
-Mashpee,1501.65,4237,57,5,assigned,12
-Concord-Carlisle,1501.65,4097,58,2,assigned,8
+Hopkinton,1501.65,4180,57,2,assigned,8
+Randolph,1501.65,4327,58,5,assigned,12
 Abington,1501.65,4002,59,5,assigned,13
-Bedford,1501.65,4031,60,3,assigned,14
-Rockland,1501.65,4331,61,5,assigned,14
-Randolph,1501.65,4327,62,5,assigned,15
-Norwell,1501.65,4296,63,5,assigned,16
-Middleborough,1501.65,4247,64,4,assigned,17
-Chelsea,1501.65,4086,65,3,assigned,15
-Monomoy,1501.65,4706,66,,unknown,
-Nantucket,1501.65,4265,67,5,assigned,17
-Carver,1501.65,4077,68,5,assigned,18
-Bellingham,1501.65,4033,69,5,assigned,19
-Hull,1501.65,4184,70,5,assigned,20
-Medway,1501.65,4243,71,5,assigned,21
-Ashland,1501.65,4015,72,3,assigned,16
-Cambridge,1501.65,4067,73,1,assigned,10
-Lynn English,1501.65,4221,74,2,assigned,9
-Essex Tech,1501.65,4745,75,2,assigned,10
-North Reading,1501.65,4288,76,5,assigned,22
-Bourne,1501.65,4050,77,5,assigned,23
-Newton South,1501.65,4280,78,1,assigned,11
-Lynn Classical,1501.65,4220,79,3,assigned,17
-Boston Latin,1501.65,4049,80,1,assigned,12
-Lincoln-Sudbury,1501.65,4211,81,2,assigned,11
-Andover,1501.65,4009,82,1,assigned,13
-Westford,1501.65,4421,83,2,assigned,12
-Sandwich,1501.65,4340,84,5,assigned,24
-Wayland,1501.65,4411,85,4,assigned,18
-Weston,1501.65,4423,86,4,assigned,19
-Waltham,1501.65,4405,87,2,assigned,13
-Hopkinton,1501.65,4180,88,2,assigned,14
-Revere,1501.65,4329,89,2,assigned,15
+Revere,1501.65,4329,60,2,assigned,9
+Lynn Classical,1501.65,4220,61,3,assigned,14
+Bedford,1501.65,4031,62,3,assigned,15
+Cambridge,1501.65,4067,63,1,assigned,10
+Rockland,1501.65,4331,64,5,assigned,14
+Mashpee,1501.65,4237,65,5,assigned,15
+Bellingham,1501.65,4033,66,5,assigned,16
+Wayland,1501.65,4411,67,4,assigned,17
+Waltham,1501.65,4405,68,2,assigned,10
+Chelsea,1501.65,4086,69,3,assigned,16
+Medway,1501.65,4243,70,5,assigned,17
+Newton South,1501.65,4280,71,1,assigned,11
+Bourne,1501.65,4050,72,5,assigned,18
+Monomoy,1501.65,4706,73,,unknown,
+Andover,1501.65,4009,74,1,assigned,12
+Essex Tech,1501.65,4745,75,2,assigned,11
+Boston Latin,1501.65,4049,76,1,assigned,13
+Lynn English,1501.65,4221,77,2,assigned,12
+Norwell,1501.65,4296,78,5,assigned,19
+Nantucket,1501.65,4265,79,5,assigned,20
+Sandwich,1501.65,4340,80,5,assigned,21
+North Reading,1501.65,4288,81,5,assigned,22
+Middleborough,1501.65,4247,82,4,assigned,18
+Weston,1501.65,4423,83,4,assigned,19
+Carver,1501.65,4077,84,5,assigned,23
+Lincoln-Sudbury,1501.65,4211,85,2,assigned,13
+Ashland,1501.65,4015,86,3,assigned,17
+Westford,1501.65,4421,87,2,assigned,14
+Concord-Carlisle,1501.65,4097,88,2,assigned,15
+Hull,1501.65,4184,89,5,assigned,24
 Dighton-Rehoboth,1496.6129779661728,4114,90,5,assigned,25
 Beverly,1488.529507200587,4038,91,2,assigned,16
 Nauset,1485.1845615012053,4271,92,4,assigned,20

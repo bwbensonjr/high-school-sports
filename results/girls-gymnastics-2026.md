@@ -1,6 +1,6 @@
 # Girls Gymnastics - 2026 Season
 
-Generated: 2026-12-23 14:13
+Generated: 2026-12-24 14:15
 
 ## Upcoming Games
 
@@ -11,18 +11,18 @@ Generated: 2026-12-23 14:13
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-23 | Hingham/Hull | 134 | Cohasset/Norwell | 117 | +11.8 | +16.3 |
 | 2026-12-22 | Newton North | 145 | Natick | 127 | +12.7 | +18.1 |
 | 2026-12-21 | Newton North | 144 | Newton South | 124 | +15.5 | +19.8 |
 | 2026-12-20 | Masconomet | 135 | Danvers | 128 | +2.0 | +7.4 |
 | 2026-12-18 | Marshfield | 127 | Plymouth North/South | 117 | +6.9 | +9.8 |
-| 2026-12-16 | Central Catholic | 138 | Billerica | 129 | +8.0 | +8.8 |
 
 ## Current Elo Ratings
 
 | Rank | Team | Elo Rating |
 |------|------|------------|
 | 1 | Newton North | 1744.2 |
-| 2 | Hingham/Hull | 1682.9 |
+| 2 | Hingham/Hull | 1696.1 |
 | 3 | Central Catholic | 1665.6 |
 | 4 | Andover | 1616.3 |
 | 5 | Marshfield | 1595.5 |
@@ -75,9 +75,9 @@ Generated: 2026-12-23 14:13
 | 52 | Bishop Fenwick | 1450.4 |
 | 53 | Norton | 1446.3 |
 | 54 | Needham | 1444.6 |
-| 55 | Cohasset/Norwell | 1437.4 |
-| 56 | Plymouth North/South | 1435.3 |
-| 57 | Framingham | 1426.3 |
+| 55 | Plymouth North/South | 1435.3 |
+| 56 | Framingham | 1426.3 |
+| 57 | Cohasset/Norwell | 1424.2 |
 | 58 | Hanover | 1398.0 |
 | 59 | Scituate | 1379.1 |
 | 60 | Newton South | 1376.8 |
@@ -128,7 +128,7 @@ Generated: 2026-12-23 14:13
 | Division Rank | Team | Elo Rating | Overall Rank |
 |---------------|------|------------|--------------|
 | 1 | Newton North | 1744.2 | 1 |
-| 2 | Hingham/Hull | 1682.9 | 2 |
+| 2 | Hingham/Hull | 1696.1 | 2 |
 | 3 | Marshfield | 1595.5 | 5 |
 | 4 | Mansfield | 1543.8 | 13 |
 | 5 | Brockton/Spellman/Stoughton | 1540.1 | 15 |
@@ -150,9 +150,9 @@ Generated: 2026-12-23 14:13
 | 21 | Natick | 1451.4 | 51 |
 | 22 | Norton | 1446.3 | 53 |
 | 23 | Needham | 1444.6 | 54 |
-| 24 | Cohasset/Norwell | 1437.4 | 55 |
-| 25 | Plymouth North/South | 1435.3 | 56 |
-| 26 | Framingham | 1426.3 | 57 |
+| 24 | Plymouth North/South | 1435.3 | 55 |
+| 25 | Framingham | 1426.3 | 56 |
+| 26 | Cohasset/Norwell | 1424.2 | 57 |
 | 27 | Hanover | 1398.0 | 58 |
 | 28 | Scituate | 1379.1 | 59 |
 
