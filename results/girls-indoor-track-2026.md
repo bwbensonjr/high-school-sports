@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-24 14:15
+Generated: 2026-12-25 14:12
 
 ## Upcoming Games
 
@@ -11,34 +11,21 @@ Generated: 2026-12-24 14:15
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-12-23 | St. Mary’s | 98 | Cristo Rey | 0 | +27.8 | +98.0 |
 | 2026-12-23 | St. Mary’s | 75 | Arlington Catholic | 24 | +15.7 | +51.0 |
-| 2026-12-22 | Bishop Fenwick | 63 | Arlington Catholic | 0 | -2.4 | +63.0 |
-| 2026-12-22 | Central Catholic | 58 | Chelmsford | 42 | +7.2 | +16.0 |
-| 2026-12-22 | Cristo Rey | 9 | Arlington Catholic | 58 | -7.2 | -49.0 |
-| 2026-12-22 | Archbishop Williams | 41 | Malden Catholic | 58 | +2.0 | -17.0 |
-| 2026-12-22 | Bishop Fenwick | 37 | Fontbonne | 43 | +7.8 | -6.0 |
-| 2026-12-22 | Archbishop Williams | 26 | Cardinal Spellman | 73 | -5.5 | -47.0 |
-| 2026-12-22 | Malden Catholic | 24 | Cardinal Spellman | 55 | -3.8 | -31.0 |
-| 2026-12-22 | Arlington Catholic | 24 | St. Mary’s | 75 | -11.4 | -51.0 |
-| 2026-12-22 | Cristo Rey | 5 | St. Mary’s | 98 | -20.9 | -93.0 |
-| 2026-12-22 | Billerica | 78 | North Andover | 21 | +12.0 | +57.0 |
-| 2026-12-22 | Lowell | 77 | North Andover | 23 | +12.8 | +54.0 |
+| 2026-12-23 | St. Mary’s | 98 | Cristo Rey | 0 | +27.8 | +98.0 |
 | 2026-12-22 | Bishop Fenwick | 37 | Ursuline | 43 | +5.1 | -6.0 |
+| 2026-12-22 | Bishop Fenwick | 63 | Arlington Catholic | 0 | -2.4 | +63.0 |
+| 2026-12-22 | Lowell | 77 | North Andover | 23 | +12.8 | +54.0 |
+| 2026-12-22 | Billerica | 78 | North Andover | 21 | +12.0 | +57.0 |
+| 2026-12-22 | Cristo Rey | 5 | St. Mary’s | 98 | -20.9 | -93.0 |
+| 2026-12-22 | Arlington Catholic | 24 | St. Mary’s | 75 | -11.4 | -51.0 |
+| 2026-12-22 | Malden Catholic | 24 | Cardinal Spellman | 55 | -3.8 | -31.0 |
+| 2026-12-22 | Archbishop Williams | 26 | Cardinal Spellman | 73 | -5.5 | -47.0 |
+| 2026-12-22 | Bishop Fenwick | 37 | Fontbonne | 43 | +7.8 | -6.0 |
+| 2026-12-22 | Archbishop Williams | 41 | Malden Catholic | 58 | +2.0 | -17.0 |
+| 2026-12-22 | Cristo Rey | 9 | Arlington Catholic | 58 | -7.2 | -49.0 |
+| 2026-12-22 | Central Catholic | 58 | Chelmsford | 42 | +7.2 | +16.0 |
 | 2026-12-21 | Bishop Feehan | 82 | Diman | 14 | +6.2 | +68.0 |
-| 2026-12-17 | Natick | 23 | Wellesley | 77 | -8.4 | -54.0 |
-| 2026-12-17 | Danvers | 24 | Masconomet | 24 | -4.5 | -0.5 |
-| 2026-12-17 | Millis | 13 | Dedham | 75 | +1.6 | -62.0 |
-| 2026-12-17 | Norwood | 42 | Medfield | 53 | +3.3 | -11.0 |
-| 2026-12-17 | Amesbury | 38 | Ipswich | 61 | -3.8 | -23.0 |
-| 2026-12-17 | Swampscott | 28 | Danvers | 24 | +4.6 | +4.5 |
-| 2026-12-17 | Swampscott | 28 | Masconomet | 24 | -3.6 | +4.0 |
-| 2026-12-17 | Apponequet | 34 | Old Rochester | 65 | -7.6 | -31.0 |
-| 2026-12-17 | Somerset Berkley | 58 | Dighton-Rehoboth | 42 | +6.6 | +16.0 |
-| 2026-12-17 | Brookline | 48 | Braintree | 52 | -4.4 | -4.0 |
-| 2026-12-17 | Framingham | 19 | Newton North | 77 | -15.8 | -58.0 |
-| 2026-12-17 | Weymouth | 45 | Milton | 55 | -8.9 | -10.0 |
-| 2026-12-17 | Walpole | 40 | Needham | 60 | -0.0 | -20.0 |
 
 ## Current Elo Ratings
 
@@ -79,8 +66,8 @@ Generated: 2026-12-24 14:15
 | 33 | Malden Catholic | 1559.0 |
 | 34 | Gloucester | 1556.8 |
 | 35 | Wakefield | 1554.3 |
-| 36 | Arlington | 1552.1 |
-| 37 | Wilmington | 1552.1 |
+| 36 | Wilmington | 1552.1 |
+| 37 | Arlington | 1552.1 |
 | 38 | Norton | 1551.4 |
 | 39 | Lexington | 1549.7 |
 | 40 | North Quincy | 1547.4 |
@@ -180,7 +167,7 @@ Generated: 2026-12-24 14:15
 | 2 | Braintree | 1701.3 | 6 |
 | 3 | Central Catholic | 1646.7 | 10 |
 | 4 | Lowell | 1569.7 | 27 |
-| 5 | Arlington | 1552.1 | 36 |
+| 5 | Arlington | 1552.1 | 37 |
 | 6 | Lexington | 1549.7 | 39 |
 | 7 | Andover | 1538.7 | 44 |
 | 8 | Franklin | 1522.7 | 49 |
@@ -296,7 +283,7 @@ Generated: 2026-12-24 14:15
 | 7 | Brighton | 1588.7 | 23 |
 | 8 | Manchester Essex | 1571.7 | 26 |
 | 9 | Green Academy | 1564.5 | 30 |
-| 10 | Wilmington | 1552.1 | 37 |
+| 10 | Wilmington | 1552.1 | 36 |
 | 11 | Triton | 1542.0 | 43 |
 | 12 | North Reading | 1501.7 | 55 |
 | 13 | Winthrop | 1501.7 | 56 |

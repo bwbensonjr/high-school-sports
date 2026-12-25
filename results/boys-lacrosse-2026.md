@@ -1,6 +1,6 @@
 # Boys Lacrosse - 2026 Season
 
-Generated: 2026-12-24 14:15
+Generated: 2026-12-25 14:12
 
 ## Upcoming Games
 
@@ -162,9 +162,9 @@ Generated: 2026-12-24 14:15
 | 144 | Xaverian | 1501.7 |
 | 145 | Latin Academy | 1500.0 |
 | 146 | Everett | 1500.0 |
-| 147 | St. Anthony’s (N.Y.) | 1500.0 |
-| 148 | Mashpee | 1500.0 |
-| 149 | Bourne | 1500.0 |
+| 147 | Mashpee | 1500.0 |
+| 148 | Bourne | 1500.0 |
+| 149 | St. Anthony’s (N.Y.) | 1500.0 |
 | 150 | Bancroft | 1499.6 |
 | 151 | Wilmington | 1497.2 |
 | 152 | Arlington | 1493.4 |
@@ -505,8 +505,8 @@ Generated: 2026-12-24 14:15
 | 14 | Hoosac Valley | 1567.5 | 111 |
 | 15 | Sandwich | 1559.0 | 119 |
 | 16 | Monson | 1557.7 | 120 |
-| 17 | Mashpee | 1500.0 | 148 |
-| 18 | Bourne | 1500.0 | 149 |
+| 17 | Mashpee | 1500.0 | 147 |
+| 18 | Bourne | 1500.0 | 148 |
 | 19 | Nipmuc | 1492.8 | 153 |
 | 20 | South Hadley | 1463.1 | 166 |
 | 21 | Dennis-Yarmouth | 1462.3 | 168 |
@@ -584,7 +584,7 @@ Non-MIAA opponents and teams without a known division.
 | Providence Country Day | 1520.8 | 138 | non-member |
 | Latin Academy | 1500.0 | 145 | unknown |
 | Everett | 1500.0 | 146 | unknown |
-| St. Anthony’s (N.Y.) | 1500.0 | 147 | non-member |
+| St. Anthony’s (N.Y.) | 1500.0 | 149 | non-member |
 | Bancroft | 1499.6 | 150 | non-member |
 | Ward Melville (N.Y.) | 1489.2 | 154 | non-member |
 | Glastonbury (Conn.) | 1483.4 | 156 | non-member |

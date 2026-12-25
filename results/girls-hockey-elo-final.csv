@@ -18,9 +18,9 @@ NSA,1816.7321534538019,4343,16,2,assigned,5
 Beverly/Danvers,1815.659496513816,4038,17,1,assigned,11
 Medfield,1805.4730982449432,4241,18,2,assigned,6
 Pembroke,1802.32173136546,4308,19,2,assigned,7
-Canton,1797.287017850117,4071,20,2,assigned,8
-Auburn,1793.835078007921,4019,21,2,assigned,9
-Hingham,1791.4136476344547,4171,22,1,assigned,12
+Hingham,1798.2396776404648,4171,20,1,assigned,12
+Canton,1797.287017850117,4071,21,2,assigned,8
+Auburn,1793.835078007921,4019,22,2,assigned,9
 Loomis Chaffee (Conn.),1775.683103121954,4215,23,,non-member,
 Natick,1764.935387468594,4270,24,1,assigned,13
 Sandwich,1764.1930084959856,4340,25,2,assigned,10
@@ -66,15 +66,15 @@ Taft,1514.248505345131,4386,64,,non-member,
 Shawsheen/Bedford/Lowell,1513.5925201049527,4346,65,1,assigned,27
 Marshfield,1509.6610550476769,4234,66,2,assigned,16
 Deerfield,1507.9580279366176,4110,67,,non-member,
-Suffield (Conn.),1501.65,5043,68,,unknown,
-Chariho (R.I.),1501.65,4778,69,,unknown,
-Northfield Mt. Hermon,1501.65,4294,70,,non-member,
-Proctor,1501.65,4321,71,,non-member,
-Canton (Conn.),1501.65,4941,72,,unknown,
-Vermont Academy,1501.65,4399,73,,non-member,
-Bellows Free Academy (Vt.),1501.65,4730,74,,unknown,
-Millbrook (N.Y.),1501.65,4616,75,,non-member,
-Tewksbury,1501.65,4389,76,,unknown,
+Vermont Academy,1501.65,4399,68,,non-member,
+Suffield (Conn.),1501.65,5043,69,,unknown,
+Canton (Conn.),1501.65,4941,70,,unknown,
+Bellows Free Academy (Vt.),1501.65,4730,71,,unknown,
+Northfield Mt. Hermon,1501.65,4294,72,,non-member,
+Millbrook (N.Y.),1501.65,4616,73,,non-member,
+Tewksbury,1501.65,4389,74,,unknown,
+Chariho (R.I.),1501.65,4778,75,,unknown,
+Proctor,1501.65,4321,76,,non-member,
 Boston Latin,1499.058186094561,4049,77,1,assigned,28
 Mount St. Charles (R.I.),1498.2087972075637,4488,78,,non-member,
 Darien (Conn.),1485.5045249019313,4668,79,,non-member,
@@ -110,8 +110,8 @@ Newton Country Day,1423.628853173212,4278,108,,non-member,
 Norwell,1416.1524671980228,4296,109,,unknown,
 Brewster Academy,1413.3404063638905,4052,110,,non-member,
 Ursuline,1412.1345663638037,4448,111,1,assigned,32
-Weymouth,1411.9535958387196,4425,112,1,assigned,33
-Barnstable,1410.8281565249372,4024,113,2,assigned,23
+Barnstable,1410.8281565249372,4024,112,2,assigned,23
+Weymouth,1405.1275658327095,4425,113,1,assigned,33
 Acton-Boxboro,1394.4083000311432,4003,114,1,assigned,34
 East Catholic (Conn.),1394.119371856453,4834,115,,non-member,
 Middlesex,1390.9389778522545,4248,116,,non-member,

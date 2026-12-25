@@ -1,6 +1,6 @@
 # Baseball - 2026 Season
 
-Generated: 2026-12-24 14:15
+Generated: 2026-12-25 14:12
 
 ## Upcoming Games
 
@@ -197,13 +197,13 @@ Generated: 2026-12-24 14:15
 | 179 | Maimonides | 1502.7 |
 | 180 | Norton | 1500.7 |
 | 181 | North Andover | 1500.4 |
-| 182 | Londonderry (N.H.) | 1500.0 |
-| 183 | Cristo Rey | 1500.0 |
-| 184 | Sturgis East | 1500.0 |
-| 185 | South Shore Christian | 1500.0 |
+| 182 | South Shore Christian | 1500.0 |
+| 183 | Portsmouth (R.I.) | 1500.0 |
+| 184 | Cristo Rey | 1500.0 |
+| 185 | KIPP | 1500.0 |
 | 186 | Cape Cod Academy | 1500.0 |
-| 187 | KIPP | 1500.0 |
-| 188 | Portsmouth (R.I.) | 1500.0 |
+| 187 | Sturgis East | 1500.0 |
+| 188 | Londonderry (N.H.) | 1500.0 |
 | 189 | Upper Cape | 1500.0 |
 | 190 | Pembroke | 1498.2 |
 | 191 | Canton | 1497.5 |
@@ -765,12 +765,12 @@ Non-MIAA opponents and teams without a known division.
 | Rivers | 1510.4 | 172 | non-member |
 | Bancroft | 1509.6 | 173 | non-member |
 | Archbishop Stepinac (N.Y.) | 1508.7 | 176 | non-member |
-| Londonderry (N.H.) | 1500.0 | 182 | non-member |
-| Cristo Rey | 1500.0 | 183 | unknown |
-| Sturgis East | 1500.0 | 184 | unknown |
-| South Shore Christian | 1500.0 | 185 | non-member |
-| KIPP | 1500.0 | 187 | unknown |
-| Portsmouth (R.I.) | 1500.0 | 188 | non-member |
+| South Shore Christian | 1500.0 | 182 | non-member |
+| Portsmouth (R.I.) | 1500.0 | 183 | non-member |
+| Cristo Rey | 1500.0 | 184 | unknown |
+| KIPP | 1500.0 | 185 | unknown |
+| Sturgis East | 1500.0 | 187 | unknown |
+| Londonderry (N.H.) | 1500.0 | 188 | non-member |
 | Beaver Country Day | 1494.4 | 193 | non-member |
 | Millbrook (N.Y.) | 1491.1 | 198 | non-member |
 | Landmark | 1489.6 | 199 | non-member |

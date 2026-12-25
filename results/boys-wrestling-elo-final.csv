@@ -1,7 +1,7 @@
 team,elo,team_id,overall_rank,division,division_status,division_rank
 Triton,1779.7547278612594,4395,1,N 3,assigned,1
 Roxbury Latin,1698.5318739445363,4334,2,,non-member,
-Wayland,1660.8772333381335,4411,3,C 2,assigned,1
+Wayland,1686.0470552076474,4411,3,C 2,assigned,1
 Scituate,1636.7827678171318,4343,4,S 3,assigned,1
 Holliston,1636.4657412948898,4174,5,C 3,assigned,1
 Gloucester,1635.652333100752,4150,6,N 3,assigned,2
@@ -62,60 +62,60 @@ Latin Academy,1516.54206605319,4202,60,C 2,assigned,3
 Tyngsborough/Dracut,1513.0770710478748,4397,61,N 3,assigned,6
 Middleborough,1507.7236710701425,4247,62,S 3,assigned,6
 Concord-Carlisle,1504.048897005584,4097,63,C 2,assigned,4
-Ludlow,1500.0,4218,64,C 3,assigned,6
-Wellesley,1500.0,4413,65,CM 1,assigned,6
-Stoughton,1500.0,4381,66,S 2,assigned,5
-Quabbin,1500.0,4325,67,C 3,assigned,7
-South Hadley,1500.0,4353,68,C 3,assigned,8
-Hanover,1500.0,4164,69,S 3,assigned,7
-North Attleborough,1500.0,4284,70,C 2,assigned,5
-Natick,1500.0,4270,71,WC 1,assigned,5
-Lincoln-Sudbury,1500.0,4211,72,WC 1,assigned,6
-Hampden Charter East,1500.0,4712,73,C 3,assigned,9
-Milford,1500.0,4249,74,C 2,assigned,6
-Northbridge,1500.0,4292,75,W 2,assigned,3
-Mt. Everett,1500.0,4533,76,W 3,assigned,1
-Greater Lawrence,1500.0,4154,77,N 1,assigned,7
-Toll Gate (R.I.),1500.0,4836,78,,non-member,
-Southeastern,1500.0,4358,79,S 1,assigned,7
-Belmont,1500.0,4034,80,CM 1,assigned,7
-Franklin County Tech,1500.0,4145,81,W 3,assigned,2
-Athol,1500.0,4017,82,C 3,assigned,10
-Simsbury (Conn.),1500.0,4700,83,,non-member,
-Lexington,1500.0,4209,84,CM 1,assigned,8
-Lowell,1500.0,4216,85,N 1,assigned,8
-Bristol-Plymouth,1500.0,4057,86,S 1,assigned,8
-Monument Mtn.,1500.0,4260,87,W 3,assigned,3
-Newton North,1500.0,4279,88,CM 1,assigned,9
-West Springfield,1500.0,4417,89,W 2,assigned,4
-Silver Lake,1500.0,4349,90,S 2,assigned,6
-Mt. Greylock/McCann Tech,1500.0,4262,91,W 3,assigned,4
-Plymouth South,1500.0,4316,92,S 2,assigned,7
-Chicopee,1500.0,4088,93,W 2,assigned,5
-Taconic,1500.0,4385,94,W 3,assigned,5
-Mansfield,1500.0,4230,95,S 2,assigned,8
-Salem (N.H.),1500.0,4337,96,,non-member,
-Attleboro,1500.0,4018,97,,unknown,
-Westfield/Westfield Tech,1500.0,4419,98,W 2,assigned,6
-South Shore Voc-Tech,1500.0,4356,99,S 3,assigned,8
-Nashua South (N.H.),1500.0,4579,100,,non-member,
-Pioneer Valley Chinese Immersion,1500.0,4955,101,,unknown,
-Holyoke,1500.0,4176,102,W 3,assigned,6
-Somerset Berkley,1500.0,4350,103,S 2,assigned,9
-Springfield International,1500.0,4480,104,W 3,assigned,7
-Putnam,1500.0,4362,105,W 2,assigned,7
-Pathfinder,1500.0,4305,106,C 3,assigned,11
-Frontier,1500.0,4146,107,W 3,assigned,8
-Longmeadow,1500.0,4214,108,W 2,assigned,8
-Excel Academy,1500.0,4969,109,N 3,assigned,7
-Springfield Central,1500.0,4360,110,WC 1,assigned,7
-Tri-County,1500.0,4392,111,C 2,assigned,7
-Tewksbury,1497.6097811062803,4389,112,N 3,assigned,8
-Lexington Christian,1492.9723573054487,4210,113,,non-member,
-Nashoba,1490.1477051339582,4267,114,N 2,assigned,6
-Worcester Tech,1480.535027508743,4445,115,W 2,assigned,9
-Sandwich,1476.8539338060652,4340,116,S 3,assigned,9
-Malden/Everett,1475.393654515229,4227,117,CM 1,assigned,10
+Natick,1500.0,4270,64,WC 1,assigned,5
+Franklin County Tech,1500.0,4145,65,W 3,assigned,1
+Lexington,1500.0,4209,66,CM 1,assigned,6
+Nashua South (N.H.),1500.0,4579,67,,non-member,
+Westfield/Westfield Tech,1500.0,4419,68,W 2,assigned,3
+Quabbin,1500.0,4325,69,C 3,assigned,6
+Newton North,1500.0,4279,70,CM 1,assigned,7
+Ludlow,1500.0,4218,71,C 3,assigned,7
+Springfield Central,1500.0,4360,72,WC 1,assigned,6
+Monument Mtn.,1500.0,4260,73,W 3,assigned,2
+Northbridge,1500.0,4292,74,W 2,assigned,4
+Hanover,1500.0,4164,75,S 3,assigned,7
+North Attleborough,1500.0,4284,76,C 2,assigned,5
+Athol,1500.0,4017,77,C 3,assigned,8
+Hampden Charter East,1500.0,4712,78,C 3,assigned,9
+Plymouth South,1500.0,4316,79,S 2,assigned,5
+Lowell,1500.0,4216,80,N 1,assigned,7
+South Hadley,1500.0,4353,81,C 3,assigned,10
+Excel Academy,1500.0,4969,82,N 3,assigned,7
+Milford,1500.0,4249,83,C 2,assigned,6
+Belmont,1500.0,4034,84,CM 1,assigned,8
+Springfield International,1500.0,4480,85,W 3,assigned,3
+Somerset Berkley,1500.0,4350,86,S 2,assigned,6
+South Shore Voc-Tech,1500.0,4356,87,S 3,assigned,8
+Pioneer Valley Chinese Immersion,1500.0,4955,88,,unknown,
+Simsbury (Conn.),1500.0,4700,89,,non-member,
+Chicopee,1500.0,4088,90,W 2,assigned,5
+Silver Lake,1500.0,4349,91,S 2,assigned,7
+West Springfield,1500.0,4417,92,W 2,assigned,6
+Mt. Everett,1500.0,4533,93,W 3,assigned,4
+Holyoke,1500.0,4176,94,W 3,assigned,5
+Southeastern,1500.0,4358,95,S 1,assigned,7
+Stoughton,1500.0,4381,96,S 2,assigned,8
+Longmeadow,1500.0,4214,97,W 2,assigned,7
+Taconic,1500.0,4385,98,W 3,assigned,6
+Bristol-Plymouth,1500.0,4057,99,S 1,assigned,8
+Mt. Greylock/McCann Tech,1500.0,4262,100,W 3,assigned,7
+Salem (N.H.),1500.0,4337,101,,non-member,
+Greater Lawrence,1500.0,4154,102,N 1,assigned,8
+Mansfield,1500.0,4230,103,S 2,assigned,9
+Putnam,1500.0,4362,104,W 2,assigned,8
+Frontier,1500.0,4146,105,W 3,assigned,8
+Attleboro,1500.0,4018,106,,unknown,
+Wellesley,1500.0,4413,107,CM 1,assigned,9
+Pathfinder,1500.0,4305,108,C 3,assigned,11
+Tri-County,1500.0,4392,109,C 2,assigned,7
+Toll Gate (R.I.),1500.0,4836,110,,non-member,
+Tewksbury,1497.6097811062803,4389,111,N 3,assigned,8
+Lexington Christian,1492.9723573054487,4210,112,,non-member,
+Nashoba,1490.1477051339582,4267,113,N 2,assigned,6
+Worcester Tech,1480.535027508743,4445,114,W 2,assigned,9
+Sandwich,1476.8539338060652,4340,115,S 3,assigned,9
+Malden/Everett,1475.393654515229,4227,116,CM 1,assigned,10
+Lincoln-Sudbury,1474.830178130486,4211,117,WC 1,assigned,7
 Oliver Ames,1474.4495047695843,4302,118,S 2,assigned,10
 Braintree,1473.2664781259105,4051,119,S 1,assigned,9
 Franklin,1473.2204626510488,4144,120,WC 1,assigned,8
