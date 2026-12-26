@@ -1,6 +1,6 @@
 # Fall Girls Swimming - 2026 Season
 
-Generated: 2026-12-25 14:12
+Generated: 2026-12-26 13:37
 
 ## Upcoming Games
 
@@ -17,26 +17,15 @@ Generated: 2026-12-25 14:12
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-12-22 | Ipswich | 64 | Triton | 96 | +4.7 | -32.0 |
-| 2026-12-22 | Shrewsbury | 91 | Grafton | 84 | -1.4 | +7.0 |
-| 2026-12-22 | Silver Lake/Whitman-Hanson | 47 | Hingham/Cohasset | 120 | -1.4 | -73.0 |
-| 2026-12-22 | Belchertown | 85 | Westfield/Westfield Tech | 81 | +5.0 | +4.0 |
-| 2026-12-22 | Concord-Carlisle | 99 | Westford | 82 | +22.0 | +17.0 |
-| 2026-12-22 | Bedford | 78 | Newton South | 92 | +9.1 | -14.0 |
-| 2026-12-22 | Nashoba | 92 | Tantasqua | 88 | +5.9 | +4.0 |
 | 2026-12-22 | Durfee | 72 | Taunton | 90 | -19.3 | -18.0 |
+| 2026-12-22 | Nashoba | 92 | Tantasqua | 88 | +5.9 | +4.0 |
+| 2026-12-22 | Bedford | 78 | Newton South | 92 | +9.1 | -14.0 |
+| 2026-12-22 | Concord-Carlisle | 99 | Westford | 82 | +22.0 | +17.0 |
+| 2026-12-22 | Belchertown | 85 | Westfield/Westfield Tech | 81 | +5.0 | +4.0 |
+| 2026-12-22 | Silver Lake/Whitman-Hanson | 47 | Hingham/Cohasset | 120 | -1.4 | -73.0 |
+| 2026-12-22 | Shrewsbury | 91 | Grafton | 84 | -1.4 | +7.0 |
+| 2026-12-22 | Ipswich | 64 | Triton | 96 | +4.7 | -32.0 |
 | 2026-12-21 | Algonquin | 73 | Gardner | 100 | +11.1 | -27.0 |
-| 2026-12-18 | Martha’s Vineyard | 79 | Barnstable | 83 | +7.3 | -4.0 |
-| 2026-12-18 | Lincoln-Sudbury | 89 | Newton South | 86 | +0.7 | +3.0 |
-| 2026-12-18 | Belmont | 97 | Wellesley | 83 | -11.2 | +14.0 |
-| 2026-12-18 | Apponequet | 53 | Bishop Feehan | 115 | +1.5 | -62.0 |
-| 2026-12-18 | Shrewsbury | 64 | Gardner | 103 | +1.2 | -39.0 |
-| 2026-12-18 | Chicopee Comp | 109 | Turners Falls | 53 | +0.0 | +56.0 |
-| 2026-12-18 | Springfield Central | 89 | Agawam | 42 | +9.8 | +47.0 |
-| 2026-12-18 | Milford | 64 | Attleboro | 88 | +14.5 | -24.0 |
-| 2026-12-18 | Taunton | 43 | Sharon | 51 | +3.6 | -8.0 |
-| 2026-12-18 | Wachusett | 109 | Grafton | 57 | +0.6 | +52.0 |
-| 2026-12-18 | Bishop Feehan | 115 | Apponequet | 53 | +21.5 | +62.0 |
 
 ## Current Elo Ratings
 
@@ -99,22 +88,22 @@ Generated: 2026-12-25 14:12
 | 55 | Mansfield | 1509.9 |
 | 56 | Acton-Boxborough | 1504.6 |
 | 57 | Barnstable | 1504.5 |
-| 58 | Duggan Academy | 1501.7 |
-| 59 | Bromfield | 1501.7 |
-| 60 | Ashland | 1501.7 |
-| 61 | Worcester | 1501.7 |
-| 62 | Minnechaug | 1501.7 |
-| 63 | North Reading/Wilmington | 1501.7 |
-| 64 | Palmer | 1501.7 |
+| 58 | Brockton | 1501.7 |
+| 59 | Weston (Conn) | 1501.7 |
+| 60 | Worcester | 1501.7 |
+| 61 | Bromfield | 1501.7 |
+| 62 | Duggan Academy | 1501.7 |
+| 63 | Lynnfield | 1501.7 |
+| 64 | King Philip | 1501.7 |
 | 65 | Wilmington | 1501.7 |
-| 66 | Weston (Conn) | 1501.7 |
-| 67 | Brockton | 1501.7 |
-| 68 | East Longmeadow | 1501.7 |
-| 69 | Lynnfield | 1501.7 |
-| 70 | Deerfield | 1501.7 |
+| 66 | North Reading/Wilmington | 1501.7 |
+| 67 | Palmer | 1501.7 |
+| 68 | Ashland | 1501.7 |
+| 69 | East Longmeadow | 1501.7 |
+| 70 | Northampton/Smith Voc. | 1501.7 |
 | 71 | Dover-Sherborn | 1501.7 |
-| 72 | Northampton/Smith Voc. | 1501.7 |
-| 73 | King Philip | 1501.7 |
+| 72 | Deerfield | 1501.7 |
+| 73 | Minnechaug | 1501.7 |
 | 74 | Needham | 1501.5 |
 | 75 | Attleboro | 1498.0 |
 | 76 | Easthampton/Hampshire | 1495.4 |
@@ -280,22 +269,22 @@ Non-MIAA opponents and teams without a known division.
 | Westford | 1511.7 | 54 | unknown |
 | Mansfield | 1509.9 | 55 | unknown |
 | Barnstable | 1504.5 | 57 | unknown |
-| Duggan Academy | 1501.7 | 58 | unknown |
-| Bromfield | 1501.7 | 59 | unknown |
-| Ashland | 1501.7 | 60 | unknown |
-| Worcester | 1501.7 | 61 | unknown |
-| Minnechaug | 1501.7 | 62 | unknown |
-| North Reading/Wilmington | 1501.7 | 63 | unknown |
-| Palmer | 1501.7 | 64 | unknown |
+| Brockton | 1501.7 | 58 | unknown |
+| Weston (Conn) | 1501.7 | 59 | unknown |
+| Worcester | 1501.7 | 60 | unknown |
+| Bromfield | 1501.7 | 61 | unknown |
+| Duggan Academy | 1501.7 | 62 | unknown |
+| Lynnfield | 1501.7 | 63 | unknown |
+| King Philip | 1501.7 | 64 | unknown |
 | Wilmington | 1501.7 | 65 | unknown |
-| Weston (Conn) | 1501.7 | 66 | unknown |
-| Brockton | 1501.7 | 67 | unknown |
-| East Longmeadow | 1501.7 | 68 | unknown |
-| Lynnfield | 1501.7 | 69 | unknown |
-| Deerfield | 1501.7 | 70 | non-member |
+| North Reading/Wilmington | 1501.7 | 66 | unknown |
+| Palmer | 1501.7 | 67 | unknown |
+| Ashland | 1501.7 | 68 | unknown |
+| East Longmeadow | 1501.7 | 69 | unknown |
+| Northampton/Smith Voc. | 1501.7 | 70 | unknown |
 | Dover-Sherborn | 1501.7 | 71 | unknown |
-| Northampton/Smith Voc. | 1501.7 | 72 | unknown |
-| King Philip | 1501.7 | 73 | unknown |
+| Deerfield | 1501.7 | 72 | non-member |
+| Minnechaug | 1501.7 | 73 | unknown |
 | Attleboro | 1498.0 | 75 | unknown |
 | Easthampton/Hampshire | 1495.4 | 76 | unknown |
 | Newton South | 1495.1 | 77 | unknown |

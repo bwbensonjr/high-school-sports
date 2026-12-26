@@ -1904,12 +1904,12 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-14,164069,FINAL,Hudson,4182,4,1,Abington,4002,1,0,Quinn,South Shore,6:00 P.M.,,0,,,,
 2026-12-14,164072,FINAL,Medford,4242,3,0,Lowell,4216,4,1,Greater Boston,Merrimack Valley/Dual County,7:00 P.M.,1.0,0,,,"Tsongas Center, Lowell","Tsongas Center, Lowell"
 2026-12-14,168025,UPCOMING,Lowell,4216,,,Leominster,4208,,,Merrimack Valley/Dual County,Roy,7:00 P.M.,,0,,,,"Tsongas Center, Lowell"
-2026-12-15,164075,FINAL,Blue Hills,4047,5.0,1.0,Tri-County,4392,4.0,0.0,Mayflower,Mayflower,6:00 P.M.,,0,,,,
-2026-12-15,164078,FINAL,Wakefield,4402,4.0,1.0,Woburn,4438,1.0,0.0,Middlesex,Middlesex,6:00 P.M.,,0,,,,
-2026-12-15,164081,FINAL,Andover,4009,1.0,0.0,Lincoln-Sudbury,4211,3.0,1.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:10 P.M.,,0,,,,
-2026-12-15,164084,FINAL,Minnechaug,4254,4.0,0.0,Westfield,4419,6.0,1.0,Berry Division,Berry Division,8:00 P.M.,,0,,,,
-2026-12-15,168026,FINAL,Lowell,4216,0.0,0.0,Leominster,4208,4.0,1.0,Merrimack Valley/Dual County,Roy,7:00 P.M.,,0,,,,"Tsongas Center, Lowell"
-2026-12-15,168029,FINAL,Medford,4242,1.0,0.0,Worcester,4066,8.0,1.0,Greater Boston,CMAC,5:00 P.M.,,0,,,"Tsongas Center, Lowell","Tsongas Center, Lowell"
+2026-12-15,164075,FINAL,Blue Hills,4047,5,1,Tri-County,4392,4,0,Mayflower,Mayflower,6:00 P.M.,,0,,,,
+2026-12-15,164078,FINAL,Wakefield,4402,4,1,Woburn,4438,1,0,Middlesex,Middlesex,6:00 P.M.,,0,,,,
+2026-12-15,164081,FINAL,Andover,4009,1,0,Lincoln-Sudbury,4211,3,1,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:10 P.M.,,0,,,,
+2026-12-15,164084,FINAL,Minnechaug,4254,4,0,Westfield,4419,6,1,Berry Division,Berry Division,8:00 P.M.,,0,,,,
+2026-12-15,168026,FINAL,Lowell,4216,0,0,Leominster,4208,4,1,Merrimack Valley/Dual County,Roy,7:00 P.M.,,0,,,,"Tsongas Center, Lowell"
+2026-12-15,168029,FINAL,Medford,4242,1,0,Worcester,4066,8,1,Greater Boston,CMAC,5:00 P.M.,,0,,,"Tsongas Center, Lowell","Tsongas Center, Lowell"
 2026-12-16,164087,FINAL,Oakmont,4299,7.0,1.0,Grafton,4153,1.0,0.0,Coughlin,Mid-Wach,6:00 P.M.,,0,,,,
 2026-12-16,164090,FINAL,Watertown,4409,4.0,1.0,Belmont,4034,2.0,0.0,Middlesex,Middlesex,7:45 P.M.,,0,,,,
 2026-12-16,164093,FINAL,Bedford,4031,0.0,0.0,Amesbury/Whittier,4007,1.0,1.0,Merrimack Valley/Dual County,Cape Ann,4:10 P.M.,,0,,,,
@@ -2339,3 +2339,7 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2027-01-04,168819,UPCOMING,Newton North,4279,,,Medford,4242,,,Bay State,Greater Boston,7:30 P.M.,,0,,,,
 2027-01-04,168822,UPCOMING,Tri-County,4392,,,Attleboro,4018,,,Mayflower,Hockomock,7:30 P.M.,,0,,,,
 2027-01-04,168828,UPCOMING,Westford,4421,,,Amesbury/Whittier,4007,,,Merrimack Valley/Dual County,Cape Ann,7:45 P.M.,,0,,,,
+2027-01-05,168831,UPCOMING,Amherst-Pelham,4008,,,Gardner,4147,,,Fay Division,Coughlin,5:00 P.M.,,0,,,,
+2027-01-05,168834,UPCOMING,Blue Hills,4047,,,Cohasset/Hull,4094,,,Mayflower,South Shore,6:00 P.M.,,0,,,,
+2027-01-05,168837,UPCOMING,Medfield,4241,,,Medway/Bellingham,4243,,,Tri-Valley,Tri-Valley,7:30 P.M.,,0,,,,
+2027-01-05,168840,UPCOMING,Agawam,4004,,,Minnechaug,4254,,,Fay Division,Berry Division,8:30 P.M.,,0,,,,

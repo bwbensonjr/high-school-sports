@@ -1,6 +1,6 @@
 # Girls Gymnastics - 2026 Season
 
-Generated: 2026-12-25 14:12
+Generated: 2026-12-26 13:37
 
 ## Upcoming Games
 
@@ -15,7 +15,6 @@ Generated: 2026-12-25 14:12
 | 2026-12-22 | Newton North | 145 | Natick | 127 | +12.7 | +18.1 |
 | 2026-12-21 | Newton North | 144 | Newton South | 124 | +15.5 | +19.8 |
 | 2026-12-20 | Masconomet | 135 | Danvers | 128 | +2.0 | +7.4 |
-| 2026-12-18 | Marshfield | 127 | Plymouth North/South | 117 | +6.9 | +9.8 |
 
 ## Current Elo Ratings
 
