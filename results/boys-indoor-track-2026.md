@@ -1,6 +1,6 @@
 # Boys Indoor Track - 2026 Season
 
-Generated: 2026-12-26 13:37
+Generated: 2026-12-27 13:51
 
 ## Upcoming Games
 
@@ -81,39 +81,39 @@ Generated: 2026-12-26 13:37
 | 54 | Needham | 1513.1 |
 | 55 | TechBoston | 1512.2 |
 | 56 | Madison Park | 1505.5 |
-| 57 | Andover | 1501.7 |
-| 58 | Hopkinton | 1501.7 |
-| 59 | North Reading | 1501.7 |
-| 60 | Waltham | 1501.7 |
-| 61 | Sandwich | 1501.7 |
-| 62 | Carver | 1501.7 |
-| 63 | Newton South | 1501.7 |
-| 64 | Weston | 1501.7 |
-| 65 | Norwell | 1501.7 |
-| 66 | Randolph | 1501.7 |
-| 67 | Middleborough | 1501.7 |
-| 68 | Revere | 1501.7 |
-| 69 | Essex Tech | 1501.7 |
-| 70 | Nantucket | 1501.7 |
-| 71 | Rockland | 1501.7 |
-| 72 | Bourne | 1501.7 |
-| 73 | Lincoln-Sudbury | 1501.7 |
-| 74 | Boston Latin | 1501.7 |
-| 75 | Bellingham | 1501.7 |
-| 76 | Lynn English | 1501.7 |
-| 77 | Wayland | 1501.7 |
+| 57 | Lynn English | 1501.7 |
+| 58 | Waltham | 1501.7 |
+| 59 | Norwell | 1501.7 |
+| 60 | Chelsea | 1501.7 |
+| 61 | Bedford | 1501.7 |
+| 62 | Revere | 1501.7 |
+| 63 | Nantucket | 1501.7 |
+| 64 | Hopkinton | 1501.7 |
+| 65 | Westford | 1501.7 |
+| 66 | Medway | 1501.7 |
+| 67 | Lincoln-Sudbury | 1501.7 |
+| 68 | North Reading | 1501.7 |
+| 69 | Monomoy | 1501.7 |
+| 70 | Andover | 1501.7 |
+| 71 | Bellingham | 1501.7 |
+| 72 | Mashpee | 1501.7 |
+| 73 | Lynn Classical | 1501.7 |
+| 74 | Hull | 1501.7 |
+| 75 | Carver | 1501.7 |
+| 76 | Essex Tech | 1501.7 |
+| 77 | Abington | 1501.7 |
 | 78 | Ashland | 1501.7 |
-| 79 | Westford | 1501.7 |
-| 80 | Abington | 1501.7 |
-| 81 | Hull | 1501.7 |
-| 82 | Medway | 1501.7 |
-| 83 | Bedford | 1501.7 |
-| 84 | Cambridge | 1501.7 |
-| 85 | Concord-Carlisle | 1501.7 |
-| 86 | Lynn Classical | 1501.7 |
-| 87 | Monomoy | 1501.7 |
-| 88 | Mashpee | 1501.7 |
-| 89 | Chelsea | 1501.7 |
+| 79 | Wayland | 1501.7 |
+| 80 | Boston Latin | 1501.7 |
+| 81 | Bourne | 1501.7 |
+| 82 | Randolph | 1501.7 |
+| 83 | Middleborough | 1501.7 |
+| 84 | Sandwich | 1501.7 |
+| 85 | Weston | 1501.7 |
+| 86 | Newton South | 1501.7 |
+| 87 | Cambridge | 1501.7 |
+| 88 | Concord-Carlisle | 1501.7 |
+| 89 | Rockland | 1501.7 |
 | 90 | Dighton-Rehoboth | 1496.6 |
 | 91 | Beverly | 1488.5 |
 | 92 | Nauset | 1485.2 |
@@ -139,8 +139,8 @@ Generated: 2026-12-26 13:37
 | 112 | Scituate | 1444.5 |
 | 113 | Norwood | 1442.9 |
 | 114 | Belmont | 1441.7 |
-| 115 | North Quincy/Quincy | 1440.7 |
-| 116 | West Bridgewater | 1440.7 |
+| 115 | West Bridgewater | 1440.7 |
+| 116 | North Quincy/Quincy | 1440.7 |
 | 117 | Malden | 1440.2 |
 | 118 | Brighton | 1437.4 |
 | 119 | Canton | 1433.7 |
@@ -191,10 +191,10 @@ Generated: 2026-12-26 13:37
 | 7 | Lexington | 1553.2 | 32 |
 | 8 | Weymouth | 1547.2 | 38 |
 | 9 | Needham | 1513.1 | 54 |
-| 10 | Andover | 1501.7 | 57 |
-| 11 | Newton South | 1501.7 | 63 |
-| 12 | Boston Latin | 1501.7 | 74 |
-| 13 | Cambridge | 1501.7 | 84 |
+| 10 | Andover | 1501.7 | 70 |
+| 11 | Boston Latin | 1501.7 | 80 |
+| 12 | Newton South | 1501.7 | 86 |
+| 13 | Cambridge | 1501.7 | 87 |
 | 14 | Lowell | 1478.8 | 94 |
 | 15 | Framingham | 1447.8 | 109 |
 | 16 | Natick | 1447.1 | 111 |
@@ -212,20 +212,20 @@ Generated: 2026-12-26 13:37
 | 5 | Peabody | 1524.8 | 50 |
 | 6 | King Philip | 1521.2 | 52 |
 | 7 | Diman | 1517.8 | 53 |
-| 8 | Hopkinton | 1501.7 | 58 |
-| 9 | Waltham | 1501.7 | 60 |
-| 10 | Revere | 1501.7 | 68 |
-| 11 | Essex Tech | 1501.7 | 69 |
-| 12 | Lincoln-Sudbury | 1501.7 | 73 |
-| 13 | Lynn English | 1501.7 | 76 |
-| 14 | Westford | 1501.7 | 79 |
-| 15 | Concord-Carlisle | 1501.7 | 85 |
+| 8 | Lynn English | 1501.7 | 57 |
+| 9 | Waltham | 1501.7 | 58 |
+| 10 | Revere | 1501.7 | 62 |
+| 11 | Hopkinton | 1501.7 | 64 |
+| 12 | Westford | 1501.7 | 65 |
+| 13 | Lincoln-Sudbury | 1501.7 | 67 |
+| 14 | Essex Tech | 1501.7 | 76 |
+| 15 | Concord-Carlisle | 1501.7 | 88 |
 | 16 | Beverly | 1488.5 | 91 |
 | 17 | Winchester | 1462.5 | 103 |
 | 18 | Chelmsford | 1455.8 | 105 |
 | 19 | Woburn | 1450.1 | 108 |
 | 20 | Belmont | 1441.7 | 114 |
-| 21 | North Quincy/Quincy | 1440.7 | 115 |
+| 21 | North Quincy/Quincy | 1440.7 | 116 |
 | 22 | Malden | 1440.2 | 117 |
 | 23 | Everett | 1427.0 | 125 |
 | 24 | Billerica | 1401.3 | 132 |
@@ -249,10 +249,10 @@ Generated: 2026-12-26 13:37
 | 11 | Reading | 1540.8 | 44 |
 | 12 | Southeastern | 1536.6 | 46 |
 | 13 | Marblehead | 1529.2 | 48 |
-| 14 | Ashland | 1501.7 | 78 |
-| 15 | Bedford | 1501.7 | 83 |
-| 16 | Lynn Classical | 1501.7 | 86 |
-| 17 | Chelsea | 1501.7 | 89 |
+| 14 | Chelsea | 1501.7 | 60 |
+| 15 | Bedford | 1501.7 | 61 |
+| 16 | Lynn Classical | 1501.7 | 73 |
+| 17 | Ashland | 1501.7 | 78 |
 | 18 | Walpole | 1476.2 | 97 |
 | 19 | Burlington | 1452.7 | 106 |
 | 20 | Norwood | 1442.9 | 113 |
@@ -285,9 +285,9 @@ Generated: 2026-12-26 13:37
 | 14 | Norton | 1544.2 | 41 |
 | 15 | Medfield | 1529.6 | 47 |
 | 16 | Madison Park | 1505.5 | 56 |
-| 17 | Weston | 1501.7 | 64 |
-| 18 | Middleborough | 1501.7 | 67 |
-| 19 | Wayland | 1501.7 | 77 |
+| 17 | Wayland | 1501.7 | 79 |
+| 18 | Middleborough | 1501.7 | 83 |
+| 19 | Weston | 1501.7 | 85 |
 | 20 | Nauset | 1485.2 | 92 |
 | 21 | Danvers | 1463.8 | 102 |
 | 22 | Watertown | 1447.8 | 110 |
@@ -316,19 +316,19 @@ Generated: 2026-12-26 13:37
 | 9 | Green Academy | 1525.3 | 49 |
 | 10 | Seekonk | 1522.8 | 51 |
 | 11 | TechBoston | 1512.2 | 55 |
-| 12 | North Reading | 1501.7 | 59 |
-| 13 | Sandwich | 1501.7 | 61 |
-| 14 | Carver | 1501.7 | 62 |
-| 15 | Norwell | 1501.7 | 65 |
-| 16 | Randolph | 1501.7 | 66 |
-| 17 | Nantucket | 1501.7 | 70 |
-| 18 | Rockland | 1501.7 | 71 |
-| 19 | Bourne | 1501.7 | 72 |
-| 20 | Bellingham | 1501.7 | 75 |
-| 21 | Abington | 1501.7 | 80 |
-| 22 | Hull | 1501.7 | 81 |
-| 23 | Medway | 1501.7 | 82 |
-| 24 | Mashpee | 1501.7 | 88 |
+| 12 | Norwell | 1501.7 | 59 |
+| 13 | Nantucket | 1501.7 | 63 |
+| 14 | Medway | 1501.7 | 66 |
+| 15 | North Reading | 1501.7 | 68 |
+| 16 | Bellingham | 1501.7 | 71 |
+| 17 | Mashpee | 1501.7 | 72 |
+| 18 | Hull | 1501.7 | 74 |
+| 19 | Carver | 1501.7 | 75 |
+| 20 | Abington | 1501.7 | 77 |
+| 21 | Bourne | 1501.7 | 81 |
+| 22 | Randolph | 1501.7 | 82 |
+| 23 | Sandwich | 1501.7 | 84 |
+| 24 | Rockland | 1501.7 | 89 |
 | 25 | Dighton-Rehoboth | 1496.6 | 90 |
 | 26 | Pentucket | 1481.4 | 93 |
 | 27 | Triton | 1477.9 | 95 |
@@ -338,7 +338,7 @@ Generated: 2026-12-26 13:37
 | 31 | Manchester Essex | 1468.6 | 100 |
 | 32 | Stoneham | 1460.5 | 104 |
 | 33 | Hamilton-Wenham | 1452.1 | 107 |
-| 34 | West Bridgewater | 1440.7 | 116 |
+| 34 | West Bridgewater | 1440.7 | 115 |
 | 35 | Brighton | 1437.4 | 118 |
 | 36 | Tri-County | 1431.5 | 120 |
 | 37 | Wareham | 1422.8 | 128 |
@@ -354,7 +354,7 @@ Non-MIAA opponents and teams without a known division.
 
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
-| Monomoy | 1501.7 | 87 | unknown |
+| Monomoy | 1501.7 | 69 | unknown |
 | Quincy | 1465.2 | 101 | unknown |
 | English High | 1430.3 | 122 | unknown |
 | CASH | 1398.6 | 136 | unknown |

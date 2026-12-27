@@ -1910,64 +1910,64 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-15,164084,FINAL,Minnechaug,4254,4,0,Westfield,4419,6,1,Berry Division,Berry Division,8:00 P.M.,,0,,,,
 2026-12-15,168026,FINAL,Lowell,4216,0,0,Leominster,4208,4,1,Merrimack Valley/Dual County,Roy,7:00 P.M.,,0,,,,"Tsongas Center, Lowell"
 2026-12-15,168029,FINAL,Medford,4242,1,0,Worcester,4066,8,1,Greater Boston,CMAC,5:00 P.M.,,0,,,"Tsongas Center, Lowell","Tsongas Center, Lowell"
-2026-12-16,164087,FINAL,Oakmont,4299,7.0,1.0,Grafton,4153,1.0,0.0,Coughlin,Mid-Wach,6:00 P.M.,,0,,,,
-2026-12-16,164090,FINAL,Watertown,4409,4.0,1.0,Belmont,4034,2.0,0.0,Middlesex,Middlesex,7:45 P.M.,,0,,,,
-2026-12-16,164093,FINAL,Bedford,4031,0.0,0.0,Amesbury/Whittier,4007,1.0,1.0,Merrimack Valley/Dual County,Cape Ann,4:10 P.M.,,0,,,,
-2026-12-16,164096,FINAL,Brookline,4059,3.0,2.0,Natick,4270,3.0,2.0,Bay State,Bay State,4:30 P.M.,,0,,,,
-2026-12-16,164099,FINAL,Gardner,4147,1.0,0.0,Hudson,4182,5.0,1.0,Coughlin,Quinn,4:30 P.M.,,0,,,,
-2026-12-16,164102,FINAL,Martha’s Vineyard,4235,0.0,0.0,Barnstable,4024,2.0,1.0,Cape & Islands,Pioneer,4:30 P.M.,,0,,,,
-2026-12-16,164105,FINAL,Somerset Berkley,4350,0.0,0.0,Middleborough,4247,1.0,1.0,South Coast,South Shore,5:00 P.M.,,0,,,"Driscoll Arena, Fall River","Driscoll Arena, Fall River"
-2026-12-16,164108,FINAL,Canton,4071,1.0,0.0,Falmouth,4134,2.0,1.0,Hockomock,Cape & Islands,5:00 P.M.,,0,,,,
-2026-12-16,164111,FINAL,Upper Cape,4457,3.0,1.0,South Shore Voc-Tech,4356,0.0,0.0,Mayflower,Mayflower,5:00 P.M.,,0,,,,
-2026-12-16,164114,FINAL,Plymouth North,4315,2.0,0.0,Whitman-Hanson,4427,7.0,1.0,Patriot,Patriot,5:30 P.M.,,0,,,,
-2026-12-16,164117,FINAL,Newton North,4279,5.0,1.0,North Reading,4288,3.0,0.0,Bay State,Cape Ann,5:45 P.M.,,0,,,,
-2026-12-16,164120,FINAL,Abington,4002,4.0,1.0,Bourne,4050,3.0,0.0,South Shore,South Coast,5:50 P.M.,,0,,,,
-2026-12-16,164123,FINAL,Hanover,4164,4.0,1.0,Quincy,4287,2.0,0.0,Patriot,Patriot,5:50 P.M.,,0,,,,
-2026-12-16,164126,FINAL,Tewksbury,4389,6.0,1.0,North Andover,4283,0.0,0.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,6:00 P.M.,,0,,,,
-2026-12-16,164129,FINAL,Bridgewater-Raynham,4053,4.0,1.0,Silver Lake,4349,1.0,0.0,Pioneer,Patriot,6:00 P.M.,,0,,,,
-2026-12-16,164132,FINAL,Foxborough,4142,5.0,0.0,Oliver Ames,4302,6.0,1.0,Hockomock,Hockomock,6:00 P.M.,,0,,,,
-2026-12-16,164135,FINAL,Beverly,4038,0.0,0.0,Littleton/Bromfield,4212,4.0,1.0,Northeastern,Coughlin,6:00 P.M.,,0,,,,
-2026-12-16,164138,FINAL,St. John’s (Shrewsbury),4368,2.0,0.0,Pope Francis,4796,4.0,1.0,Catholic Conference,Independent,6:00 P.M.,,0,,,,
-2026-12-16,164141,FINAL,Milton,4252,0.0,0.0,Braintree,4051,3.0,1.0,Bay State,Bay State,6:00 P.M.,,0,,,,
-2026-12-16,164144,FINAL,St. John Paul II,4689,1.0,0.0,Bishop Stang,4045,3.0,1.0,Cape & Islands,Independent,6:00 P.M.,,0,,,,
-2026-12-16,164150,FINAL,Groton-Dunstable,4160,6.0,1.0,Haverhill,4167,1.0,0.0,Roy,Merrimack Valley/Dual County,6:00 P.M.,,0,,,,
-2026-12-16,164153,FINAL,D-S/Weston,4118,2.0,0.0,Norton/Sharon/Stoughton,4295,4.0,1.0,Tri-Valley,Tri-Valley,6:00 P.M.,,0,,,,
-2026-12-16,164156,FINAL,Central Catholic,4081,1.0,2.0,Arlington Catholic,4014,1.0,2.0,Merrimack Valley/Dual County,Catholic Central,6:10 P.M.,,0,,,,
-2026-12-16,164159,FINAL,Nauset,4271,1.0,0.0,Monomoy/Mashpee,4706,4.0,1.0,Cape & Islands,Cape & Islands,6:10 P.M.,,0,,,,
-2026-12-16,164162,FINAL,Algonquin,4005,1.0,0.0,Wachusett,4400,2.0,1.0,Quinn,Roy,6:15 P.M.,,0,,,,
-2026-12-16,164165,FINAL,Concord-Carlisle,4097,6.0,1.0,Newton South,4280,0.0,0.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,6:20 P.M.,,0,,,,
-2026-12-16,164168,FINAL,Monty Tech/Fitchburg,4139,0.0,0.0,Blackstone Valley,4046,8.0,1.0,CMAC,CMAC,6:30 P.M.,,0,,,,
-2026-12-16,164171,FINAL,Attleboro,4018,0.0,0.0,Cohasset/Hull,4094,4.0,1.0,Hockomock,South Shore,6:30 P.M.,,0,,,,
-2026-12-16,164174,FINAL,Essex Tech,4745,8.0,1.0,Danvers,4103,0.0,0.0,Cape Ann,Northeastern,6:30 P.M.,,0,,,,
-2026-12-16,164177,FINAL,Assabet,4016,2.0,0.0,St. Bernard’s,4365,9.0,1.0,CMAC,CMAC,6:30 P.M.,,0,,,,
-2026-12-16,164180,FINAL,McCann Tech,4240,7.0,1.0,Amherst-Pelham,4008,6.0,0.0,Wright Division,Fay Division,7:00 P.M.,,0,,,,
-2026-12-16,164183,FINAL,Billerica,4040,3.0,1.0,Westford,4421,0.0,0.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:00 P.M.,,0,,,,
-2026-12-16,164186,FINAL,Waltham,4405,6.0,1.0,Boston Latin,4049,0.0,0.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:00 P.M.,,0,,,,
-2026-12-16,164189,FINAL,Taunton,4388,4.0,1.0,Diman,4115,2.0,0.0,Hockomock,Mayflower,7:00 P.M.,,0,,,,
-2026-12-16,164192,FINAL,Weymouth,4425,2.0,0.0,BC High,4029,8.0,1.0,Bay State,Catholic Conference,7:00 P.M.,,0,,,,
-2026-12-16,164195,FINAL,Chelmsford,4085,5.0,1.0,Shrewsbury,4348,1.0,0.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:10 P.M.,,0,,,,
-2026-12-16,164198,FINAL,Archbishop Williams,4012,5.0,1.0,St. Mary’s,4374,3.0,0.0,Catholic Central,Catholic Central,7:10 P.M.,,0,,,,
-2026-12-16,164201,FINAL,Dedham,4108,3.0,1.0,Medway/Bellingham,4243,2.0,0.0,Tri-Valley,Tri-Valley,7:15 P.M.,,0,,,,
-2026-12-16,164204,FINAL,Marshfield,4234,1.0,0.0,Duxbury,4123,4.0,1.0,Patriot,Patriot,7:20 P.M.,,0,,,,
-2026-12-16,164207,FINAL,Hopedale,4507,4.0,2.0,Auburn,4019,4.0,2.0,CMAC,CMAC,7:30 P.M.,,0,,,,
-2026-12-16,164210,FINAL,Plymouth South,4316,1.0,0.0,Pembroke,4308,5.0,1.0,Patriot,Patriot,7:30 P.M.,,0,,,,
-2026-12-16,164213,FINAL,Marblehead,4231,3.0,0.0,Bishop Fenwick,4043,7.0,1.0,Northeastern,Catholic Central,7:30 P.M.,,0,,,,
-2026-12-16,164216,FINAL,Southeastern/B-P,4358,4.0,1.0,Sandwich,4340,2.0,0.0,Mayflower,Cape & Islands,7:30 P.M.,,0,,,,
-2026-12-16,164219,FINAL,Melrose,4244,0.0,0.0,Reading,4328,4.0,1.0,Middlesex,Middlesex,7:40 P.M.,,0,,,,
-2026-12-16,164222,FINAL,Westfield,4419,2.0,0.0,West Springfield,4417,5.0,1.0,Berry Division,Berry Division,7:45 P.M.,,0,,,,
-2026-12-16,164225,FINAL,Rockland,4331,1.0,0.0,Norwell,4296,6.0,1.0,South Shore,South Shore,7:50 P.M.,,0,,,,
-2026-12-16,164228,FINAL,Mansfield,4230,3.0,1.0,Medfield,4241,1.0,0.0,Hockomock,Tri-Valley,8:00 P.M.,,0,,,,
-2026-12-16,164231,FINAL,Dartmouth,4105,1.0,0.0,Scituate,4343,5.0,1.0,Pioneer,Patriot,8:00 P.M.,,0,,,,
-2026-12-16,164234,FINAL,Walpole,4404,5.0,1.0,Needham,4272,2.0,0.0,Bay State,Bay State,8:00 P.M.,,0,,,,
-2026-12-16,164237,FINAL,Stoneham,4380,2.0,0.0,Winchester,4434,5.0,1.0,Middlesex,Middlesex,8:00 P.M.,,0,,,,
-2026-12-16,164240,FINAL,Minuteman,4255,8.0,0.0,Greater New Bedford,4156,9.0,1.0,Commonwealth,South Coast,8:00 P.M.,,0,,,,
-2026-12-16,164243,FINAL,East/West Bridgewater,4126,7.0,1.0,Blue Hills,4047,4.0,0.0,South Shore,Mayflower,8:00 P.M.,,0,,,,
-2026-12-16,164246,FINAL,Manchester Essex,4229,10.0,1.0,Cambridge,4067,1.0,0.0,Cape Ann,Merrimack Valley/Dual County,8:00 P.M.,,0,,,,
+2026-12-16,164087,FINAL,Oakmont,4299,7,1,Grafton,4153,1,0,Coughlin,Mid-Wach,6:00 P.M.,,0,,,,
+2026-12-16,164090,FINAL,Watertown,4409,4,1,Belmont,4034,2,0,Middlesex,Middlesex,7:45 P.M.,,0,,,,
+2026-12-16,164093,FINAL,Bedford,4031,0,0,Amesbury/Whittier,4007,1,1,Merrimack Valley/Dual County,Cape Ann,4:10 P.M.,,0,,,,
+2026-12-16,164096,FINAL,Brookline,4059,3,2,Natick,4270,3,2,Bay State,Bay State,4:30 P.M.,,0,,,,
+2026-12-16,164099,FINAL,Gardner,4147,1,0,Hudson,4182,5,1,Coughlin,Quinn,4:30 P.M.,,0,,,,
+2026-12-16,164102,FINAL,Martha’s Vineyard,4235,0,0,Barnstable,4024,2,1,Cape & Islands,Pioneer,4:30 P.M.,,0,,,,
+2026-12-16,164105,FINAL,Somerset Berkley,4350,0,0,Middleborough,4247,1,1,South Coast,South Shore,5:00 P.M.,,0,,,"Driscoll Arena, Fall River","Driscoll Arena, Fall River"
+2026-12-16,164108,FINAL,Canton,4071,1,0,Falmouth,4134,2,1,Hockomock,Cape & Islands,5:00 P.M.,,0,,,,
+2026-12-16,164111,FINAL,Upper Cape,4457,3,1,South Shore Voc-Tech,4356,0,0,Mayflower,Mayflower,5:00 P.M.,,0,,,,
+2026-12-16,164114,FINAL,Plymouth North,4315,2,0,Whitman-Hanson,4427,7,1,Patriot,Patriot,5:30 P.M.,,0,,,,
+2026-12-16,164117,FINAL,Newton North,4279,5,1,North Reading,4288,3,0,Bay State,Cape Ann,5:45 P.M.,,0,,,,
+2026-12-16,164120,FINAL,Abington,4002,4,1,Bourne,4050,3,0,South Shore,South Coast,5:50 P.M.,,0,,,,
+2026-12-16,164123,FINAL,Hanover,4164,4,1,Quincy,4287,2,0,Patriot,Patriot,5:50 P.M.,,0,,,,
+2026-12-16,164126,FINAL,Tewksbury,4389,6,1,North Andover,4283,0,0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,6:00 P.M.,,0,,,,
+2026-12-16,164129,FINAL,Bridgewater-Raynham,4053,4,1,Silver Lake,4349,1,0,Pioneer,Patriot,6:00 P.M.,,0,,,,
+2026-12-16,164132,FINAL,Foxborough,4142,5,0,Oliver Ames,4302,6,1,Hockomock,Hockomock,6:00 P.M.,,0,,,,
+2026-12-16,164135,FINAL,Beverly,4038,0,0,Littleton/Bromfield,4212,4,1,Northeastern,Coughlin,6:00 P.M.,,0,,,,
+2026-12-16,164138,FINAL,St. John’s (Shrewsbury),4368,2,0,Pope Francis,4796,4,1,Catholic Conference,Independent,6:00 P.M.,,0,,,,
+2026-12-16,164141,FINAL,Milton,4252,0,0,Braintree,4051,3,1,Bay State,Bay State,6:00 P.M.,,0,,,,
+2026-12-16,164144,FINAL,St. John Paul II,4689,1,0,Bishop Stang,4045,3,1,Cape & Islands,Independent,6:00 P.M.,,0,,,,
+2026-12-16,164150,FINAL,Groton-Dunstable,4160,6,1,Haverhill,4167,1,0,Roy,Merrimack Valley/Dual County,6:00 P.M.,,0,,,,
+2026-12-16,164153,FINAL,D-S/Weston,4118,2,0,Norton,4295,4,1,Tri-Valley,Tri-Valley,6:00 P.M.,,0,,,,
+2026-12-16,164156,FINAL,Central Catholic,4081,1,2,Arlington Catholic,4014,1,2,Merrimack Valley/Dual County,Catholic Central,6:10 P.M.,,0,,,,
+2026-12-16,164159,FINAL,Nauset,4271,1,0,Monomoy/Mashpee,4706,4,1,Cape & Islands,Cape & Islands,6:10 P.M.,,0,,,,
+2026-12-16,164162,FINAL,Algonquin,4005,1,0,Wachusett,4400,2,1,Quinn,Roy,6:15 P.M.,,0,,,,
+2026-12-16,164165,FINAL,Concord-Carlisle,4097,6,1,Newton South,4280,0,0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,6:20 P.M.,,0,,,,
+2026-12-16,164168,FINAL,Monty Tech/Fitchburg,4139,0,0,Blackstone Valley,4046,8,1,CMAC,CMAC,6:30 P.M.,,0,,,,
+2026-12-16,164171,FINAL,Attleboro,4018,0,0,Cohasset/Hull,4094,4,1,Hockomock,South Shore,6:30 P.M.,,0,,,,
+2026-12-16,164174,FINAL,Essex Tech,4745,8,1,Danvers,4103,0,0,Cape Ann,Northeastern,6:30 P.M.,,0,,,,
+2026-12-16,164177,FINAL,Assabet,4016,2,0,St. Bernard’s,4365,9,1,CMAC,CMAC,6:30 P.M.,,0,,,,
+2026-12-16,164180,FINAL,McCann Tech,4240,7,1,Amherst-Pelham,4008,6,0,Wright Division,Fay Division,7:00 P.M.,,0,,,,
+2026-12-16,164183,FINAL,Billerica,4040,3,1,Westford,4421,0,0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:00 P.M.,,0,,,,
+2026-12-16,164186,FINAL,Waltham,4405,6,1,Boston Latin,4049,0,0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:00 P.M.,,0,,,,
+2026-12-16,164189,FINAL,Taunton,4388,4,1,Diman,4115,2,0,Hockomock,Mayflower,7:00 P.M.,,0,,,,
+2026-12-16,164192,FINAL,Weymouth,4425,2,0,BC High,4029,8,1,Bay State,Catholic Conference,7:00 P.M.,,0,,,,
+2026-12-16,164195,FINAL,Chelmsford,4085,5,1,Shrewsbury,4348,1,0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:10 P.M.,,0,,,,
+2026-12-16,164198,FINAL,Archbishop Williams,4012,5,1,St. Mary’s,4374,3,0,Catholic Central,Catholic Central,7:10 P.M.,,0,,,,
+2026-12-16,164201,FINAL,Dedham,4108,3,1,Medway/Bellingham,4243,2,0,Tri-Valley,Tri-Valley,7:15 P.M.,,0,,,,
+2026-12-16,164204,FINAL,Marshfield,4234,1,0,Duxbury,4123,4,1,Patriot,Patriot,7:20 P.M.,,0,,,,
+2026-12-16,164207,FINAL,Hopedale,4507,4,2,Auburn,4019,4,2,CMAC,CMAC,7:30 P.M.,,0,,,,
+2026-12-16,164210,FINAL,Plymouth South,4316,1,0,Pembroke,4308,5,1,Patriot,Patriot,7:30 P.M.,,0,,,,
+2026-12-16,164213,FINAL,Marblehead,4231,3,0,Bishop Fenwick,4043,7,1,Northeastern,Catholic Central,7:30 P.M.,,0,,,,
+2026-12-16,164216,FINAL,Southeastern/B-P,4358,4,1,Sandwich,4340,2,0,Mayflower,Cape & Islands,7:30 P.M.,,0,,,,
+2026-12-16,164219,FINAL,Melrose,4244,0,0,Reading,4328,4,1,Middlesex,Middlesex,7:40 P.M.,,0,,,,
+2026-12-16,164222,FINAL,Westfield,4419,2,0,West Springfield,4417,5,1,Berry Division,Berry Division,7:45 P.M.,,0,,,,
+2026-12-16,164225,FINAL,Rockland,4331,1,0,Norwell,4296,6,1,South Shore,South Shore,7:50 P.M.,,0,,,,
+2026-12-16,164228,FINAL,Mansfield,4230,3,1,Medfield,4241,1,0,Hockomock,Tri-Valley,8:00 P.M.,,0,,,,
+2026-12-16,164231,FINAL,Dartmouth,4105,1,0,Scituate,4343,5,1,Pioneer,Patriot,8:00 P.M.,,0,,,,
+2026-12-16,164234,FINAL,Walpole,4404,5,1,Needham,4272,2,0,Bay State,Bay State,8:00 P.M.,,0,,,,
+2026-12-16,164237,FINAL,Stoneham,4380,2,0,Winchester,4434,5,1,Middlesex,Middlesex,8:00 P.M.,,0,,,,
+2026-12-16,164240,FINAL,Minuteman,4255,8,0,Greater New Bedford,4156,9,1,Commonwealth,South Coast,8:00 P.M.,,0,,,,
+2026-12-16,164243,FINAL,East/West Bridgewater,4126,7,1,Blue Hills,4047,4,0,South Shore,Mayflower,8:00 P.M.,,0,,,,
+2026-12-16,164246,FINAL,Manchester Essex,4229,10,1,Cambridge,4067,1,0,Cape Ann,Merrimack Valley/Dual County,8:00 P.M.,,0,,,,
 2026-12-16,164249,FINAL,Hopkinton,4180,1.0,2.0,Norwood,4297,1.0,2.0,Tri-Valley,Tri-Valley,8:10 P.M.,,0,,,,
 2026-12-16,164252,UPCOMING,Wilmington,4432,,,Arlington,4013,,,Middlesex,Middlesex,8:15 P.M.,,0,,,,
-2026-12-16,168086,FINAL,La Salle (R.I.),4201,2.0,0.0,St. John’s Prep,4369,3.0,1.0,Independent,Catholic Conference,4:30 P.M.,,0,,,,
-2026-12-16,168111,FINAL,Northeast,4293,5.0,1.0,Saugus,4341,4.0,0.0,Commonwealth,Northeastern,6:00 P.M.,,0,,,,
-2026-12-16,168112,FINAL,Northbridge,4292,4.0,1.0,Nashoba  Tech/Greater Lowell,4268,2.0,0.0,CMAC,Commonwealth,6:00 P.M.,,0,,,,
+2026-12-16,168086,FINAL,La Salle (R.I.),4201,2,0,St. John’s Prep,4369,3,1,Independent,Catholic Conference,4:30 P.M.,,0,,,,
+2026-12-16,168111,FINAL,Northeast,4293,5,1,Saugus,4341,4,0,Commonwealth,Northeastern,6:00 P.M.,,0,,,,
+2026-12-16,168112,FINAL,Northbridge,4292,4,1,Nashoba  Tech/Greater Lowell,4268,2,0,CMAC,Commonwealth,6:00 P.M.,,0,,,,
 2026-12-17,164255,FINAL,Ludlow,4218,1.0,0.0,Minnechaug,4254,5.0,1.0,Fay Division,Berry Division,8:30 P.M.,,0,,,,
 2026-12-17,164258,FINAL,Canton,4071,2.0,1.0,Bishop Feehan,4042,1.0,0.0,Hockomock,Independent,5:00 P.M.,,0,,,,
 2026-12-17,164261,FINAL,Longmeadow,4214,3.0,1.0,East Longmeadow,4127,1.0,0.0,Berry Division,Berry Division,6:30 P.M.,,0,,,,
@@ -2146,43 +2146,58 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-23,187942,FINAL,Lincoln-Sudbury,4211,5.0,1.0,Hopkinton,4180,2.0,0.0,Merrimack Valley/Dual County,Tri-Valley,8:00 P.M.,,0,,,,
 2026-12-24,164693,FINAL,Needham,4272,4.0,1.0,Wellesley,4413,1.0,0.0,Bay State,Bay State,11:00 A.M.,,0,,,,
 2026-12-24,164696,FINAL,Hingham,4171,6.0,1.0,Weymouth,4425,1.0,0.0,Independent,Bay State,12:00 P.M.,,0,,,,
-2026-12-26,164699,UPCOMING,Norton/Sharon/Stoughton,4295,,,Mansfield,4230,,,Tri-Valley,Hockomock,4:30 P.M.,,0,,,,
-2026-12-26,164702,UPCOMING,Oliver Ames,4302,,,Bridgewater-Raynham,4053,,,Hockomock,Pioneer,3:00 P.M.,,0,,,,
-2026-12-26,164705,UPCOMING,Gloucester,4150,,,Medfield,4241,,,Northeastern,Tri-Valley,6:00 P.M.,,0,,,,"Dorothy Talbot Rink, Gloucester"
-2026-12-26,164708,UPCOMING,Latin Academy,4202,,,Saugus,4341,,,Boston City,Northeastern,2:00 P.M.,,0,,,"Connery Rink, Lynn","Connery Rink, Lynn"
-2026-12-26,164711,UPCOMING,Ludlow,4218,,,Agawam,4004,,,Fay Division,Fay Division,2:30 P.M.,,0,,,,
-2026-12-26,164714,UPCOMING,Stoneham,4380,,,Quincy,4287,,,Middlesex,Patriot,4:00 P.M.,,0,,,,
-2026-12-26,164717,UPCOMING,Bishop Fenwick,4043,,,Masconomet,4236,,,Catholic Central,Northeastern,4:00 P.M.,,0,,,,
-2026-12-26,164720,UPCOMING,Monomoy/Mashpee,4706,,,Bishop Stang,4045,,,Cape & Islands,Independent,4:00 P.M.,,0,,,,
-2026-12-26,164723,UPCOMING,Marblehead,4231,,,Danvers,4103,,,Northeastern,Northeastern,4:00 P.M.,,0,,,"Dorothy Talbot Rink, Gloucester","Dorothy Talbot Rink, Gloucester"
-2026-12-26,164726,UPCOMING,Haverhill,4167,,,Manchester Essex,4229,,,Merrimack Valley/Dual County,Cape Ann,4:00 P.M.,,0,,,,
-2026-12-26,164729,UPCOMING,Lynn,4220,,,Triton,4395,,,Greater Boston,Cape Ann,4:00 P.M.,,0,,,,"Connery Rink, Lynn"
-2026-12-26,164732,UPCOMING,East Boston,4125,,,Minuteman,4255,,,Boston City,Commonwealth,4:40 P.M.,,0,,,,"Lt. Porrazzo Memorial Rink, East Boston"
-2026-12-26,164735,UPCOMING,Framingham,4143,,,Marshfield,4234,,,Bay State,Patriot,5:00 P.M.,,0,,,,"Loring Arena, Framingham"
-2026-12-26,164738,UPCOMING,King Philip,4197,,,North Andover,4283,,,Hockomock,Merrimack Valley/Dual County,5:00 P.M.,,0,,,"Methuen High School, Methuen","Methuen High School, Methuen"
-2026-12-26,164741,UPCOMING,South Shore Voc-Tech,4356,,,East/West Bridgewater,4126,,,Mayflower,South Shore,5:20 P.M.,,0,,,,
-2026-12-26,164744,UPCOMING,Middleborough,4247,,,St. John Paul II,4689,,,South Shore,Cape & Islands,6:00 P.M.,,0,,,,
-2026-12-26,164750,UPCOMING,Greater New Bedford,4156,,,Northbridge,4292,,,South Coast,CMAC,6:40 P.M.,,0,,,"Lt. Porrazzo Memorial Rink, East Boston","Lt. Porrazzo Memorial Rink, East Boston"
-2026-12-26,164753,UPCOMING,Plymouth North,4315,,,Scituate,4343,,,Patriot,Patriot,7:00 P.M.,,0,,,,
-2026-12-26,164756,UPCOMING,Methuen,4246,,,Algonquin,4005,,,Merrimack Valley/Dual County,Quinn,7:00 P.M.,,0,,,,"Methuen High School, Methuen"
-2026-12-26,164759,UPCOMING,Amesbury/Whittier,4007,,,Silver Lake,4349,,,Cape Ann,Patriot,7:00 P.M.,,0,,,,
-2026-12-26,164762,UPCOMING,St. John’s (Shrewsbury),4368,,,Franklin,4144,,,Catholic Conference,Hockomock,7:10 P.M.,,0,,,"Loring Arena, Framingham","Loring Arena, Framingham"
-2026-12-26,164765,UPCOMING,Abington,4002,,,Rockland,4331,,,South Shore,South Shore,7:20 P.M.,,0,,,"Rockland Ice Rink, Rockland","Rockland Ice Rink, Rockland"
-2026-12-26,164768,UPCOMING,Tri-County,4392,,,Diman,4115,,,Mayflower,Mayflower,7:30 P.M.,,0,,,,
-2026-12-26,164771,UPCOMING,Melrose,4244,,,Beverly,4038,,,Middlesex,Northeastern,7:40 P.M.,,0,,,,
-2026-12-26,187950,UPCOMING,St. John’s Prep,4369,,,Central Catholic,4081,,,Catholic Conference,Merrimack Valley/Dual County,2:50 P.M.,,0,,,"Essex Sports Center, Middleton","Essex Sports Center, Middleton"
-2026-12-26,187952,UPCOMING,Pope Francis,4796,,,BC High,4029,,,Independent,Catholic Conference,4:30 P.M.,,0,,,"Essex Sports Center, Middleton","Essex Sports Center, Middleton"
+2026-12-26,164699,FINAL,Norton/Sharon/Stoughton,4295,2.0,0.0,Mansfield,4230,6.0,1.0,Tri-Valley,Hockomock,5:30 P.M.,,0,,,,
+2026-12-26,164702,FINAL,Oliver Ames,4302,1.0,0.0,Bridgewater-Raynham,4053,3.0,1.0,Hockomock,Pioneer,3:00 P.M.,,0,,,,
+2026-12-26,164705,FINAL,Gloucester,4150,2.0,1.0,Medfield,4241,1.0,0.0,Northeastern,Tri-Valley,6:00 P.M.,,0,,,,"Dorothy Talbot Rink, Gloucester"
+2026-12-26,164708,FINAL,Latin Academy,4202,1.0,0.0,Saugus,4341,4.0,1.0,Boston City,Northeastern,2:00 P.M.,,0,,,"Connery Rink, Lynn","Connery Rink, Lynn"
+2026-12-26,164711,FINAL,Ludlow,4218,13.0,1.0,Agawam,4004,2.0,0.0,Fay Division,Fay Division,2:30 P.M.,,0,,,,
+2026-12-26,164714,FINAL,Stoneham,4380,3.0,0.0,Quincy,4287,4.0,1.0,Middlesex,Patriot,4:00 P.M.,1.0,0,,,,
+2026-12-26,164717,FINAL,Bishop Fenwick,4043,2.0,2.0,Masconomet,4236,2.0,2.0,Catholic Central,Northeastern,4:00 P.M.,1.0,0,,,,
+2026-12-26,164720,FINAL,Monomoy/Mashpee,4706,3.0,1.0,Bishop Stang,4045,1.0,0.0,Cape & Islands,Independent,4:00 P.M.,,0,,,,
+2026-12-26,164723,FINAL,Marblehead,4231,0.0,0.0,Danvers,4103,3.0,1.0,Northeastern,Northeastern,4:00 P.M.,,0,,,"Dorothy Talbot Rink, Gloucester","Dorothy Talbot Rink, Gloucester"
+2026-12-26,164726,FINAL,Haverhill,4167,8.0,1.0,Manchester Essex,4229,6.0,0.0,Merrimack Valley/Dual County,Cape Ann,4:00 P.M.,,0,,,,
+2026-12-26,164729,FINAL,Lynn,4220,0.0,0.0,Triton,4395,8.0,1.0,Greater Boston,Cape Ann,4:00 P.M.,,0,,,,"Connery Rink, Lynn"
+2026-12-26,164732,FINAL,East Boston,4125,0.0,0.0,Minuteman,4255,12.0,1.0,Boston City,Commonwealth,4:40 P.M.,,0,,,,"Lt. Porrazzo Memorial Rink, East Boston"
+2026-12-26,164735,FINAL,Framingham,4143,1.0,0.0,Marshfield,4234,3.0,1.0,Bay State,Patriot,5:00 P.M.,,0,,,,"Loring Arena, Framingham"
+2026-12-26,164738,FINAL,King Philip,4197,5.0,1.0,North Andover,4283,2.0,0.0,Hockomock,Merrimack Valley/Dual County,5:00 P.M.,,0,,,"Methuen High School, Methuen","Methuen High School, Methuen"
+2026-12-26,164741,FINAL,South Shore Voc-Tech,4356,3.0,0.0,East/West Bridgewater,4126,7.0,1.0,Mayflower,South Shore,5:20 P.M.,,0,,,"Rockland Ice Rink, Rockland","Rockland Ice Rink, Rockland"
+2026-12-26,164744,FINAL,Middleborough,4247,5.0,0.0,St. John Paul II,4689,8.0,1.0,South Shore,Cape & Islands,6:00 P.M.,,0,,,,
+2026-12-26,164750,FINAL,Greater New Bedford,4156,3.0,0.0,Northbridge,4292,9.0,1.0,South Coast,CMAC,6:40 P.M.,,0,,,"Lt. Porrazzo Memorial Rink, East Boston","Lt. Porrazzo Memorial Rink, East Boston"
+2026-12-26,164753,FINAL,Plymouth North,4315,4.0,0.0,Scituate,4343,5.0,1.0,Patriot,Patriot,7:00 P.M.,,0,,,,
+2026-12-26,164756,FINAL,Methuen,4246,4.0,1.0,Algonquin,4005,2.0,0.0,Merrimack Valley/Dual County,Quinn,7:00 P.M.,,0,,,,"Methuen High School, Methuen"
+2026-12-26,164759,FINAL,Amesbury/Whittier,4007,1.0,0.0,Silver Lake,4349,3.0,1.0,Cape Ann,Patriot,7:00 P.M.,,0,,,,
+2026-12-26,164762,FINAL,St. John’s (Shrewsbury),4368,6.0,1.0,Franklin,4144,5.0,0.0,Catholic Conference,Hockomock,7:10 P.M.,,0,,,"Loring Arena, Framingham","Loring Arena, Framingham"
+2026-12-26,164765,FINAL,Abington,4002,8.0,1.0,Rockland,4331,1.0,0.0,South Shore,South Shore,7:20 P.M.,,0,,,"Rockland Ice Rink, Rockland","Rockland Ice Rink, Rockland"
+2026-12-26,164768,FINAL,Tri-County,4392,0.0,0.0,Diman,4115,5.0,1.0,Mayflower,Mayflower,7:30 P.M.,,0,,,,
+2026-12-26,164771,FINAL,Melrose,4244,0.0,0.0,Beverly,4038,2.0,1.0,Middlesex,Northeastern,7:40 P.M.,,0,,,,
+2026-12-26,187950,FINAL,St. John’s Prep,4369,2.0,1.0,Central Catholic,4081,1.0,0.0,Catholic Conference,Merrimack Valley/Dual County,2:50 P.M.,,0,,,"Essex Sports Center, Middleton","Essex Sports Center, Middleton"
+2026-12-26,187952,FINAL,Pope Francis,4796,2.0,1.0,BC High,4029,1.0,0.0,Independent,Catholic Conference,4:30 P.M.,,0,,,"Essex Sports Center, Middleton","Essex Sports Center, Middleton"
+2026-12-26,188007,FINAL,Thornton Academy,4842,2.0,0.0,Tewksbury,4389,4.0,1.0,Independent,Merrimack Valley/Dual County,1:00 P.M.,,0,,,,
+2026-12-26,188009,FINAL,Londonderry (N.H.),4213,2.0,1.0,Brookline,4059,0.0,0.0,Independent,Bay State,,,0,,,,
+2026-12-26,188024,FINAL,McCann Tech,4240,6.0,1.0,Chicopee,4088,2.0,0.0,Wright Division,Fay Division,5:00 P.M.,,0,,,"Vietnam Veterans Memorial Rink, North Adams","Vietnam Veterans Memorial Rink, North Adams"
+2026-12-27,164774,UPCOMING,East Boston,4125,,,Greater New Bedford,4156,,,Boston City,South Coast,,,0,,,,"Lt. Porrazzo Memorial Rink, East Boston"
 2026-12-27,164777,UPCOMING,Dracut,4119,,,Medford,4242,,,Merrimack Valley/Dual County,Greater Boston,12:30 P.M.,,0,,,,
 2026-12-27,164780,UPCOMING,St. Mary’s,4374,,,Bishop Feehan,4042,,,Catholic Central,Independent,2:00 P.M.,,0,,,"Warrior Ice Arena, Boston","Warrior Ice Arena, Boston"
 2026-12-27,164783,UPCOMING,Dennis-Yarmouth,4111,,,Barnstable,4024,,,Cape & Islands,Pioneer,3:00 P.M.,,0,,,,
 2026-12-27,164786,UPCOMING,Archbishop Williams,4012,,,Xaverian,4446,,,Catholic Central,Catholic Conference,3:00 P.M.,,0,,,"Canton Ice House, Canton","Canton Ice House, Canton"
-2026-12-27,164789,UPCOMING,Falmouth,4134,,,Wellesley,4413,,,Cape & Islands,Bay State,3:00 P.M.,,0,,,,"Falmouth Ice Arena, Falmouth"
+2026-12-27,164789,UPCOMING,Essex Tech,4745,,,Wellesley,4413,,,Cape Ann,Bay State,3:00 P.M.,,0,,,"Falmouth Ice Arena, Falmouth","Falmouth Ice Arena, Falmouth"
 2026-12-27,164792,UPCOMING,Westwood,4424,,,Canton,4071,,,Tri-Valley,Hockomock,3:30 P.M.,,0,,,,
 2026-12-27,164795,UPCOMING,Catholic Memorial,4080,,,Fairfield Prep (Conn.),4640,,,Catholic Conference,Independent,4:00 P.M.,,0,,,"Warrior Ice Arena, Boston","Warrior Ice Arena, Boston"
 2026-12-27,164798,UPCOMING,Lexington,4209,,,Concord-Carlisle,4097,,,Independent,Merrimack Valley/Dual County,5:15 P.M.,,0,,,,"Hayden Rink, Lexington"
 2026-12-27,164801,UPCOMING,Bedford,4031,,,Acton-Boxborough,4003,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:15 P.M.,,0,,,"Hayden Rink, Lexington","Hayden Rink, Lexington"
-2026-12-27,167619,UPCOMING,Braintree,4051,,,Hingham,4171,,,Bay State,Independent,1:00 P.M.,,0,,,"Metropolis Rink, Canton","Metropolis Rink, Canton"
-2026-12-28,164804,UPCOMING,Blackstone Valley,4046,,,Taunton,4388,,,CMAC,Hockomock,12:01 A.M.,,0,,,,
+2026-12-27,167619,UPCOMING,Braintree,4051,,,Hingham,4171,,,Bay State,Independent,1:00 P.M.,,0,,,"Canton Ice House, Canton","Canton Ice House, Canton"
+2026-12-27,188012,UPCOMING,Marblehead,4231,,,Medfield,4241,,,Northeastern,Tri-Valley,3:00 P.M.,,0,,,"Dorothy Talbot Rink, Gloucester","Dorothy Talbot Rink, Gloucester"
+2026-12-27,188013,UPCOMING,Gloucester,4150,,,Danvers,4103,,,Northeastern,Northeastern,6:00 P.M.,,0,,,,"Dorothy Talbot Rink, Gloucester"
+2026-12-27,188015,UPCOMING,Triton,4395,,,Saugus,4341,,,Cape Ann,Northeastern,6:00 P.M.,,0,,,"Connery Rink, Lynn","Connery Rink, Lynn"
+2026-12-27,188018,UPCOMING,Lynn,4220,,,Latin Academy,4202,,,Greater Boston,Boston City,4:00 P.M.,,0,,,,"Connery Rink, Lynn"
+2026-12-27,188020,UPCOMING,Framingham,4143,,,Franklin,4144,,,Bay State,Hockomock,4:00 P.M.,,0,,,,"Loring Arena, Framingham"
+2026-12-27,188022,UPCOMING,Marshfield,4234,,,St. John’s (Shrewsbury),4368,,,Patriot,Catholic Conference,6:10 P.M.,,0,,,"Loring Arena, Framingham","Loring Arena, Framingham"
+2026-12-27,188025,UPCOMING,Methuen,4246,,,King Philip,4197,,,Merrimack Valley/Dual County,Hockomock,7:00 P.M.,,0,,,,"Methuen High School, Methuen"
+2026-12-27,188026,UPCOMING,Minuteman,4255,,,Northbridge,4292,,,Commonwealth,CMAC,,,0,,,"Lt. Porrazzo Memorial Rink, East Boston","Lt. Porrazzo Memorial Rink, East Boston"
+2026-12-27,188028,UPCOMING,Cheverus (Maine),4642,,,Tewksbury,4389,,,Independent,Merrimack Valley/Dual County,2:00 P.M.,,0,,,,
+2026-12-27,188037,UPCOMING,Windham (N.H.),4718,,,Brookline,4059,,,Independent,Bay State,2:45 P.M.,,0,,,,
+2026-12-27,188040,UPCOMING,Algonquin,4005,,,North Andover,4283,,,Quinn,Merrimack Valley/Dual County,5:00 P.M.,,0,,,"Methuen High School, Methuen","Methuen High School, Methuen"
+2026-12-28,164804,UPCOMING,Blackstone Valley,4046,,,Taunton,4388,,,CMAC,Hockomock,12:30 P.M.,,0,,,,"Blackstone Valley IcePlex, Hopedale"
 2026-12-28,164807,UPCOMING,Boston Latin,4049,,,Winthrop,4437,,,Merrimack Valley/Dual County,Northeastern,10:00 A.M.,,0,,,"Murphy Memorial Rink, South Boston","Murphy Memorial Rink, South Boston"
 2026-12-28,164810,UPCOMING,Middleborough,4247,,,Cohasset/Hull,4094,,,South Shore,South Shore,11:00 A.M.,,0,,,,
 2026-12-28,164813,UPCOMING,East Longmeadow,4127,,,Minnechaug,4254,,,Berry Division,Berry Division,12:00 P.M.,,0,,,,
@@ -2199,8 +2214,8 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-28,164849,UPCOMING,Burlington,4065,,,St. Bernard’s,4365,,,Middlesex,CMAC,3:10 P.M.,,0,,,"Hallenborg Pavilion, Billerica","Hallenborg Pavilion, Billerica"
 2026-12-28,164852,UPCOMING,Gardner,4147,,,Oakmont,4299,,,Coughlin,Coughlin,3:30 P.M.,,0,,,,"Veteran's Arena, Gardner"
 2026-12-28,164855,UPCOMING,Needham,4272,,,Wachusett,4400,,,Bay State,Roy,3:30 P.M.,,0,,,"William Chase Arena, Natick","William Chase Arena, Natick"
-2026-12-28,164858,UPCOMING,Winchester,4434,,,Reading,4328,,,Middlesex,Middlesex,4:00 P.M.,,0,,,,
-2026-12-28,164861,UPCOMING,Assabet,4016,,,Worcester,4066,,,CMAC,CMAC,4:00 P.M.,,0,,,,
+2026-12-28,164858,UPCOMING,Winchester,4434,,,Reading,4328,,,Middlesex,Middlesex,12:00 P.M.,,0,,,,
+2026-12-28,164861,UPCOMING,Assabet,4016,,,Worcester,4066,,,CMAC,CMAC,4:00 P.M.,,0,,,"Navin Rink, Marlborough","Navin Rink, Marlborough"
 2026-12-28,164864,UPCOMING,Oliver Ames,4302,,,Newton South,4280,,,Hockomock,Merrimack Valley/Dual County,4:00 P.M.,,0,,,,
 2026-12-28,164867,UPCOMING,Grafton,4153,,,St. John Paul II,4689,,,Mid-Wach,Cape & Islands,4:30 P.M.,,0,,,"Wallace Civic Center, Fitchburg","Wallace Civic Center, Fitchburg"
 2026-12-28,164870,UPCOMING,Ludlow,4218,,,West Springfield,4417,,,Fay Division,Berry Division,5:00 P.M.,,0,,,,
@@ -2211,6 +2226,12 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-28,164885,UPCOMING,Natick,4270,,,Arlington Catholic,4014,,,Bay State,Catholic Central,7:30 P.M.,,0,,,,"William Chase Arena, Natick"
 2026-12-28,164888,UPCOMING,Agawam,4004,,,McCann Tech,4240,,,Fay Division,Wright Division,8:00 P.M.,,0,,,,
 2026-12-28,164891,UPCOMING,Hudson,4182,,,Westborough,4418,,,Quinn,Quinn,8:00 P.M.,,0,,,,
+2026-12-28,188032,UPCOMING,Abington,4002,,,East/West Bridgewater,4126,,,South Shore,South Shore,7:30 P.M.,,0,,,"Rockland Ice Rink, Rockland","Rockland Ice Rink, Rockland"
+2026-12-28,188034,UPCOMING,Rockland,4331,,,South Shore Voc-Tech,4356,,,South Shore,Mayflower,5:50 P.M.,,0,,,,"Rockland Ice Rink, Rockland"
+2026-12-28,188043,UPCOMING,Cambridge,4067,,,Somerville,4351,,,Merrimack Valley/Dual County,Greater Boston,2:00 P.M.,,0,,,,"Simoni Memorial Rink, Cambridge"
+2026-12-28,188044,UPCOMING,North Reading,4288,,,Nashoba,4267,,,Cape Ann,Roy,4:00 P.M.,,0,,,"Simoni Memorial Rink, Cambridge","Simoni Memorial Rink, Cambridge"
+2026-12-28,188045,UPCOMING,Belmont,4034,,,North Attleborough,4284,,,Middlesex,Hockomock,1:00 P.M.,,0,,,,
+2026-12-28,188048,UPCOMING,Northeast,4293,,,Tri-County,4392,,,Commonwealth,Mayflower,2:00 P.M.,,0,,,"Navin Rink, Marlborough","Navin Rink, Marlborough"
 2026-12-29,164894,UPCOMING,Duxbury,4123,,,Barnstable,4024,,,Patriot,Pioneer,6:20 P.M.,,0,,,,
 2026-12-29,164897,UPCOMING,Middleborough,4247,,,Bishop Stang,4045,,,South Shore,Independent,11:00 A.M.,,0,,,,
 2026-12-29,164900,UPCOMING,Wakefield,4402,,,Masconomet,4236,,,Middlesex,Northeastern,12:00 P.M.,,0,,,,
@@ -2343,3 +2364,74 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2027-01-05,168834,UPCOMING,Blue Hills,4047,,,Cohasset/Hull,4094,,,Mayflower,South Shore,6:00 P.M.,,0,,,,
 2027-01-05,168837,UPCOMING,Medfield,4241,,,Medway/Bellingham,4243,,,Tri-Valley,Tri-Valley,7:30 P.M.,,0,,,,
 2027-01-05,168840,UPCOMING,Agawam,4004,,,Minnechaug,4254,,,Fay Division,Berry Division,8:30 P.M.,,0,,,,
+2027-01-06,167623,UPCOMING,Duxbury,4123,,,Hingham,4171,,,Patriot,Independent,7:20 P.M.,,0,,,,
+2027-01-06,167646,UPCOMING,Bishop Feehan,4042,,,Pope Francis,4796,,,Independent,Independent,6:30 P.M.,,0,,,,
+2027-01-06,167664,UPCOMING,Canton,4071,,,Franklin,4144,,,Hockomock,Hockomock,7:00 P.M.,,0,,,,
+2027-01-06,167685,UPCOMING,Xaverian,4446,,,Catholic Memorial,4080,,,Catholic Conference,Catholic Conference,7:00 P.M.,,0,,,,
+2027-01-06,167741,UPCOMING,St. John’s (Shrewsbury),4368,,,BC High,4029,,,Catholic Conference,Catholic Conference,8:00 P.M.,,0,,,,
+2027-01-06,167776,UPCOMING,Malden Catholic,4228,,,St. John’s Prep,4369,,,Catholic Conference,Catholic Conference,5:00 P.M.,,0,,,,
+2027-01-06,167802,UPCOMING,St. Mary’s,4374,,,Tewksbury,4389,,,Catholic Central,Merrimack Valley/Dual County,8:00 P.M.,,0,,,,
+2027-01-06,167837,UPCOMING,Norton/Sharon/Stoughton,4295,,,Westwood,4424,,,Tri-Valley,Tri-Valley,5:00 P.M.,,0,,,,
+2027-01-06,167875,UPCOMING,Reading,4328,,,Stoneham,4380,,,Middlesex,Middlesex,7:45 P.M.,,0,,,,
+2027-01-06,167905,UPCOMING,Arlington,4013,,,Burlington,4065,,,Middlesex,Middlesex,6:00 P.M.,,0,,,,
+2027-01-06,167954,UPCOMING,Whitman-Hanson,4427,,,Marshfield,4234,,,Patriot,Patriot,7:50 P.M.,,0,,,,
+2027-01-06,167980,UPCOMING,Archbishop Williams,4012,,,Arlington Catholic,4014,,,Catholic Central,Catholic Central,7:10 P.M.,,0,,,,
+2027-01-06,167993,UPCOMING,Martha’s Vineyard,4235,,,Falmouth,4134,,,Cape & Islands,Cape & Islands,4:30 P.M.,,0,,,,
+2027-01-06,168843,UPCOMING,ORR/Fairhaven,4301,,,Bourne,4050,,,South Coast,South Coast,4:00 P.M.,,0,,,,
+2027-01-06,168846,UPCOMING,Taunton,4388,,,Oliver Ames,4302,,,Hockomock,Hockomock,4:00 P.M.,,0,,,,
+2027-01-06,168849,UPCOMING,Tri-County,4392,,,South Shore Voc-Tech,4356,,,Mayflower,Mayflower,4:00 P.M.,,0,,,,
+2027-01-06,168852,UPCOMING,Bedford,4031,,,Cambridge,4067,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,4:00 P.M.,,0,,,,
+2027-01-06,168855,UPCOMING,Somerset Berkley,4350,,,Greater New Bedford,4156,,,South Coast,South Coast,4:00 P.M.,,0,,,,
+2027-01-06,168858,UPCOMING,Lincoln-Sudbury,4211,,,Chelmsford,4085,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,4:00 P.M.,,0,,,,
+2027-01-06,168861,UPCOMING,Concord-Carlisle,4097,,,Waltham,4405,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,4:10 P.M.,,0,,,,
+2027-01-06,168867,UPCOMING,Belmont,4034,,,Wakefield,4402,,,Middlesex,Middlesex,5:00 P.M.,,0,,,,
+2027-01-06,168870,UPCOMING,Worcester,4066,,,Littleton/Bromfield,4212,,,CMAC,Coughlin,5:00 P.M.,,0,,,,
+2027-01-06,168879,UPCOMING,Norwood,4297,,,Bishop Fenwick,4043,,,Tri-Valley,Catholic Central,5:00 P.M.,,0,,,,
+2027-01-06,168882,UPCOMING,Blue Hills,4047,,,Southeastern/B-P,4358,,,Mayflower,Mayflower,5:00 P.M.,,0,,,,
+2027-01-06,168885,UPCOMING,Swampcott,4383,,,Beverly,4038,,,Northeastern,Northeastern,5:15 P.M.,,0,,,,
+2027-01-06,168888,UPCOMING,Nantucket,4265,,,St. John Paul II,4689,,,Cape & Islands,Cape & Islands,5:15 P.M.,,0,,,,
+2027-01-06,168891,UPCOMING,Lowell,4216,,,Methuen,4246,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,5:30 P.M.,,0,,,,
+2027-01-06,168894,UPCOMING,Plymouth North,4315,,,Hanover,4164,,,Patriot,Patriot,5:30 P.M.,,0,,,,
+2027-01-06,168897,UPCOMING,Somerville,4351,,,Medford,4242,,,Greater Boston,Greater Boston,5:30 P.M.,,0,,,,
+2027-01-06,168900,UPCOMING,Newton North,4279,,,Natick,4270,,,Bay State,Bay State,5:45 P.M.,,0,,,,
+2027-01-06,168903,UPCOMING,Rockland,4331,,,Abington,4002,,,South Shore,South Shore,5:50 P.M.,,0,,,,
+2027-01-06,168906,UPCOMING,Dartmouth,4105,,,Milton,4252,,,Pioneer,Bay State,6:00 P.M.,,0,,,,
+2027-01-06,168909,UPCOMING,Monomoy/Mashpee,4706,,,Dennis-Yarmouth,4111,,,Cape & Islands,Cape & Islands,6:00 P.M.,,0,,,,
+2027-01-06,168912,UPCOMING,Needham,4272,,,Weymouth,4425,,,Bay State,Bay State,6:00 P.M.,,0,,,,
+2027-01-06,168915,UPCOMING,Mansfield,4230,,,Attleboro,4018,,,Hockomock,Hockomock,6:00 P.M.,,0,,,,
+2027-01-06,168918,UPCOMING,Diman,4115,,,Upper Cape,4457,,,Mayflower,Mayflower,6:00 P.M.,,0,,,,
+2027-01-06,168921,UPCOMING,Gloucester,4150,,,Danvers,4103,,,Northeastern,Northeastern,6:00 P.M.,,0,,,,
+2027-01-06,168924,UPCOMING,Bridgewater-Raynham,4053,,,Pembroke,4308,,,Pioneer,Patriot,6:00 P.M.,,0,,,,
+2027-01-06,168927,UPCOMING,Hopkinton,4180,,,D-S/Weston,4118,,,Tri-Valley,Tri-Valley,6:00 P.M.,,0,,,,
+2027-01-06,168930,UPCOMING,Quincy,4326,,,Scituate,4343,,,Independent,Patriot,6:00 P.M.,,0,,,,
+2027-01-06,168933,UPCOMING,Braintree,4051,,,Walpole,4404,,,Bay State,Bay State,6:00 P.M.,,0,,,,
+2027-01-06,168939,UPCOMING,Wellesley,4413,,,Brookline,4059,,,Bay State,Bay State,6:00 P.M.,,0,,,,
+2027-01-06,168942,UPCOMING,Winthrop,4437,,,Masconomet,4236,,,Northeastern,Northeastern,6:10 P.M.,,0,,,,
+2027-01-06,168945,UPCOMING,Nauset,4271,,,Sandwich,4340,,,Cape & Islands,Cape & Islands,6:10 P.M.,,0,,,,
+2027-01-06,168948,UPCOMING,Algonquin,4005,,,Auburn,4019,,,Quinn,CMAC,6:15 P.M.,,0,,,,
+2027-01-06,168951,UPCOMING,Essex Tech,4745,,,Manchester Essex,4229,,,Cape Ann,Cape Ann,6:30 P.M.,,0,,,,
+2027-01-06,168954,UPCOMING,Oakmont,4299,,,Lunenburg/Ayer Shirley,4219,,,Coughlin,Coughlin,6:30 P.M.,,0,,,,
+2027-01-06,168963,UPCOMING,Grafton,4153,,,North Middlesex,4286,,,Mid-Wach,Roy,7:00 P.M.,,0,,,,
+2027-01-06,168966,UPCOMING,Central Catholic,4081,,,Westford,4421,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:00 P.M.,,0,,,,
+2027-01-06,168969,UPCOMING,Newburyport,4276,,,North Reading,4288,,,Cape Ann,Cape Ann,7:00 P.M.,,0,,,,
+2027-01-06,168972,UPCOMING,Holliston/Ashland,4174,,,Dedham,4108,,,Tri-Valley,Tri-Valley,7:00 P.M.,,0,,,,
+2027-01-06,168975,UPCOMING,Easthampton,4130,,,Taconic,4385,,,Wright Division,Independent,7:00 P.M.,,0,,,,
+2027-01-06,168978,UPCOMING,Woburn,4438,,,Watertown,4409,,,Middlesex,Middlesex,7:00 P.M.,,0,,,,
+2027-01-06,168981,UPCOMING,Billerica,4040,,,Andover,4009,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:00 P.M.,,0,,,,
+2027-01-06,168984,UPCOMING,Canton (Conn.),4941,,,Franklin,4144,,,Independent,Hockomock,7:00 P.M.,,0,,,,
+2027-01-06,168990,UPCOMING,Nashoba  Tech/Greater Lowell,4268,,,Northeast,4293,,,Commonwealth,Commonwealth,7:10 P.M.,,0,,,,
+2027-01-06,168993,UPCOMING,Lynnfield,4223,,,Triton,4395,,,Cape Ann,Cape Ann,7:15 P.M.,,0,,,,
+2027-01-06,168996,UPCOMING,Groton-Dunstable,4160,,,Hudson,4182,,,Roy,Quinn,7:15 P.M.,,0,,,,
+2027-01-06,168999,UPCOMING,Lexington,4209,,,Wilmington,4432,,,Independent,Middlesex,7:15 P.M.,,0,,,,
+2027-01-06,169002,UPCOMING,Dracut,4119,,,Haverhill,4167,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:15 P.M.,,0,,,,
+2027-01-06,169008,UPCOMING,Hopedale,4507,,,Blackstone Valley,4046,,,CMAC,CMAC,7:30 P.M.,,0,,,,
+2027-01-06,169011,UPCOMING,Foxborough,4142,,,North Attleborough,4284,,,Hockomock,Hockomock,7:30 P.M.,,0,,,,
+2027-01-06,169014,UPCOMING,Plymouth South,4316,,,Silver Lake,4349,,,Patriot,Patriot,7:30 P.M.,,0,,,,
+2027-01-06,169017,UPCOMING,Saugus,4341,,,Marblehead,4231,,,Northeastern,Northeastern,7:40 P.M.,,0,,,,
+2027-01-06,169020,UPCOMING,Westfield,4419,,,Ludlow,4218,,,Berry Division,Fay Division,7:45 P.M.,,0,,,,
+2027-01-06,169023,UPCOMING,Newton South,4280,,,North Andover,4283,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:45 P.M.,,0,,,,
+2027-01-06,169026,UPCOMING,Acton-Boxborough,4003,,,Boston Latin,4049,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:45 P.M.,,0,,,,
+2027-01-06,169035,UPCOMING,Bishop Stang,4045,,,ORR/Fairhaven,4301,,,Independent,South Coast,8:00 P.M.,,0,,,,
+2027-01-06,169041,UPCOMING,Minuteman,4255,,,Lynn English,4221,,,Commonwealth,Independent,8:00 P.M.,,0,,,,
+2027-01-06,169044,UPCOMING,East/West Bridgewater,4126,,,Norwell,4296,,,South Shore,South Shore,8:00 P.M.,,0,,,,
+2027-01-06,169050,UPCOMING,Shrewsbury,4348,,,Wachusett,4400,,,Merrimack Valley/Dual County,Roy,8:15 P.M.,,0,,,,

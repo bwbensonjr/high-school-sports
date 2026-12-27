@@ -1,6 +1,6 @@
 # Girls Basketball - 2026 Season
 
-Generated: 2026-12-26 13:37
+Generated: 2026-12-27 13:51
 
 ## Upcoming Games
 
@@ -189,61 +189,64 @@ Generated: 2026-12-26 13:37
 | 2027-01-04 | 6:30 P.M. | Uxbridge | Douglas | 11.1% | -12.9 |
 | 2027-01-04 | 7:00 P.M. | Ware | Palmer | 81.4% | +12.3 |
 | 2027-01-04 | 6:30 P.M. | Nauset | Wareham | 4.3% | -20.2 |
-| 2027-01-04 | 5:00 P.M. | Salem (N.J.) | Latin Academy | 23.6% | -6.5 |
-| 2027-01-04 | 6:30 P.M. | Methuen | Whittier | 17.4% | -9.2 |
 | 2027-01-04 | 6:30 P.M. | West Boylston | Murdock | 73.1% | +8.9 |
+| 2027-01-04 | 6:30 P.M. | Methuen | Whittier | 17.4% | -9.2 |
+| 2027-01-04 | 3:30 P.M. | Holbrook | Codman Charter | 88.3% | +16.1 |
 | 2027-01-04 | 3:30 P.M. | Excel Academy | East Boston | 80.9% | +12.0 |
 | 2027-01-04 | 3:30 P.M. | Mashpee | Nantucket | 38.3% | -1.6 |
 | 2027-01-04 | 4:00 P.M. | English High | Snowden | 55.0% | +3.2 |
 | 2027-01-04 | 4:00 P.M. | TechBoston/Henderson | Charlestown | 91.7% | +18.8 |
+| 2027-01-04 | 5:00 P.M. | Salem (N.J.) | Latin Academy | 23.6% | -6.5 |
 | 2027-01-04 | 5:00 P.M. | Bristol-Plymouth | Bishop Stang | 61.1% | +5.0 |
-| 2027-01-04 | 5:00 P.M. | Maimonides | Neighborhood House Charter | 8.7% | -14.8 |
 | 2027-01-04 | 5:00 P.M. | Tri-County | Old Colony | 93.8% | +21.1 |
 | 2027-01-04 | 5:00 P.M. | Whitinsville Christian | Bartlett | 20.7% | -7.7 |
 | 2027-01-04 | 5:30 P.M. | Shawsheen | Chelsea | 90.0% | +17.4 |
 | 2027-01-04 | 6:00 P.M. | Worcester North | Keefe Tech | 8.5% | -15.1 |
 | 2027-01-04 | 6:00 P.M. | Ayer Shirley | Narragansett | 27.7% | -5.0 |
-| 2027-01-04 | 3:30 P.M. | Holbrook | Codman Charter | 88.3% | +16.1 |
+| 2027-01-04 | 5:00 P.M. | Maimonides | Neighborhood House Charter | 8.7% | -14.8 |
 | 2027-01-04 | 6:00 P.M. | Drury | Pittsfield | 53.5% | +2.8 |
-| 2027-01-04 | 6:00 P.M. | Gloucester | Saugus | 65.4% | +6.3 |
-| 2027-01-04 | 6:00 P.M. | Westfield Tech | Hampden Charter East | 84.2% | +13.7 |
-| 2027-01-04 | 6:00 P.M. | Westborough | Marlborough | 77.1% | +10.4 |
-| 2027-01-04 | 6:00 P.M. | Taconic | Monson | 46.6% | +0.8 |
-| 2027-01-04 | 6:00 P.M. | Weston | Wayland | 88.5% | +16.3 |
-| 2027-01-04 | 6:30 P.M. | New Bedford | Barnstable | 44.9% | +0.4 |
-| 2027-01-04 | 6:00 P.M. | Wilmington | Swampscott | 45.1% | +0.4 |
-| 2027-01-04 | 6:00 P.M. | Quabbin | Oxford | 34.2% | -2.9 |
-| 2027-01-04 | 6:00 P.M. | Tyngsborough | Lunenburg | 76.6% | +10.2 |
-| 2027-01-04 | 6:00 P.M. | Clinton | Maynard | 29.6% | -4.4 |
 | 2027-01-04 | 6:00 P.M. | Groton-Dunstable | Fitchburg | 76.4% | +10.1 |
-| 2027-01-05 | 6:30 P.M. | Methuen | Central Catholic | 32.6% | -3.3 |
-| 2027-01-05 | 6:30 P.M. | Bellingham | Holliston | 94.5% | +22.0 |
-| 2027-01-05 | 6:30 P.M. | Cardinal Spellman | Cathedral | 9.6% | -14.1 |
+| 2027-01-04 | 6:00 P.M. | Clinton | Maynard | 29.6% | -4.4 |
+| 2027-01-04 | 6:00 P.M. | Tyngsborough | Lunenburg | 76.6% | +10.2 |
+| 2027-01-04 | 6:00 P.M. | Quabbin | Oxford | 34.2% | -2.9 |
+| 2027-01-04 | 6:00 P.M. | Wilmington | Swampscott | 45.1% | +0.4 |
+| 2027-01-04 | 6:30 P.M. | New Bedford | Barnstable | 44.9% | +0.4 |
+| 2027-01-04 | 6:00 P.M. | Taconic | Monson | 46.6% | +0.8 |
+| 2027-01-04 | 6:00 P.M. | Westborough | Marlborough | 77.1% | +10.4 |
+| 2027-01-04 | 6:00 P.M. | Westfield Tech | Hampden Charter East | 84.2% | +13.7 |
+| 2027-01-04 | 6:00 P.M. | Gloucester | Saugus | 65.4% | +6.3 |
+| 2027-01-04 | 6:00 P.M. | Weston | Wayland | 88.5% | +16.3 |
 | 2027-01-05 | 6:30 P.M. | North Andover | Billerica | 29.9% | -4.2 |
-| 2027-01-05 | 6:30 P.M. | Greater New Bedford | Somerset Berkley | 81.7% | +12.4 |
+| 2027-01-05 | 6:30 P.M. | Lawrence | Dracut | 6.1% | -17.6 |
 | 2027-01-05 | 6:30 P.M. | Foxborough | King Philip | 89.2% | +16.7 |
 | 2027-01-05 | 6:30 P.M. | Brockton | Durfee | 41.8% | -0.5 |
 | 2027-01-05 | 6:30 P.M. | Lowell | Chelmsford | 78.7% | +11.1 |
-| 2027-01-05 | 6:30 P.M. | Bourne | West Bridgewater | 16.7% | -9.6 |
 | 2027-01-05 | 6:30 P.M. | Manchester Essex | Amesbury | 80.9% | +12.0 |
-| 2027-01-05 | 6:30 P.M. | Lawrence | Dracut | 6.1% | -17.6 |
+| 2027-01-05 | 6:30 P.M. | Worcester South | Millbury | 55.1% | +3.3 |
+| 2027-01-05 | 6:30 P.M. | North Quincy | Hanover | 89.9% | +17.3 |
+| 2027-01-05 | 6:30 P.M. | Leicester | Nipmuc | 95.4% | +23.3 |
+| 2027-01-05 | 6:30 P.M. | Cardinal Spellman | Cathedral | 9.6% | -14.1 |
+| 2027-01-05 | 6:30 P.M. | Greater New Bedford | Somerset Berkley | 81.7% | +12.4 |
+| 2027-01-05 | 6:30 P.M. | Bellingham | Holliston | 94.5% | +22.0 |
+| 2027-01-05 | 6:30 P.M. | East Bridgewater | Norwell | 85.7% | +14.5 |
+| 2027-01-05 | 6:30 P.M. | Bourne | West Bridgewater | 16.7% | -9.6 |
 | 2027-01-05 | 6:30 P.M. | Rockland | Hull | 77.7% | +10.6 |
-| 2027-01-05 | 6:30 P.M. | Bridgewater-Raynham | Dartmouth | 50.3% | +1.9 |
+| 2027-01-05 | 6:30 P.M. | Hopedale | Sutton | 80.2% | +11.7 |
 | 2027-01-05 | 6:30 P.M. | Auburn | Blackstone-Millville | 70.8% | +8.1 |
 | 2027-01-05 | 6:30 P.M. | Mansfield | Canton | 90.2% | +17.5 |
 | 2027-01-05 | 6:30 P.M. | Tantasqua | Advanced Math and Science | 62.0% | +5.3 |
-| 2027-01-05 | 6:30 P.M. | Archbishop Williams | St. Mary’s | 65.4% | +6.3 |
+| 2027-01-05 | 6:30 P.M. | Bridgewater-Raynham | Dartmouth | 50.3% | +1.9 |
 | 2027-01-05 | 6:30 P.M. | Triton | Hamilton-Wenham | 27.6% | -5.0 |
 | 2027-01-05 | 6:30 P.M. | St. Bernard’s | Quaboag | 73.0% | +8.8 |
 | 2027-01-05 | 6:30 P.M. | Stoughton | Attleboro | 75.4% | +9.7 |
 | 2027-01-05 | 6:30 P.M. | Old Rochester | Apponequet | 51.6% | +2.2 |
-| 2027-01-05 | 6:30 P.M. | East Bridgewater | Norwell | 85.7% | +14.5 |
-| 2027-01-05 | 6:30 P.M. | Worcester South | Millbury | 55.1% | +3.3 |
-| 2027-01-05 | 6:30 P.M. | Silver Lake | Hingham | 23.0% | -6.8 |
-| 2027-01-05 | 6:30 P.M. | Hopedale | Sutton | 80.2% | +11.7 |
-| 2027-01-05 | 6:30 P.M. | North Quincy | Hanover | 89.9% | +17.3 |
-| 2027-01-05 | 6:30 P.M. | Marshfield | Duxbury | 76.6% | +10.2 |
 | 2027-01-05 | 6:30 P.M. | Hopkinton | Norton | 74.5% | +9.4 |
+| 2027-01-05 | 6:30 P.M. | Methuen | Central Catholic | 32.6% | -3.3 |
+| 2027-01-05 | 6:30 P.M. | Weymouth | Needham | 0.7% | -33.5 |
+| 2027-01-05 | 6:30 P.M. | Pentucket | Lynnfield | 65.7% | +6.4 |
+| 2027-01-05 | 6:30 P.M. | Walpole | Braintree | 49.2% | +1.6 |
+| 2027-01-05 | 7:00 P.M. | Pioneer Valley | Turners Falls | 96.5% | +25.3 |
+| 2027-01-05 | 7:00 P.M. | Winchester | Wakefield | 42.1% | -0.5 |
 | 2027-01-05 | 7:00 P.M. | Monument Mtn. | Easthampton | 27.7% | -5.0 |
 | 2027-01-05 | 7:00 P.M. | Blackstone Valley | Northbridge | 22.5% | -7.0 |
 | 2027-01-05 | 7:00 P.M. | Woburn | Wilmington | 89.4% | +16.9 |
@@ -256,10 +259,10 @@ Generated: 2026-12-26 13:37
 | 2027-01-05 | 6:30 P.M. | Bedford | Newton South | 92.3% | +19.4 |
 | 2027-01-05 | 6:30 P.M. | Cohasset | Abington | 83.0% | +13.0 |
 | 2027-01-05 | 6:30 P.M. | Mt. Greylock | Taconic | 97.0% | +26.3 |
-| 2027-01-05 | 6:30 P.M. | Leicester | Nipmuc | 95.4% | +23.3 |
-| 2027-01-05 | 6:30 P.M. | Pentucket | Lynnfield | 65.7% | +6.4 |
+| 2027-01-05 | 6:30 P.M. | Silver Lake | Hingham | 23.0% | -6.8 |
+| 2027-01-05 | 6:30 P.M. | Lowell Catholic | Greater Lawrence | 17.2% | -9.3 |
 | 2027-01-05 | 6:30 P.M. | Sharon | Franklin | 9.8% | -14.0 |
-| 2027-01-05 | 6:00 P.M. | Haverhill | Andover | 2.3% | -24.9 |
+| 2027-01-05 | 6:30 P.M. | Marshfield | Duxbury | 76.6% | +10.2 |
 | 2027-01-05 | 6:30 P.M. | Bishop Fenwick | Arlington Catholic | 98.1% | +29.6 |
 | 2027-01-05 | 6:30 P.M. | Natick | Newton North | 91.6% | +18.8 |
 | 2027-01-05 | 6:30 P.M. | Springfield International | Holyoke | 97.0% | +26.5 |
@@ -267,13 +270,12 @@ Generated: 2026-12-26 13:37
 | 2027-01-05 | 6:30 P.M. | Monty Tech | Burncoat | 83.9% | +13.5 |
 | 2027-01-05 | 6:30 P.M. | Newburyport | North Reading | 21.2% | -7.5 |
 | 2027-01-05 | 6:30 P.M. | Fairhaven | Joseph Case | 62.1% | +5.3 |
-| 2027-01-05 | 6:30 P.M. | Walpole | Braintree | 49.2% | +1.6 |
 | 2027-01-05 | 6:30 P.M. | Sandwich | Falmouth | 49.6% | +1.7 |
-| 2027-01-05 | 6:30 P.M. | Weymouth | Needham | 0.7% | -33.5 |
-| 2027-01-05 | 6:30 P.M. | Lowell Catholic | Greater Lawrence | 17.2% | -9.3 |
-| 2027-01-05 | 6:00 P.M. | St. Paul | Uxbridge | 35.3% | -2.5 |
-| 2027-01-05 | 6:00 P.M. | Somerville | Lynn English | 97.7% | +28.5 |
-| 2027-01-05 | 6:00 P.M. | Lynn Classical | Everett | 86.9% | +15.2 |
+| 2027-01-05 | 6:00 P.M. | Haverhill | Andover | 2.3% | -24.9 |
+| 2027-01-05 | 6:30 P.M. | Archbishop Williams | St. Mary’s | 65.4% | +6.3 |
+| 2027-01-05 | 6:00 P.M. | Pembroke | Scituate | 95.2% | +23.0 |
+| 2027-01-05 | 5:30 P.M. | Greater Lowell | Shawsheen | 43.1% | -0.2 |
+| 2027-01-05 | 5:30 P.M. | Lynn Tech | Mystic Valley | 75.2% | +9.7 |
 | 2027-01-05 | 5:30 P.M. | Nauset | Martha’s Vineyard | 44.5% | +0.2 |
 | 2027-01-05 | 5:30 P.M. | Carver | Westport | 86.8% | +15.2 |
 | 2027-01-05 | 5:30 P.M. | New Heights Charter | Milton | 13.9% | -11.1 |
@@ -284,12 +286,12 @@ Generated: 2026-12-26 13:37
 | 2027-01-05 | 5:00 P.M. | Boston Prep | Brooke Charter | 12.0% | -12.3 |
 | 2027-01-05 | 5:00 P.M. | Plymouth South | Quincy | 3.7% | -21.2 |
 | 2027-01-05 | 5:00 P.M. | Whitman-Hanson | Plymouth North | 89.2% | +16.8 |
+| 2027-01-05 | 5:30 P.M. | Salem (N.J.) | Cristo Rey | 84.5% | +13.8 |
 | 2027-01-05 | 5:00 P.M. | Nantucket | Sturgis East | 93.7% | +20.9 |
-| 2027-01-05 | 4:30 P.M. | Parker Charter | David Prouty | 48.4% | +1.3 |
 | 2027-01-05 | 4:30 P.M. | Brookline | Wellesley | 70.6% | +8.0 |
 | 2027-01-05 | 4:30 P.M. | Salem Academy | Innovation Academy | 50.3% | +1.9 |
 | 2027-01-05 | 4:30 P.M. | Roxbury Prep | Randolph | 21.6% | -7.3 |
-| 2027-01-05 | 4:15 P.M. | Pioneer Charter II | Collegiate Charter | 15.6% | -10.2 |
+| 2027-01-05 | 6:00 P.M. | St. Paul | Uxbridge | 35.3% | -2.5 |
 | 2027-01-05 | 4:00 P.M. | Foxborough Charter | Atlantis Charter | 15.9% | -10.0 |
 | 2027-01-05 | 4:00 P.M. | O’Bryant | Neighborhood House Charter | 88.1% | +16.0 |
 | 2027-01-05 | 4:00 P.M. | Cape Cod Academy | Rising Tide Charter | 31.4% | -3.8 |
@@ -298,38 +300,77 @@ Generated: 2026-12-26 13:37
 | 2027-01-05 | 4:00 P.M. | St. John Paul II | Monomoy | 94.0% | +21.3 |
 | 2027-01-05 | 4:00 P.M. | Holbrook | South Shore Charter | 97.2% | +27.0 |
 | 2027-01-05 | 5:00 P.M. | Pioneer Valley Chinese Immersion | Commerce | 57.8% | +4.0 |
-| 2027-01-05 | 7:00 P.M. | Winchester | Wakefield | 42.1% | -0.5 |
-| 2027-01-05 | 5:30 P.M. | Lynn Tech | Mystic Valley | 75.2% | +9.7 |
-| 2027-01-05 | 6:00 P.M. | Pembroke | Scituate | 95.2% | +23.0 |
-| 2027-01-05 | 5:30 P.M. | Greater Lowell | Shawsheen | 43.1% | -0.2 |
+| 2027-01-05 | 4:30 P.M. | Parker Charter | David Prouty | 48.4% | +1.3 |
 | 2027-01-05 | 5:30 P.M. | Dighton-Rehoboth | Seekonk | 37.0% | -2.0 |
+| 2027-01-05 | 4:15 P.M. | Pioneer Charter II | Collegiate Charter | 15.6% | -10.2 |
+| 2027-01-05 | 5:30 P.M. | Dennis-Yarmouth | Mashpee | 5.7% | -18.1 |
+| 2027-01-05 | 5:30 P.M. | Chelsea | Malden | 16.1% | -9.9 |
+| 2027-01-05 | 6:00 P.M. | Lynn Classical | Everett | 86.9% | +15.2 |
 | 2027-01-05 | 6:00 P.M. | Acton-Boxborough | Waltham | 91.1% | +18.3 |
 | 2027-01-05 | 6:00 P.M. | Reading | Watertown | 17.1% | -9.4 |
 | 2027-01-05 | 6:00 P.M. | North Middlesex | Shepherd Hill | 2.1% | -25.5 |
-| 2027-01-05 | 6:00 P.M. | Southbridge | Assabet | 84.1% | +13.6 |
 | 2027-01-05 | 6:00 P.M. | Milford | Taunton | 71.6% | +8.4 |
 | 2027-01-05 | 6:00 P.M. | Millis | Westwood | 96.2% | +24.7 |
 | 2027-01-05 | 6:00 P.M. | Lexington | Melrose | 24.4% | -6.2 |
 | 2027-01-05 | 6:00 P.M. | Ipswich | Winthrop | 53.1% | +2.7 |
 | 2027-01-05 | 6:00 P.M. | Oliver Ames | North Attleborough | 33.5% | -3.1 |
 | 2027-01-05 | 6:00 P.M. | Norwood | Dover-Sherborn | 99.8% | +47.2 |
-| 2027-01-05 | 6:00 P.M. | Medway | Ashland | 87.3% | +15.5 |
+| 2027-01-05 | 6:00 P.M. | Somerville | Lynn English | 97.7% | +28.5 |
+| 2027-01-05 | 6:00 P.M. | Southbridge | Assabet | 84.1% | +13.6 |
 | 2027-01-05 | 6:00 P.M. | Medford | Revere | 22.2% | -7.1 |
-| 2027-01-05 | 6:00 P.M. | Shrewsbury | Algonquin | 70.3% | +7.9 |
-| 2027-01-05 | 6:00 P.M. | Notre Dame Academy-Worcester | Doherty | 53.1% | +2.7 |
-| 2027-01-05 | 6:00 P.M. | Wahconah | Frontier | 70.1% | +7.8 |
-| 2027-01-05 | 6:00 P.M. | Belmont | Burlington | 36.8% | -2.0 |
-| 2027-01-05 | 6:00 P.M. | Marblehead | Notre Dame (Hingham) | 37.8% | -1.7 |
-| 2027-01-05 | 5:30 P.M. | Dedham | Medfield | 2.2% | -25.0 |
-| 2027-01-05 | 5:30 P.M. | Minuteman | KIPP | 74.9% | +9.6 |
-| 2027-01-05 | 5:30 P.M. | Main South | Abby Kelley Foster | 3.1% | -22.6 |
-| 2027-01-05 | 5:30 P.M. | Georgetown | Essex Tech | 91.1% | +18.3 |
+| 2027-01-05 | 6:00 P.M. | Medway | Ashland | 87.3% | +15.5 |
 | 2027-01-05 | 5:30 P.M. | Northeast | Notre Dame (Tyngsborough) | 12.2% | -12.2 |
+| 2027-01-05 | 5:30 P.M. | Georgetown | Essex Tech | 91.1% | +18.3 |
 | 2027-01-05 | 5:30 P.M. | Boston Latin | Lincoln-Sudbury | 27.7% | -5.0 |
-| 2027-01-05 | 5:30 P.M. | Dennis-Yarmouth | Mashpee | 5.7% | -18.1 |
-| 2027-01-05 | 5:30 P.M. | Chelsea | Malden | 16.1% | -9.9 |
-| 2027-01-05 | 5:30 P.M. | Salem (N.J.) | Cristo Rey | 84.5% | +13.8 |
-| 2027-01-05 | 7:00 P.M. | Pioneer Valley | Turners Falls | 96.5% | +25.3 |
+| 2027-01-05 | 5:30 P.M. | Minuteman | KIPP | 74.9% | +9.6 |
+| 2027-01-05 | 5:30 P.M. | Dedham | Medfield | 2.2% | -25.0 |
+| 2027-01-05 | 5:30 P.M. | Main South | Abby Kelley Foster | 3.1% | -22.6 |
+| 2027-01-05 | 6:00 P.M. | Marblehead | Notre Dame (Hingham) | 37.8% | -1.7 |
+| 2027-01-05 | 6:00 P.M. | Belmont | Burlington | 36.8% | -2.0 |
+| 2027-01-05 | 6:00 P.M. | Wahconah | Frontier | 70.1% | +7.8 |
+| 2027-01-05 | 6:00 P.M. | Notre Dame Academy-Worcester | Doherty | 53.1% | +2.7 |
+| 2027-01-05 | 6:00 P.M. | Shrewsbury | Algonquin | 70.3% | +7.9 |
+| 2027-01-06 | 6:30 P.M. | Bay Path | Quaboag | 27.6% | -5.0 |
+| 2027-01-06 | 6:30 P.M. | Minnechaug | Springfield Central | 11.6% | -12.6 |
+| 2027-01-06 | 6:30 P.M. | Narragansett | Quabbin | 79.8% | +11.5 |
+| 2027-01-06 | 6:30 P.M. | Blue Hills | Bristol-Plymouth | 97.3% | +27.1 |
+| 2027-01-06 | 6:30 P.M. | Smith Voc. | Mohawk Trail | 16.9% | -9.5 |
+| 2027-01-06 | 6:30 P.M. | West Boylston | Burncoat | 55.9% | +3.5 |
+| 2027-01-06 | 6:30 P.M. | Fontbonne | Malden Catholic | 43.3% | -0.1 |
+| 2027-01-06 | 7:00 P.M. | Renaissance | West Springfield | 25.8% | -5.7 |
+| 2027-01-06 | 7:00 P.M. | Granby | Springfield Sci-Tech | 88.8% | +16.5 |
+| 2027-01-06 | 7:00 P.M. | Ware | Ludlow | 90.9% | +18.1 |
+| 2027-01-06 | 7:00 P.M. | Lunenburg | Leominster | 21.9% | -7.2 |
+| 2027-01-06 | 7:00 P.M. | Greenfield | Baystate Academy | 33.2% | -3.2 |
+| 2027-01-06 | 7:00 P.M. | Monson | Palmer | 32.0% | -3.5 |
+| 2027-01-06 | 7:00 P.M. | East Longmeadow | Westfield | 41.3% | -0.7 |
+| 2027-01-06 | 7:00 P.M. | Gardner | Fitchburg | 96.6% | +25.6 |
+| 2027-01-06 | 6:30 P.M. | Seekonk | Middleborough | 81.3% | +12.2 |
+| 2027-01-06 | 7:00 P.M. | Chicopee | Southwick | 2.5% | -24.3 |
+| 2027-01-06 | 7:00 P.M. | Littleton | Oakmont | 17.1% | -9.4 |
+| 2027-01-06 | 6:00 P.M. | Worcester Tech | Keefe Tech | 15.4% | -10.3 |
+| 2027-01-06 | 5:00 P.M. | Bristol Aggie | Old Colony | 60.4% | +4.8 |
+| 2027-01-06 | 6:00 P.M. | Nashoba | Marlborough | 41.3% | -0.7 |
+| 2027-01-06 | 7:00 P.M. | Tahanto | Hudson | 94.0% | +21.3 |
+| 2027-01-06 | 3:15 P.M. | South Shore Charter | Argosy Collegiate | 53.8% | +2.9 |
+| 2027-01-06 | 3:30 P.M. | Atlantis Charter | Westport | 89.3% | +16.8 |
+| 2027-01-06 | 4:00 P.M. | Trivium | Abby Kelley Foster | 7.6% | -16.0 |
+| 2027-01-06 | 4:30 P.M. | MATCH Charter | Salem Academy | 56.0% | +3.5 |
+| 2027-01-06 | 5:00 P.M. | South Shore Voc-Tech | Cape Cod Tech | 17.1% | -9.4 |
+| 2027-01-06 | 5:00 P.M. | Bartlett | North Brookfield | 66.9% | +6.8 |
+| 2027-01-06 | 5:00 P.M. | Diman | Upper Cape | 32.0% | -3.6 |
+| 2027-01-06 | 6:00 P.M. | Groton-Dunstable | Ayer Shirley | 71.6% | +8.3 |
+| 2027-01-06 | 5:30 P.M. | Main South | Worcester North | 71.2% | +8.2 |
+| 2027-01-06 | 5:30 P.M. | South Lancaster | Advanced Math and Science | 41.4% | -0.7 |
+| 2027-01-06 | 5:30 P.M. | Cardinal Spellman | West Bridgewater | 48.6% | +1.4 |
+| 2027-01-06 | 5:30 P.M. | Dover-Sherborn | Grafton | 5.2% | -18.8 |
+| 2027-01-06 | 5:30 P.M. | Sturgis West | Boston Collegiate | 50.0% | +1.8 |
+| 2027-01-06 | 6:00 P.M. | Oxford | Whitinsville Christian | 91.0% | +18.2 |
+| 2027-01-06 | 6:00 P.M. | Randolph | Hull | 45.0% | +0.4 |
+| 2027-01-06 | 6:00 P.M. | Stoneham | Beverly | 15.4% | -10.3 |
+| 2027-01-06 | 6:00 P.M. | Weston | Norfolk Aggie | 30.8% | -3.9 |
+| 2027-01-06 | 5:30 P.M. | TechBoston/Henderson | Latin Academy | 45.8% | +0.6 |
+| 2027-01-06 | 7:30 P.M. | Northampton | Pittsfield | 60.9% | +4.9 |
 
 ## Recent Games
 
@@ -340,13 +381,13 @@ Generated: 2026-12-26 13:37
 | 2026-12-23 | Notre Dame Academy-Worcester | 30 | St. Paul | 45 | -5.7 | -15.0 |
 | 2026-12-23 | Revere | 59 | Excel Academy | 32 | +14.4 | +27.0 |
 | 2026-12-23 | Marlborough | 43 | Sutton | 47 | -5.2 | -4.0 |
-| 2026-12-23 | O’Bryant | 44 | Boston Latin | 28 | +30.9 | +16.0 |
+| 2026-12-23 | Abington | 32 | West Bridgewater | 48 | +0.4 | -16.0 |
 | 2026-12-23 | Agawam | 37 | Springfield International | 58 | -6.4 | -21.0 |
 | 2026-12-23 | Winchester | 28 | North Reading | 59 | -20.1 | -31.0 |
 | 2026-12-23 | Lincoln-Sudbury | 53 | Algonquin | 35 | +4.2 | +18.0 |
 | 2026-12-23 | Rockport | 22 | Pioneer Charter I | 17 | +2.7 | +5.0 |
 | 2026-12-23 | Wareham | 55 | Nauset | 48 | +28.5 | +7.0 |
-| 2026-12-23 | Abington | 32 | West Bridgewater | 48 | +0.4 | -16.0 |
+| 2026-12-23 | O’Bryant | 44 | Boston Latin | 28 | +30.9 | +16.0 |
 | 2026-12-23 | Blackstone-Millville | 31 | Douglas | 49 | -24.0 | -18.0 |
 | 2026-12-23 | Oxford | 25 | St. Bernard’s | 34 | +5.5 | -9.0 |
 | 2026-12-23 | Archbishop Williams | 69 | Cathedral | 51 | +5.8 | +18.0 |
@@ -356,42 +397,38 @@ Generated: 2026-12-26 13:37
 | 2026-12-23 | Norwell | 69 | Hanover | 42 | +8.1 | +27.0 |
 | 2026-12-23 | Southwick | 50 | East Longmeadow | 40 | +21.2 | +10.0 |
 | 2026-12-23 | Dartmouth | 56 | Greater New Bedford | 43 | +9.7 | +13.0 |
-| 2026-12-22 | Pentucket | 44 | Newburyport | 39 | +7.0 | +5.0 |
-| 2026-12-22 | Framingham | 40 | Braintree | 72 | -33.6 | -32.0 |
-| 2026-12-22 | Nashoba | 57 | Leominster | 72 | -12.7 | -15.0 |
-| 2026-12-22 | Westwood | 16 | Medway | 41 | -6.9 | -25.0 |
-| 2026-12-22 | Fitchburg | 46 | North Middlesex | 34 | +14.0 | +12.0 |
-| 2026-12-22 | Stoughton | 57 | New Heights Charter | 24 | -2.1 | +33.0 |
-| 2026-12-22 | Medfield | 61 | Norton | 39 | +28.8 | +22.0 |
 | 2026-12-22 | Chelmsford | 35 | Billerica | 41 | -1.7 | -6.0 |
+| 2026-12-22 | Pentucket | 44 | Newburyport | 39 | +7.0 | +5.0 |
 | 2026-12-22 | Bellingham | 31 | Hopkinton | 43 | -1.7 | -12.0 |
 | 2026-12-22 | Quincy | 48 | Whitman-Hanson | 21 | -3.1 | +27.0 |
 | 2026-12-22 | Malden Catholic | 26 | Archbishop Williams | 72 | -7.1 | -46.0 |
 | 2026-12-22 | Seekonk | 25 | Apponequet | 43 | +1.7 | -18.0 |
+| 2026-12-22 | North Quincy | 48 | Silver Lake | 33 | +13.3 | +15.0 |
 | 2026-12-22 | Bishop Feehan | 49 | Bishop Fenwick | 31 | +3.6 | +18.0 |
 | 2026-12-22 | Amesbury | 35 | Swampscott | 47 | -5.3 | -12.0 |
-| 2026-12-22 | Lynn Classical | 48 | Chelsea | 32 | +25.8 | +16.0 |
+| 2026-12-22 | Tewksbury | 71 | Haverhill | 33 | +23.5 | +38.0 |
+| 2026-12-22 | Shepherd Hill | 41 | Westborough | 37 | -2.7 | +4.0 |
+| 2026-12-22 | Natick | 57 | Milton | 29 | +23.7 | +28.0 |
+| 2026-12-22 | Stoughton | 57 | New Heights Charter | 24 | -2.1 | +33.0 |
+| 2026-12-22 | Medfield | 61 | Norton | 39 | +28.8 | +22.0 |
+| 2026-12-22 | Marblehead | 30 | Manchester Essex | 25 | -3.4 | +5.0 |
+| 2026-12-22 | Fitchburg | 46 | North Middlesex | 34 | +14.0 | +12.0 |
+| 2026-12-22 | Westwood | 16 | Medway | 41 | -6.9 | -25.0 |
+| 2026-12-22 | Nashoba | 57 | Leominster | 72 | -12.7 | -15.0 |
+| 2026-12-22 | Framingham | 40 | Braintree | 72 | -33.6 | -32.0 |
 | 2026-12-22 | New Mission | 44 | Brockton | 65 | +20.3 | -21.0 |
-| 2026-12-22 | Taconic | 37 | Lee | 70 | -11.3 | -33.0 |
+| 2026-12-22 | Lynn Classical | 48 | Chelsea | 32 | +25.8 | +16.0 |
 | 2026-12-22 | Worcester Tech | 69 | Whitinsville Christian | 43 | -5.8 | +26.0 |
 | 2026-12-22 | Lenox | 32 | Wahconah | 63 | -20.9 | -31.0 |
 | 2026-12-22 | Norwood | 64 | Dedham | 25 | +36.7 | +39.0 |
-| 2026-12-22 | Marblehead | 30 | Manchester Essex | 25 | -3.4 | +5.0 |
+| 2026-12-22 | Scituate | 35 | Plymouth North | 49 | -6.6 | -14.0 |
 | 2026-12-22 | Wilmington | 32 | Lexington | 27 | +20.4 | +5.0 |
 | 2026-12-22 | Plymouth South | 58 | Hingham | 69 | -14.6 | -11.0 |
 | 2026-12-22 | Springfield Sci-Tech | 35 | Commerce | 17 | +7.0 | +18.0 |
-| 2026-12-22 | Quabbin | 26 | Clinton | 30 | +1.3 | -4.0 |
-| 2026-12-22 | Pembroke | 29 | Marshfield | 31 | +12.9 | -2.0 |
-| 2026-12-22 | Shepherd Hill | 41 | Westborough | 37 | -2.7 | +4.0 |
-| 2026-12-22 | Ashland | 72 | Dover-Sherborn | 34 | +21.5 | +38.0 |
-| 2026-12-22 | Melrose | 33 | Winchester | 37 | +11.5 | -4.0 |
-| 2026-12-22 | Burlington | 47 | Arlington | 41 | +8.6 | +6.0 |
-| 2026-12-22 | Stoneham | 49 | Reading | 34 | +7.4 | +15.0 |
-| 2026-12-22 | Attleboro | 53 | Durfee | 80 | -9.7 | -27.0 |
-| 2026-12-22 | Tewksbury | 71 | Haverhill | 33 | +23.5 | +38.0 |
-| 2026-12-22 | Weymouth | 45 | Brookline | 57 | -17.3 | -12.0 |
-| 2026-12-22 | North Quincy | 48 | Silver Lake | 33 | +13.3 | +15.0 |
-| 2026-12-22 | Athol | 44 | Turners Falls | 16 | +14.9 | +28.0 |
+| 2026-12-22 | Methuen | 41 | Lowell | 49 | -6.4 | -8.0 |
+| 2026-12-22 | Hudson | 30 | Maynard | 62 | +3.2 | -32.0 |
+| 2026-12-22 | Grafton | 42 | Uxbridge | 36 | -5.0 | +6.0 |
+| 2026-12-22 | Watertown | 35 | Woburn | 56 | -7.0 | -21.0 |
 | 2026-12-22 | Madison Park | 39 | Boston United | 22 | +9.3 | +17.0 |
 | 2026-12-22 | Muniz | 29 | MATCH Charter | 48 | +1.3 | -19.0 |
 | 2026-12-22 | Cohasset | 33 | Old Rochester | 49 | -14.1 | -16.0 |
@@ -404,69 +441,74 @@ Generated: 2026-12-26 13:37
 | 2026-12-22 | Belchertown | 58 | Quaboag | 44 | +4.5 | +14.0 |
 | 2026-12-22 | Easthampton | 46 | Pioneer Valley Christian | 34 | +1.6 | +12.0 |
 | 2026-12-22 | Littleton | 30 | Tyngsborough | 38 | -1.3 | -8.0 |
-| 2026-12-22 | Watertown | 35 | Woburn | 56 | -7.0 | -21.0 |
 | 2026-12-22 | Waltham | 22 | Somerville | 37 | -2.5 | -15.0 |
+| 2026-12-22 | Somerset Berkley | 28 | Bridgewater-Raynham | 52 | -6.4 | -24.0 |
+| 2026-12-22 | Athol | 44 | Turners Falls | 16 | +14.9 | +28.0 |
 | 2026-12-22 | Lunenburg | 35 | Millbury | 48 | -11.7 | -13.0 |
-| 2026-12-22 | Natick | 57 | Milton | 29 | +23.7 | +28.0 |
 | 2026-12-22 | Tahanto | 56 | West Boylston | 19 | +21.2 | +37.0 |
 | 2026-12-22 | Central Catholic | 46 | Andover | 62 | -17.4 | -16.0 |
-| 2026-12-22 | Hudson | 30 | Maynard | 62 | +3.2 | -32.0 |
+| 2026-12-22 | Pembroke | 29 | Marshfield | 31 | +12.9 | -2.0 |
 | 2026-12-22 | Sturgis West | 21 | Dennis-Yarmouth | 13 | +25.2 | +8.0 |
 | 2026-12-22 | Monument Mtn. | 37 | Mt. Greylock | 46 | -2.1 | -9.0 |
 | 2026-12-22 | Ware | 37 | Amherst-Pelham | 18 | +12.7 | +19.0 |
-| 2026-12-22 | Lawrence | 32 | North Andover | 64 | -8.8 | -32.0 |
+| 2026-12-22 | Weymouth | 45 | Brookline | 57 | -17.3 | -12.0 |
 | 2026-12-22 | Hamilton-Wenham | 36 | Georgetown | 40 | +9.3 | -4.0 |
 | 2026-12-22 | North Reading | 56 | Essex Tech | 22 | +39.6 | +34.0 |
 | 2026-12-22 | East Bridgewater | 37 | Rockland | 18 | +19.5 | +19.0 |
-| 2026-12-22 | Somerset Berkley | 28 | Bridgewater-Raynham | 52 | -6.4 | -24.0 |
-| 2026-12-22 | Grafton | 42 | Uxbridge | 36 | -5.0 | +6.0 |
-| 2026-12-22 | Scituate | 35 | Plymouth North | 49 | -6.6 | -14.0 |
-| 2026-12-22 | Methuen | 41 | Lowell | 49 | -6.4 | -8.0 |
-| 2026-12-22 | Bishop Stang | 28 | Cardinal Spellman | 38 | -1.5 | -10.0 |
-| 2026-12-22 | Lynnfield | 51 | Triton | 24 | +27.4 | +27.0 |
+| 2026-12-22 | Quabbin | 26 | Clinton | 30 | +1.3 | -4.0 |
+| 2026-12-22 | Taconic | 37 | Lee | 70 | -11.3 | -33.0 |
+| 2026-12-22 | Assabet | 19 | Parker Charter | 32 | -20.5 | -13.0 |
+| 2026-12-22 | Worcester North | 26 | Burncoat | 65 | -5.2 | -39.0 |
+| 2026-12-22 | Ashland | 72 | Dover-Sherborn | 34 | +21.5 | +38.0 |
 | 2026-12-22 | Wakefield | 43 | Belmont | 24 | -9.1 | +19.0 |
-| 2026-12-22 | Blue Hills | 56 | Holbrook | 36 | +0.1 | +20.0 |
-| 2026-12-22 | Westford | 28 | Shrewsbury | 21 | +21.6 | +7.0 |
 | 2026-12-22 | Roxbury Prep | 29 | Cristo Rey | 32 | +3.6 | -3.0 |
 | 2026-12-22 | Dighton-Rehoboth | 63 | West Bridgewater | 56 | +9.1 | +7.0 |
 | 2026-12-22 | Bartlett | 39 | Southbridge | 33 | +14.3 | +6.0 |
-| 2026-12-22 | Assabet | 19 | Parker Charter | 32 | -20.5 | -13.0 |
+| 2026-12-22 | Blue Hills | 56 | Holbrook | 36 | +0.1 | +20.0 |
 | 2026-12-22 | Gloucester | 49 | Salem (N.J.) | 28 | -2.8 | +21.0 |
-| 2026-12-22 | Walpole | 45 | Wellesley | 41 | +20.2 | +4.0 |
 | 2026-12-22 | Lynn Tech | 52 | Minuteman | 30 | +5.8 | +22.0 |
-| 2026-12-22 | Worcester North | 26 | Burncoat | 65 | -5.2 | -39.0 |
+| 2026-12-22 | Walpole | 45 | Wellesley | 41 | +20.2 | +4.0 |
 | 2026-12-22 | Monomoy | 35 | Barnstable | 49 | +9.0 | -14.0 |
+| 2026-12-22 | Westford | 28 | Shrewsbury | 21 | +21.6 | +7.0 |
+| 2026-12-22 | Lynnfield | 51 | Triton | 24 | +27.4 | +27.0 |
+| 2026-12-22 | Lawrence | 32 | North Andover | 64 | -8.8 | -32.0 |
+| 2026-12-22 | Bishop Stang | 28 | Cardinal Spellman | 38 | -1.5 | -10.0 |
+| 2026-12-22 | Attleboro | 53 | Durfee | 80 | -9.7 | -27.0 |
+| 2026-12-22 | Stoneham | 49 | Reading | 34 | +7.4 | +15.0 |
+| 2026-12-22 | Burlington | 47 | Arlington | 41 | +8.6 | +6.0 |
+| 2026-12-22 | Melrose | 33 | Winchester | 37 | +11.5 | -4.0 |
 | 2026-12-21 | Lynn English | 27 | Revere | 50 | -4.8 | -23.0 |
 | 2026-12-21 | Everett | 41 | Latin Academy | 65 | -5.9 | -24.0 |
 | 2026-12-21 | Peabody | 38 | Newton North | 53 | +1.4 | -15.0 |
 | 2026-12-21 | Holliston | 20 | Millis | 73 | -39.7 | -53.0 |
 | 2026-12-21 | Algonquin | 27 | Natick | 50 | -23.5 | -23.0 |
 | 2026-12-21 | Saugus | 41 | Medford | 22 | +5.6 | +19.0 |
-| 2026-12-21 | Foxborough | 69 | Franklin | 46 | +5.1 | +23.0 |
+| 2026-12-21 | New Bedford | 41 | Falmouth | 44 | -8.0 | -3.0 |
 | 2026-12-21 | Pembroke | 41 | Sandwich | 26 | +3.7 | +15.0 |
 | 2026-12-21 | West Boylston | 46 | Doherty | 43 | +3.1 | +3.0 |
 | 2026-12-21 | Bromfield | 33 | Narragansett | 48 | -2.5 | -15.0 |
+| 2026-12-21 | Foxborough | 69 | Franklin | 46 | +5.1 | +23.0 |
 | 2026-12-21 | King Philip | 61 | Sharon | 31 | +14.4 | +30.0 |
 | 2026-12-21 | Dover-Sherborn | 34 | Lincoln-Sudbury | 47 | -1.8 | -13.0 |
 | 2026-12-21 | Hampden Charter East | 49 | Pioneer Valley Chinese Immersion | 20 | -1.0 | +29.0 |
-| 2026-12-21 | Nauset | 51 | Cape Cod Academy | 4 | +12.1 | +47.0 |
+| 2026-12-21 | South Shore Charter | 26 | Randolph | 32 | +0.2 | -6.0 |
 | 2026-12-21 | Wayland | 36 | Ashland | 65 | -15.3 | -29.0 |
 | 2026-12-21 | Shawsheen | 43 | Notre Dame (Tyngsborough) | 26 | -3.7 | +17.0 |
 | 2026-12-21 | Upper Cape | 20 | Wareham | 47 | -16.4 | -27.0 |
 | 2026-12-21 | Norfolk Aggie | 25 | Blue Hills | 38 | +10.0 | -13.0 |
 | 2026-12-21 | New Heights Charter | 9 | Southeastern | 55 | -9.3 | -46.0 |
-| 2026-12-21 | Tantasqua | 66 | Notre Dame Academy-Worcester | 19 | +9.2 | +47.0 |
+| 2026-12-21 | Nauset | 51 | Cape Cod Academy | 4 | +12.1 | +47.0 |
 | 2026-12-21 | Notre Dame Cristo Rey | 36 | Collegiate Charter | 56 | -24.2 | -20.0 |
 | 2026-12-21 | Martha’s Vineyard | 58 | Fairhaven | 43 | +1.9 | +15.0 |
 | 2026-12-21 | Roxbury Prep | 10 | Weston | 60 | +2.5 | -50.0 |
-| 2026-12-21 | South Shore Charter | 26 | Randolph | 32 | +0.2 | -6.0 |
+| 2026-12-21 | Tantasqua | 66 | Notre Dame Academy-Worcester | 19 | +9.2 | +47.0 |
 | 2026-12-21 | Pioneer Charter II | 46 | Excel Academy | 39 | +6.6 | +7.0 |
 | 2026-12-21 | Immaculate Heart of Mary | 35 | Trivium | 21 | +5.6 | +14.0 |
 | 2026-12-21 | Ursuline | 55 | Rockland | 21 | +9.0 | +34.0 |
 | 2026-12-21 | Carver | 54 | Abington | 40 | +6.1 | +14.0 |
+| 2026-12-21 | North Attleborough | 66 | Stoughton | 11 | +31.9 | +55.0 |
 | 2026-12-21 | Lowell Catholic | 43 | Whittier | 40 | -18.9 | +3.0 |
-| 2026-12-21 | Duggan Academy | 23 | Athol | 39 | +3.4 | -16.0 |
-| 2026-12-21 | Baystate Academy | 50 | Smith Voc. | 26 | +8.5 | +24.0 |
+| 2026-12-21 | Blackstone Valley | 33 | Bay Path | 27 | +8.1 | +6.0 |
 | 2026-12-21 | Hanover | 48 | Duxbury | 37 | +4.9 | +11.0 |
 | 2026-12-21 | Fontbonne | 44 | Notre Dame (Hingham) | 52 | +4.9 | -8.0 |
 | 2026-12-21 | Middleborough | 59 | Mashpee | 26 | -4.3 | +33.0 |
@@ -475,43 +517,27 @@ Generated: 2026-12-26 13:37
 | 2026-12-21 | David Prouty | 55 | Main South | 22 | +21.4 | +33.0 |
 | 2026-12-21 | Westfield | 37 | Belchertown | 26 | +1.9 | +11.0 |
 | 2026-12-21 | Smith Academy | 25 | Pioneer Valley | 46 | -9.2 | -21.0 |
-| 2026-12-21 | Blackstone Valley | 33 | Bay Path | 27 | +8.1 | +6.0 |
+| 2026-12-21 | Duggan Academy | 23 | Athol | 39 | +3.4 | -16.0 |
 | 2026-12-21 | Agawam | 26 | East Longmeadow | 31 | +5.6 | -5.0 |
+| 2026-12-21 | Ludlow | 36 | Palmer | 34 | -6.7 | +2.0 |
 | 2026-12-21 | Turners Falls | 23 | Putnam | 78 | -13.9 | -55.0 |
 | 2026-12-21 | Pioneer Valley Christian | 45 | Greenfield | 32 | +8.1 | +13.0 |
-| 2026-12-21 | Ludlow | 36 | Palmer | 34 | -6.7 | +2.0 |
+| 2026-12-21 | Baystate Academy | 50 | Smith Voc. | 26 | +8.5 | +24.0 |
 | 2026-12-21 | Oakmont | 66 | Marlborough | 40 | +12.1 | +26.0 |
-| 2026-12-21 | Diman | 40 | Westport | 44 | +3.0 | -4.0 |
-| 2026-12-21 | Oliver Ames | 44 | Attleboro | 22 | +22.7 | +22.0 |
-| 2026-12-21 | Mansfield | 44 | Milford | 45 | +13.7 | -1.0 |
 | 2026-12-21 | Mahar | 40 | Mohawk Trail | 51 | +6.8 | -11.0 |
-| 2026-12-21 | Millbury | 39 | Douglas | 44 | -4.2 | -5.0 |
-| 2026-12-21 | Oxford | 30 | Leicester | 33 | +4.0 | -3.0 |
-| 2026-12-21 | Sutton | 45 | Blackstone-Millville | 29 | +12.2 | +16.0 |
-| 2026-12-21 | New Bedford | 41 | Falmouth | 44 | -8.0 | -3.0 |
-| 2026-12-21 | North Attleborough | 66 | Stoughton | 11 | +31.9 | +55.0 |
-| 2026-12-21 | Lawrence | 47 | Beverly | 77 | -15.5 | -30.0 |
 | 2026-12-21 | Franklin County Tech | 43 | Hopkins | 32 | +10.0 | +11.0 |
-| 2026-12-20 | Tyngsborough | 37 | Bedford | 48 | +5.6 | -11.0 |
+| 2026-12-21 | Lawrence | 47 | Beverly | 77 | -15.5 | -30.0 |
+| 2026-12-21 | Diman | 40 | Westport | 44 | +3.0 | -4.0 |
+| 2026-12-21 | Oxford | 30 | Leicester | 33 | +4.0 | -3.0 |
+| 2026-12-21 | Millbury | 39 | Douglas | 44 | -4.2 | -5.0 |
+| 2026-12-21 | Sutton | 45 | Blackstone-Millville | 29 | +12.2 | +16.0 |
+| 2026-12-21 | Mansfield | 44 | Milford | 45 | +13.7 | -1.0 |
+| 2026-12-21 | Oliver Ames | 44 | Attleboro | 22 | +22.7 | +22.0 |
 | 2026-12-20 | Arlington Catholic | 27 | Academy of Holy Names (N.Y.) | 58 | +2.3 | -31.0 |
 | 2026-12-20 | Wachusett | 63 | Westford | 28 | +21.7 | +35.0 |
 | 2026-12-20 | Lowell | 33 | East Bridgewater | 54 | -0.2 | -21.0 |
+| 2026-12-20 | Tyngsborough | 37 | Bedford | 48 | +5.6 | -11.0 |
 | 2026-12-20 | Minnechaug | 43 | South Hadley | 54 | -2.7 | -11.0 |
-| 2026-12-19 | Cathedral | 64 | North Quincy | 55 | +7.2 | +9.0 |
-| 2026-12-19 | Malden Catholic | 24 | Academy of Holy Names (N.Y.) | 58 | +20.1 | -34.0 |
-| 2026-12-19 | Excel Academy | 37 | Pioneer Charter II | 22 | -9.3 | +15.0 |
-| 2026-12-19 | Bishop Feehan | 70 | Foxborough | 55 | +10.3 | +15.0 |
-| 2026-12-19 | Notre Dame Cristo Rey | 55 | Muniz | 22 | -1.7 | +33.0 |
-| 2026-12-19 | Medfield | 37 | Natick | 50 | +10.5 | -13.0 |
-| 2026-12-19 | Andover | 58 | Braintree | 52 | +2.4 | +6.0 |
-| 2026-12-19 | Acton-Boxborough | 47 | Needham | 55 | -1.7 | -8.0 |
-| 2026-12-19 | Pingree | 60 | Hopkins | 24 | +27.2 | +36.0 |
-| 2026-12-19 | Winsor | 19 | Thayer | 62 | +2.6 | -43.0 |
-| 2026-12-19 | Pingree | 39 | Thayer | 47 | +14.2 | -8.0 |
-| 2026-12-19 | Groton-Dunstable | 41 | Littleton | 49 | +1.1 | -8.0 |
-| 2026-12-19 | St. Mary’s | 45 | Bishop Moore (Fla.) | 61 | +31.6 | -16.0 |
-| 2026-12-19 | New Mission | 54 | Madison Park | 32 | +13.4 | +22.0 |
-| 2026-12-19 | Shawsheen | 31 | Stoneham | 50 | +12.0 | -19.0 |
 
 ## Current Elo Ratings
 
@@ -737,14 +763,14 @@ Generated: 2026-12-26 13:37
 | 218 | Marlborough | 1505.8 |
 | 219 | St. Thomas More | 1505.6 |
 | 220 | Gann Academy | 1501.7 |
-| 221 | Greens Farms | 1501.7 |
-| 222 | Ellington (Conn.) | 1501.7 |
-| 223 | Souhegan (N.H.) | 1501.7 |
-| 224 | Windham (N.H.) | 1501.7 |
-| 225 | Barrington (R.I.) | 1501.7 |
-| 226 | Brattleboro (Vt.) | 1501.7 |
-| 227 | TechBoston/Henderson Inclusion School | 1501.7 |
-| 228 | Smithfield (R.I.) | 1501.7 |
+| 221 | Smithfield (R.I.) | 1501.7 |
+| 222 | Greens Farms | 1501.7 |
+| 223 | Barrington (R.I.) | 1501.7 |
+| 224 | Souhegan (N.H.) | 1501.7 |
+| 225 | Ellington (Conn.) | 1501.7 |
+| 226 | TechBoston/Henderson Inclusion School | 1501.7 |
+| 227 | Windham (N.H.) | 1501.7 |
+| 228 | Brattleboro (Vt.) | 1501.7 |
 | 229 | Ethel Walker | 1500.7 |
 | 230 | Wellesley | 1499.6 |
 | 231 | Blackstone-Millville | 1499.5 |
@@ -1238,7 +1264,7 @@ Generated: 2026-12-26 13:37
 | 33 | West Bridgewater | 1519.3 | 201 |
 | 34 | Madison Park | 1513.3 | 208 |
 | 35 | Carver | 1508.0 | 216 |
-| 36 | TechBoston/Henderson Inclusion School | 1501.7 | 227 |
+| 36 | TechBoston/Henderson Inclusion School | 1501.7 | 226 |
 | 37 | Blackstone-Millville | 1499.5 | 231 |
 | 38 | St. Mary (Westfield) | 1497.3 | 236 |
 | 39 | Mashpee | 1496.1 | 239 |
@@ -1417,13 +1443,13 @@ Non-MIAA opponents and teams without a known division.
 | Loomis Chaffee (Conn.) | 1517.6 | 203 | non-member |
 | St. Thomas More | 1505.6 | 219 | non-member |
 | Gann Academy | 1501.7 | 220 | non-member |
-| Greens Farms | 1501.7 | 221 | non-member |
-| Ellington (Conn.) | 1501.7 | 222 | non-member |
-| Souhegan (N.H.) | 1501.7 | 223 | non-member |
-| Windham (N.H.) | 1501.7 | 224 | non-member |
-| Barrington (R.I.) | 1501.7 | 225 | non-member |
-| Brattleboro (Vt.) | 1501.7 | 226 | non-member |
-| Smithfield (R.I.) | 1501.7 | 228 | non-member |
+| Smithfield (R.I.) | 1501.7 | 221 | non-member |
+| Greens Farms | 1501.7 | 222 | non-member |
+| Barrington (R.I.) | 1501.7 | 223 | non-member |
+| Souhegan (N.H.) | 1501.7 | 224 | non-member |
+| Ellington (Conn.) | 1501.7 | 225 | non-member |
+| Windham (N.H.) | 1501.7 | 227 | non-member |
+| Brattleboro (Vt.) | 1501.7 | 228 | non-member |
 | Ethel Walker | 1500.7 | 229 | non-member |
 | Phillips Andover | 1498.9 | 232 | non-member |
 | East Ridge (Fla.) | 1498.2 | 233 | unknown |

@@ -1,6 +1,6 @@
 # Fall Girls Swimming - 2026 Season
 
-Generated: 2026-12-26 13:37
+Generated: 2026-12-27 13:51
 
 ## Upcoming Games
 
@@ -88,22 +88,22 @@ Generated: 2026-12-26 13:37
 | 55 | Mansfield | 1509.9 |
 | 56 | Acton-Boxborough | 1504.6 |
 | 57 | Barnstable | 1504.5 |
-| 58 | Brockton | 1501.7 |
-| 59 | Weston (Conn) | 1501.7 |
-| 60 | Worcester | 1501.7 |
-| 61 | Bromfield | 1501.7 |
-| 62 | Duggan Academy | 1501.7 |
-| 63 | Lynnfield | 1501.7 |
-| 64 | King Philip | 1501.7 |
-| 65 | Wilmington | 1501.7 |
-| 66 | North Reading/Wilmington | 1501.7 |
-| 67 | Palmer | 1501.7 |
-| 68 | Ashland | 1501.7 |
-| 69 | East Longmeadow | 1501.7 |
-| 70 | Northampton/Smith Voc. | 1501.7 |
-| 71 | Dover-Sherborn | 1501.7 |
-| 72 | Deerfield | 1501.7 |
-| 73 | Minnechaug | 1501.7 |
+| 58 | Weston (Conn) | 1501.7 |
+| 59 | North Reading/Wilmington | 1501.7 |
+| 60 | Minnechaug | 1501.7 |
+| 61 | Wilmington | 1501.7 |
+| 62 | Ashland | 1501.7 |
+| 63 | Palmer | 1501.7 |
+| 64 | Brockton | 1501.7 |
+| 65 | King Philip | 1501.7 |
+| 66 | Duggan Academy | 1501.7 |
+| 67 | East Longmeadow | 1501.7 |
+| 68 | Northampton/Smith Voc. | 1501.7 |
+| 69 | Deerfield | 1501.7 |
+| 70 | Lynnfield | 1501.7 |
+| 71 | Worcester | 1501.7 |
+| 72 | Dover-Sherborn | 1501.7 |
+| 73 | Bromfield | 1501.7 |
 | 74 | Needham | 1501.5 |
 | 75 | Attleboro | 1498.0 |
 | 76 | Easthampton/Hampshire | 1495.4 |
@@ -269,22 +269,22 @@ Non-MIAA opponents and teams without a known division.
 | Westford | 1511.7 | 54 | unknown |
 | Mansfield | 1509.9 | 55 | unknown |
 | Barnstable | 1504.5 | 57 | unknown |
-| Brockton | 1501.7 | 58 | unknown |
-| Weston (Conn) | 1501.7 | 59 | unknown |
-| Worcester | 1501.7 | 60 | unknown |
-| Bromfield | 1501.7 | 61 | unknown |
-| Duggan Academy | 1501.7 | 62 | unknown |
-| Lynnfield | 1501.7 | 63 | unknown |
-| King Philip | 1501.7 | 64 | unknown |
-| Wilmington | 1501.7 | 65 | unknown |
-| North Reading/Wilmington | 1501.7 | 66 | unknown |
-| Palmer | 1501.7 | 67 | unknown |
-| Ashland | 1501.7 | 68 | unknown |
-| East Longmeadow | 1501.7 | 69 | unknown |
-| Northampton/Smith Voc. | 1501.7 | 70 | unknown |
-| Dover-Sherborn | 1501.7 | 71 | unknown |
-| Deerfield | 1501.7 | 72 | non-member |
-| Minnechaug | 1501.7 | 73 | unknown |
+| Weston (Conn) | 1501.7 | 58 | unknown |
+| North Reading/Wilmington | 1501.7 | 59 | unknown |
+| Minnechaug | 1501.7 | 60 | unknown |
+| Wilmington | 1501.7 | 61 | unknown |
+| Ashland | 1501.7 | 62 | unknown |
+| Palmer | 1501.7 | 63 | unknown |
+| Brockton | 1501.7 | 64 | unknown |
+| King Philip | 1501.7 | 65 | unknown |
+| Duggan Academy | 1501.7 | 66 | unknown |
+| East Longmeadow | 1501.7 | 67 | unknown |
+| Northampton/Smith Voc. | 1501.7 | 68 | unknown |
+| Deerfield | 1501.7 | 69 | non-member |
+| Lynnfield | 1501.7 | 70 | unknown |
+| Worcester | 1501.7 | 71 | unknown |
+| Dover-Sherborn | 1501.7 | 72 | unknown |
+| Bromfield | 1501.7 | 73 | unknown |
 | Attleboro | 1498.0 | 75 | unknown |
 | Easthampton/Hampshire | 1495.4 | 76 | unknown |
 | Newton South | 1495.1 | 77 | unknown |
