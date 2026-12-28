@@ -1968,16 +1968,16 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-16,168086,FINAL,La Salle (R.I.),4201,2,0,St. John’s Prep,4369,3,1,Independent,Catholic Conference,4:30 P.M.,,0,,,,
 2026-12-16,168111,FINAL,Northeast,4293,5,1,Saugus,4341,4,0,Commonwealth,Northeastern,6:00 P.M.,,0,,,,
 2026-12-16,168112,FINAL,Northbridge,4292,4,1,Nashoba  Tech/Greater Lowell,4268,2,0,CMAC,Commonwealth,6:00 P.M.,,0,,,,
-2026-12-17,164255,FINAL,Ludlow,4218,1.0,0.0,Minnechaug,4254,5.0,1.0,Fay Division,Berry Division,8:30 P.M.,,0,,,,
-2026-12-17,164258,FINAL,Canton,4071,2.0,1.0,Bishop Feehan,4042,1.0,0.0,Hockomock,Independent,5:00 P.M.,,0,,,,
-2026-12-17,164261,FINAL,Longmeadow,4214,3.0,1.0,East Longmeadow,4127,1.0,0.0,Berry Division,Berry Division,6:30 P.M.,,0,,,,
-2026-12-17,164264,FINAL,Agawam,4004,4.0,1.0,Chicopee,4088,1.0,0.0,Fay Division,Fay Division,7:00 P.M.,,0,,,,
-2026-12-17,164267,FINAL,Newburyport,4276,1.0,0.0,Burlington,4065,6.0,1.0,Cape Ann,Middlesex,7:00 P.M.,,0,,,,
-2026-12-17,164270,FINAL,Shawsheen,4346,11.0,1.0,Minuteman,4255,2.0,0.0,Commonwealth,Commonwealth,7:10 P.M.,,0,,,,
-2026-12-17,164273,FINAL,Swampcott,4383,1.0,0.0,Masconomet,4236,4.0,1.0,Northeastern,Northeastern,7:30 P.M.,,0,,,,
-2026-12-17,168196,FINAL,ORR/Fairhaven,4301,4.0,0.0,Dennis-Yarmouth,4111,6.0,1.0,South Coast,Cape & Islands,,,0,,,,
-2026-12-17,168241,FINAL,Proctor,4321,3.0,0.0,Thayer,4390,6.0,1.0,Independent,ISL,,,0,,,,
-2026-12-17,168268,FINAL,Lawrence Academy,4204,1.0,0.0,Cushing,4101,6.0,1.0,ISL,Independent,,,0,,,,
+2026-12-17,164255,FINAL,Ludlow,4218,1,0,Minnechaug,4254,5,1,Fay Division,Berry Division,8:30 P.M.,,0,,,,
+2026-12-17,164258,FINAL,Canton,4071,2,1,Bishop Feehan,4042,1,0,Hockomock,Independent,5:00 P.M.,,0,,,,
+2026-12-17,164261,FINAL,Longmeadow,4214,3,1,East Longmeadow,4127,1,0,Berry Division,Berry Division,6:30 P.M.,,0,,,,
+2026-12-17,164264,FINAL,Agawam,4004,4,1,Chicopee,4088,1,0,Fay Division,Fay Division,7:00 P.M.,,0,,,,
+2026-12-17,164267,FINAL,Newburyport,4276,1,0,Burlington,4065,6,1,Cape Ann,Middlesex,7:00 P.M.,,0,,,,
+2026-12-17,164270,FINAL,Shawsheen,4346,11,1,Minuteman,4255,2,0,Commonwealth,Commonwealth,7:10 P.M.,,0,,,,
+2026-12-17,164273,FINAL,Swampcott,4383,1,0,Masconomet,4236,4,1,Northeastern,Northeastern,7:30 P.M.,,0,,,,
+2026-12-17,168196,FINAL,ORR/Fairhaven,4301,4,0,Dennis-Yarmouth,4111,6,1,South Coast,Cape & Islands,,,0,,,,
+2026-12-17,168241,FINAL,Proctor,4321,3,0,Thayer,4390,6,1,Independent,ISL,,,0,,,,
+2026-12-17,168268,FINAL,Lawrence Academy,4204,1,0,Cushing,4101,6,1,ISL,Independent,,,0,,,,
 2026-12-18,164276,FINAL,North Andover,4283,4.0,1.0,Boston Latin,4049,2.0,0.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,5:00 P.M.,,0,,,,
 2026-12-18,164279,FINAL,Bridgewater-Raynham,4053,3.0,0.0,Weymouth,4425,5.0,1.0,Pioneer,Bay State,6:00 P.M.,,0,,,,
 2026-12-18,164282,FINAL,Westwood,4424,6.0,1.0,Dedham,4108,0.0,0.0,Tri-Valley,Tri-Valley,7:15 P.M.,,0,,,,
@@ -2175,28 +2175,30 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-26,188007,FINAL,Thornton Academy,4842,2.0,0.0,Tewksbury,4389,4.0,1.0,Independent,Merrimack Valley/Dual County,1:00 P.M.,,0,,,,
 2026-12-26,188009,FINAL,Londonderry (N.H.),4213,2.0,1.0,Brookline,4059,0.0,0.0,Independent,Bay State,,,0,,,,
 2026-12-26,188024,FINAL,McCann Tech,4240,6.0,1.0,Chicopee,4088,2.0,0.0,Wright Division,Fay Division,5:00 P.M.,,0,,,"Vietnam Veterans Memorial Rink, North Adams","Vietnam Veterans Memorial Rink, North Adams"
-2026-12-27,164774,UPCOMING,East Boston,4125,,,Greater New Bedford,4156,,,Boston City,South Coast,,,0,,,,"Lt. Porrazzo Memorial Rink, East Boston"
-2026-12-27,164777,UPCOMING,Dracut,4119,,,Medford,4242,,,Merrimack Valley/Dual County,Greater Boston,12:30 P.M.,,0,,,,
-2026-12-27,164780,UPCOMING,St. Mary’s,4374,,,Bishop Feehan,4042,,,Catholic Central,Independent,2:00 P.M.,,0,,,"Warrior Ice Arena, Boston","Warrior Ice Arena, Boston"
-2026-12-27,164783,UPCOMING,Dennis-Yarmouth,4111,,,Barnstable,4024,,,Cape & Islands,Pioneer,3:00 P.M.,,0,,,,
-2026-12-27,164786,UPCOMING,Archbishop Williams,4012,,,Xaverian,4446,,,Catholic Central,Catholic Conference,3:00 P.M.,,0,,,"Canton Ice House, Canton","Canton Ice House, Canton"
-2026-12-27,164789,UPCOMING,Essex Tech,4745,,,Wellesley,4413,,,Cape Ann,Bay State,3:00 P.M.,,0,,,"Falmouth Ice Arena, Falmouth","Falmouth Ice Arena, Falmouth"
-2026-12-27,164792,UPCOMING,Westwood,4424,,,Canton,4071,,,Tri-Valley,Hockomock,3:30 P.M.,,0,,,,
-2026-12-27,164795,UPCOMING,Catholic Memorial,4080,,,Fairfield Prep (Conn.),4640,,,Catholic Conference,Independent,4:00 P.M.,,0,,,"Warrior Ice Arena, Boston","Warrior Ice Arena, Boston"
-2026-12-27,164798,UPCOMING,Lexington,4209,,,Concord-Carlisle,4097,,,Independent,Merrimack Valley/Dual County,5:15 P.M.,,0,,,,"Hayden Rink, Lexington"
-2026-12-27,164801,UPCOMING,Bedford,4031,,,Acton-Boxborough,4003,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:15 P.M.,,0,,,"Hayden Rink, Lexington","Hayden Rink, Lexington"
-2026-12-27,167619,UPCOMING,Braintree,4051,,,Hingham,4171,,,Bay State,Independent,1:00 P.M.,,0,,,"Canton Ice House, Canton","Canton Ice House, Canton"
-2026-12-27,188012,UPCOMING,Marblehead,4231,,,Medfield,4241,,,Northeastern,Tri-Valley,3:00 P.M.,,0,,,"Dorothy Talbot Rink, Gloucester","Dorothy Talbot Rink, Gloucester"
-2026-12-27,188013,UPCOMING,Gloucester,4150,,,Danvers,4103,,,Northeastern,Northeastern,6:00 P.M.,,0,,,,"Dorothy Talbot Rink, Gloucester"
-2026-12-27,188015,UPCOMING,Triton,4395,,,Saugus,4341,,,Cape Ann,Northeastern,6:00 P.M.,,0,,,"Connery Rink, Lynn","Connery Rink, Lynn"
-2026-12-27,188018,UPCOMING,Lynn,4220,,,Latin Academy,4202,,,Greater Boston,Boston City,4:00 P.M.,,0,,,,"Connery Rink, Lynn"
-2026-12-27,188020,UPCOMING,Framingham,4143,,,Franklin,4144,,,Bay State,Hockomock,4:00 P.M.,,0,,,,"Loring Arena, Framingham"
-2026-12-27,188022,UPCOMING,Marshfield,4234,,,St. John’s (Shrewsbury),4368,,,Patriot,Catholic Conference,6:10 P.M.,,0,,,"Loring Arena, Framingham","Loring Arena, Framingham"
-2026-12-27,188025,UPCOMING,Methuen,4246,,,King Philip,4197,,,Merrimack Valley/Dual County,Hockomock,7:00 P.M.,,0,,,,"Methuen High School, Methuen"
-2026-12-27,188026,UPCOMING,Minuteman,4255,,,Northbridge,4292,,,Commonwealth,CMAC,,,0,,,"Lt. Porrazzo Memorial Rink, East Boston","Lt. Porrazzo Memorial Rink, East Boston"
+2026-12-27,164774,FINAL,East Boston,4125,0.0,0.0,Greater New Bedford,4156,10.0,1.0,Boston City,South Coast,4:00 P.M.,,0,,,,"Lt. Porrazzo Memorial Rink, East Boston"
+2026-12-27,164777,FINAL,Dracut,4119,8.0,1.0,Medford,4242,1.0,0.0,Merrimack Valley/Dual County,Greater Boston,12:30 P.M.,,0,,,,
+2026-12-27,164780,FINAL,St. Mary’s,4374,2.0,0.0,Bishop Feehan,4042,5.0,1.0,Catholic Central,Independent,2:00 P.M.,,0,,,"Warrior Ice Arena, Boston","Warrior Ice Arena, Boston"
+2026-12-27,164783,FINAL,Dennis-Yarmouth,4111,1.0,0.0,Barnstable,4024,9.0,1.0,Cape & Islands,Pioneer,3:00 P.M.,,0,,,,
+2026-12-27,164786,FINAL,Archbishop Williams,4012,2.0,0.0,Xaverian,4446,4.0,1.0,Catholic Central,Catholic Conference,3:00 P.M.,,0,,,"Canton Ice House, Canton","Canton Ice House, Canton"
+2026-12-27,164789,FINAL,Essex Tech,4745,8.0,1.0,Wellesley,4413,3.0,0.0,Cape Ann,Bay State,5:00 P.M.,,0,,,"Falmouth Ice Arena, Falmouth","Falmouth Ice Arena, Falmouth"
+2026-12-27,164792,FINAL,Westwood,4424,4.0,1.0,Canton,4071,2.0,0.0,Tri-Valley,Hockomock,3:30 P.M.,,0,,,,
+2026-12-27,164795,FINAL,Catholic Memorial,4080,7.0,1.0,Fairfield Prep (Conn.),4640,0.0,0.0,Catholic Conference,Independent,4:00 P.M.,,0,,,"Warrior Ice Arena, Boston","Warrior Ice Arena, Boston"
+2026-12-27,164798,FINAL,Lexington,4209,2.0,1.0,Concord-Carlisle,4097,1.0,0.0,Independent,Merrimack Valley/Dual County,5:15 P.M.,,0,,,,"Hayden Rink, Lexington"
+2026-12-27,164801,FINAL,Bedford,4031,2.0,2.0,Acton-Boxborough,4003,2.0,2.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,7:15 P.M.,,0,,,"Hayden Rink, Lexington","Hayden Rink, Lexington"
+2026-12-27,167619,FINAL,Braintree,4051,1.0,0.0,Hingham,4171,3.0,1.0,Bay State,Independent,1:00 P.M.,,0,,,"Canton Ice House, Canton","Canton Ice House, Canton"
+2026-12-27,188012,FINAL,Marblehead,4231,0.0,0.0,Medfield,4241,1.0,1.0,Northeastern,Tri-Valley,3:00 P.M.,,0,,,"Dorothy Talbot Rink, Gloucester","Dorothy Talbot Rink, Gloucester"
+2026-12-27,188013,FINAL,Gloucester,4150,4.0,1.0,Danvers,4103,0.0,0.0,Northeastern,Northeastern,6:00 P.M.,,0,,,,"Dorothy Talbot Rink, Gloucester"
+2026-12-27,188015,FINAL,Triton,4395,7.0,1.0,Saugus,4341,2.0,0.0,Cape Ann,Northeastern,6:00 P.M.,,0,,,"Connery Rink, Lynn","Connery Rink, Lynn"
+2026-12-27,188018,FINAL,Lynn,4220,2.0,0.0,Latin Academy,4202,6.0,1.0,Greater Boston,Boston City,4:00 P.M.,,0,,,,"Connery Rink, Lynn"
+2026-12-27,188020,FINAL,Framingham,4143,1.0,0.0,Franklin,4144,3.0,1.0,Bay State,Hockomock,4:00 P.M.,,0,,,,"Loring Arena, Framingham"
+2026-12-27,188022,FINAL,Marshfield,4234,2.0,0.0,St. John’s (Shrewsbury),4368,6.0,1.0,Patriot,Catholic Conference,6:10 P.M.,,0,,,"Loring Arena, Framingham","Loring Arena, Framingham"
+2026-12-27,188025,FINAL,Methuen,4246,3.0,0.0,King Philip,4197,4.0,1.0,Merrimack Valley/Dual County,Hockomock,7:00 P.M.,,0,,,,"Methuen High School, Methuen"
+2026-12-27,188026,FINAL,Minuteman,4255,3.0,1.0,Northbridge,4292,0.0,0.0,Commonwealth,CMAC,6:00 P.M.,,0,,,"Lt. Porrazzo Memorial Rink, East Boston","Lt. Porrazzo Memorial Rink, East Boston"
 2026-12-27,188028,UPCOMING,Cheverus (Maine),4642,,,Tewksbury,4389,,,Independent,Merrimack Valley/Dual County,2:00 P.M.,,0,,,,
-2026-12-27,188037,UPCOMING,Windham (N.H.),4718,,,Brookline,4059,,,Independent,Bay State,2:45 P.M.,,0,,,,
-2026-12-27,188040,UPCOMING,Algonquin,4005,,,North Andover,4283,,,Quinn,Merrimack Valley/Dual County,5:00 P.M.,,0,,,"Methuen High School, Methuen","Methuen High School, Methuen"
+2026-12-27,188037,FINAL,Windham (N.H.),4718,0.0,0.0,Brookline,4059,7.0,1.0,Independent,Bay State,2:45 P.M.,,0,,,,
+2026-12-27,188040,FINAL,Algonquin,4005,3.0,2.0,North Andover,4283,3.0,2.0,Quinn,Merrimack Valley/Dual County,5:00 P.M.,1.0,0,,,"Methuen High School, Methuen","Methuen High School, Methuen"
+2026-12-27,188077,FINAL,Falmouth,4134,7.0,1.0,Plymouth South,4316,0.0,0.0,Cape & Islands,Patriot,,,0,,,,"Falmouth Ice Arena, Falmouth"
+2026-12-27,188101,UPCOMING,Plymouth South,4316,,,Wellesley,4413,,,Patriot,Bay State,11:00 A.M.,,0,,,"Falmouth Ice Arena, Falmouth","Falmouth Ice Arena, Falmouth"
 2026-12-28,164804,UPCOMING,Blackstone Valley,4046,,,Taunton,4388,,,CMAC,Hockomock,12:30 P.M.,,0,,,,"Blackstone Valley IcePlex, Hopedale"
 2026-12-28,164807,UPCOMING,Boston Latin,4049,,,Winthrop,4437,,,Merrimack Valley/Dual County,Northeastern,10:00 A.M.,,0,,,"Murphy Memorial Rink, South Boston","Murphy Memorial Rink, South Boston"
 2026-12-28,164810,UPCOMING,Middleborough,4247,,,Cohasset/Hull,4094,,,South Shore,South Shore,11:00 A.M.,,0,,,,
@@ -2226,12 +2228,14 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-28,164885,UPCOMING,Natick,4270,,,Arlington Catholic,4014,,,Bay State,Catholic Central,7:30 P.M.,,0,,,,"William Chase Arena, Natick"
 2026-12-28,164888,UPCOMING,Agawam,4004,,,McCann Tech,4240,,,Fay Division,Wright Division,8:00 P.M.,,0,,,,
 2026-12-28,164891,UPCOMING,Hudson,4182,,,Westborough,4418,,,Quinn,Quinn,8:00 P.M.,,0,,,,
+2026-12-28,188030,UPCOMING,Falmouth,4134,,,Essex Tech,4745,,,Cape & Islands,Cape Ann,1:00 P.M.,,0,,,,"Falmouth Ice Arena, Falmouth"
 2026-12-28,188032,UPCOMING,Abington,4002,,,East/West Bridgewater,4126,,,South Shore,South Shore,7:30 P.M.,,0,,,"Rockland Ice Rink, Rockland","Rockland Ice Rink, Rockland"
 2026-12-28,188034,UPCOMING,Rockland,4331,,,South Shore Voc-Tech,4356,,,South Shore,Mayflower,5:50 P.M.,,0,,,,"Rockland Ice Rink, Rockland"
 2026-12-28,188043,UPCOMING,Cambridge,4067,,,Somerville,4351,,,Merrimack Valley/Dual County,Greater Boston,2:00 P.M.,,0,,,,"Simoni Memorial Rink, Cambridge"
 2026-12-28,188044,UPCOMING,North Reading,4288,,,Nashoba,4267,,,Cape Ann,Roy,4:00 P.M.,,0,,,"Simoni Memorial Rink, Cambridge","Simoni Memorial Rink, Cambridge"
 2026-12-28,188045,UPCOMING,Belmont,4034,,,North Attleborough,4284,,,Middlesex,Hockomock,1:00 P.M.,,0,,,,
 2026-12-28,188048,UPCOMING,Northeast,4293,,,Tri-County,4392,,,Commonwealth,Mayflower,2:00 P.M.,,0,,,"Navin Rink, Marlborough","Navin Rink, Marlborough"
+2026-12-28,188090,UPCOMING,Catholic Memorial,4080,,,Bishop Feehan,4042,,,Catholic Conference,Independent,,,0,,,"Warrior Ice Arena, Boston","Warrior Ice Arena, Boston"
 2026-12-29,164894,UPCOMING,Duxbury,4123,,,Barnstable,4024,,,Patriot,Pioneer,6:20 P.M.,,0,,,,
 2026-12-29,164897,UPCOMING,Middleborough,4247,,,Bishop Stang,4045,,,South Shore,Independent,11:00 A.M.,,0,,,,
 2026-12-29,164900,UPCOMING,Wakefield,4402,,,Masconomet,4236,,,Middlesex,Northeastern,12:00 P.M.,,0,,,,
@@ -2241,6 +2245,8 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-29,164912,UPCOMING,Watertown,4409,,,Beverly,4038,,,Middlesex,Northeastern,3:00 P.M.,,0,,,,
 2026-12-29,164915,UPCOMING,La Salle Institute (N.Y.),5314,,,Taconic,4385,,,Independent,Independent,3:00 P.M.,,0,,,,
 2026-12-29,164918,UPCOMING,Amherst-Pelham,4008,,,Agawam,4004,,,Fay Division,Fay Division,5:00 P.M.,,0,,,,
+2026-12-29,188076,UPCOMING,Xaverian,4446,,,Hingham,4171,,,Catholic Conference,Independent,3:00 P.M.,,0,,,"Canton Ice House, Canton","Canton Ice House, Canton"
+2026-12-29,188092,UPCOMING,Braintree,4051,,,Archbishop Williams,4012,,,Bay State,Catholic Central,1:00 P.M.,,0,,,"Canton Ice House, Canton","Canton Ice House, Canton"
 2026-12-30,164921,UPCOMING,Plymouth North,4315,,,Nauset,4271,,,Patriot,Cape & Islands,5:30 A.M.,,0,,,,
 2026-12-30,164927,UPCOMING,Winchester,4434,,,St. Mary’s,4374,,,Middlesex,Catholic Central,6:00 P.M.,,0,,,,
 2026-12-30,164930,UPCOMING,Newburyport,4276,,,Dartmouth,4105,,,Cape Ann,Pioneer,1:00 P.M.,,0,,,,
@@ -2435,3 +2441,8 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2027-01-06,169041,UPCOMING,Minuteman,4255,,,Lynn English,4221,,,Commonwealth,Independent,8:00 P.M.,,0,,,,
 2027-01-06,169044,UPCOMING,East/West Bridgewater,4126,,,Norwell,4296,,,South Shore,South Shore,8:00 P.M.,,0,,,,
 2027-01-06,169050,UPCOMING,Shrewsbury,4348,,,Wachusett,4400,,,Merrimack Valley/Dual County,Roy,8:15 P.M.,,0,,,,
+2027-01-07,167920,UPCOMING,Winchester,4434,,,Melrose,4244,,,Middlesex,Middlesex,5:00 P.M.,,0,,,,
+2027-01-07,169053,UPCOMING,Chicopee,4088,,,Agawam,4004,,,Fay Division,Fay Division,4:00 P.M.,,0,,,,
+2027-01-07,169059,UPCOMING,Longmeadow,4214,,,Greenfield,4157,,,Berry Division,Wright Division,6:30 P.M.,,0,,,,
+2027-01-07,169062,UPCOMING,Shawsheen,4346,,,Bishop Fenwick,4043,,,Commonwealth,Catholic Central,7:10 P.M.,,0,,,,
+2027-01-07,169065,UPCOMING,East Longmeadow,4127,,,West Springfield,4417,,,Berry Division,Berry Division,8:30 P.M.,,0,,,,

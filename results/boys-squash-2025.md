@@ -1,6 +1,6 @@
 # Boys Squash - 2025 Season
 
-Generated: 2026-12-27 13:51
+Generated: 2026-12-28 17:09
 
 ## Upcoming Games
 

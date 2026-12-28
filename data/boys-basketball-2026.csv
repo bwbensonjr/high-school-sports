@@ -3099,44 +3099,44 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-16,168064,FINAL,Groton,4544,35,0,Brooks,4060,80,1,ISL,ISL,,,0,,,,
 2026-12-16,168069,FINAL,Eagle Hill,4733,55,0,Bancroft,4023,81,1,Independent,EIL,,,0,,,,
 2026-12-16,168077,FINAL,Lawrence Academy,4204,80,0,Worcester Academy,4441,99,1,ISL,Independent,,,0,,,,
-2026-12-17,159751,FINAL,Ipswich,4190,64.0,1.0,Gloucester,4150,50.0,0.0,Cape Ann,Northeastern,6:30 P.M.,,0,,,,
-2026-12-17,159817,FINAL,Hopkins,4531,44.0,0.0,Mt. Everett,4533,65.0,1.0,Independent,Independent,3:30 P.M.,,0,,,,
-2026-12-17,159823,FINAL,Prospect Hill,4593,94.0,1.0,Boston Collegiate,4592,34.0,0.0,Charter School Athletic,Charter School Athletic,4:30 P.M.,,0,,,,
+2026-12-17,159751,FINAL,Ipswich,4190,64,1,Gloucester,4150,50,0,Cape Ann,Northeastern,6:30 P.M.,,0,,,,
+2026-12-17,159817,FINAL,Hopkins,4531,44,0,Mt. Everett,4533,65,1,Independent,Independent,3:30 P.M.,,0,,,,
+2026-12-17,159823,FINAL,Prospect Hill,4593,94,1,Boston Collegiate,4592,34,0,Charter School Athletic,Charter School Athletic,4:30 P.M.,,0,,,,
 2026-12-17,159826,UPCOMING,Kennedy Academy,4590,,,Codman Charter,4482,,,Boston City,Charter School Athletic,4:30 P.M.,,0,,,,
-2026-12-17,159829,FINAL,Northeast,4293,51.0,1.0,Minuteman,4255,16.0,0.0,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
-2026-12-17,159832,FINAL,Whittier,4428,43.0,0.0,Greater Lawrence,4154,64.0,1.0,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
-2026-12-17,159835,FINAL,St. John Paul II,4689,35.0,0.0,Cape Cod Tech,4073,52.0,1.0,Cape & Islands,Mayflower,5:30 P.M.,,0,,,,
+2026-12-17,159829,FINAL,Northeast,4293,51,1,Minuteman,4255,16,0,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
+2026-12-17,159832,FINAL,Whittier,4428,43,0,Greater Lawrence,4154,64,1,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
+2026-12-17,159835,FINAL,St. John Paul II,4689,35,0,Cape Cod Tech,4073,52,1,Cape & Islands,Mayflower,5:30 P.M.,,0,,,,
 2026-12-17,159838,UPCOMING,Fenway,4492,,,Snowden,4452,,,Boston City,Boston City,5:30 P.M.,,0,,,,
-2026-12-17,159841,FINAL,Lynn Tech,4222,45.0,0.0,Greater Lowell,4155,57.0,1.0,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
-2026-12-17,159844,FINAL,Salem Academy,4604,49.0,0.0,Pioneer Charter I,4701,55.0,1.0,Charter School Athletic,Charter School Athletic,5:45 P.M.,,0,,,,
-2026-12-17,159847,FINAL,Brooke Charter,5071,76.0,1.0,Maimonides,4473,59.0,0.0,Charter School Athletic,Independent,6:00 P.M.,,0,,,,
-2026-12-17,159850,FINAL,Muniz,5018,46.0,0.0,Norfolk Aggie,4458,59.0,1.0,Boston City,Mayflower,6:00 P.M.,,0,,,,
-2026-12-17,159853,FINAL,St. Paul,4954,58.0,0.0,Burncoat,4066,68.0,1.0,CMAC,CMAC,6:00 P.M.,,0,,,,
-2026-12-17,159856,FINAL,Methuen,4246,56.0,0.0,Chelmsford,4085,57.0,1.0,Merrimack Valley,Merrimack Valley,6:30 P.M.,,0,,,,
-2026-12-17,159859,FINAL,Blackstone-Millville,4486,46.0,0.0,Littleton,4212,56.0,1.0,CMAC,Mid-Wach,6:30 P.M.,,0,,,,
+2026-12-17,159841,FINAL,Lynn Tech,4222,45,0,Greater Lowell,4155,57,1,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
+2026-12-17,159844,FINAL,Salem Academy,4604,49,0,Pioneer Charter I,4701,55,1,Charter School Athletic,Charter School Athletic,5:45 P.M.,,0,,,,
+2026-12-17,159847,FINAL,Brooke Charter,5071,76,1,Maimonides,4473,59,0,Charter School Athletic,Independent,6:00 P.M.,,0,,,,
+2026-12-17,159850,FINAL,Muniz,5018,46,0,Norfolk Aggie,4458,59,1,Boston City,Mayflower,6:00 P.M.,,0,,,,
+2026-12-17,159853,FINAL,St. Paul,4954,58,0,Burncoat,4066,68,1,CMAC,CMAC,6:00 P.M.,,0,,,,
+2026-12-17,159856,FINAL,Methuen,4246,56,0,Chelmsford,4085,57,1,Merrimack Valley,Merrimack Valley,6:30 P.M.,,0,,,,
+2026-12-17,159859,FINAL,Blackstone-Millville,4486,46,0,Littleton,4212,56,1,CMAC,Mid-Wach,6:30 P.M.,,0,,,,
 2026-12-17,159862,UPCOMING,New Bedford,4273,,,Cathedral,4079,,,Big Three,Catholic Central,6:30 P.M.,,0,,,,
-2026-12-17,159865,FINAL,Brockton,4058,61.0,0.0,Catholic Memorial,4080,81.0,1.0,Big Three,Catholic Conference,6:30 P.M.,,0,,,,
-2026-12-17,159868,FINAL,Franklin County Tech,4145,57.0,1.0,Pathfinder,4305,37.0,0.0,Independent,Independent,6:30 P.M.,,0,,,,
-2026-12-17,159871,FINAL,Worcester North,4443,40.0,1.0,Chelsea,4086,37.0,0.0,CMAC,Greater Boston,6:30 P.M.,,0,,,,
-2026-12-17,159874,FINAL,Lowell Catholic,4217,52.0,0.0,KIPP,4703,58.0,1.0,Commonwealth,Commonwealth,7:00 P.M.,,0,,,,
-2026-12-17,159880,FINAL,Putnam,4362,75.0,1.0,Chicopee Comp,4089,48.0,0.0,Independent,Independent,7:00 P.M.,,0,,,,
+2026-12-17,159865,FINAL,Brockton,4058,61,0,Catholic Memorial,4080,81,1,Big Three,Catholic Conference,6:30 P.M.,,0,,,,
+2026-12-17,159868,FINAL,Franklin County Tech,4145,57,1,Pathfinder,4305,37,0,Independent,Independent,6:30 P.M.,,0,,,,
+2026-12-17,159871,FINAL,Worcester North,4443,40,1,Chelsea,4086,37,0,CMAC,Greater Boston,6:30 P.M.,,0,,,,
+2026-12-17,159874,FINAL,Lowell Catholic,4217,52,0,KIPP,4703,58,1,Commonwealth,Commonwealth,7:00 P.M.,,0,,,,
+2026-12-17,159880,FINAL,Putnam,4362,75,1,Chicopee Comp,4089,48,0,Independent,Independent,7:00 P.M.,,0,,,,
 2026-12-17,159883,UPCOMING,Springfield Sci-Tech,4363,,,Longmeadow,4214,,,Independent,Independent,7:00 P.M.,,0,,,,
-2026-12-17,159886,FINAL,Pope Francis,4796,54.0,0.0,Springfield Central,4360,63.0,1.0,Independent,Independent,7:00 P.M.,,0,,,,
-2026-12-17,159889,FINAL,Drury,4120,72.0,1.0,Taconic,4385,65.0,0.0,Independent,Independent,7:00 P.M.,,0,,,,
-2026-12-17,159892,FINAL,Pittsfield,4314,58.0,1.0,Monument Mtn.,4260,51.0,0.0,Independent,Independent,7:00 P.M.,,0,,,,
-2026-12-17,159895,FINAL,Algonquin,4005,58.0,1.0,Natick,4270,55.0,0.0,Mid-Wach,Bay State,7:00 P.M.,,0,,,,
-2026-12-17,160147,FINAL,Sturgis East,4456,33.0,1.0,Falmouth Academy,4135,27.0,0.0,Cape & Islands,Cape & Islands,7:00 P.M.,,0,,,,
-2026-12-17,160231,FINAL,South Hadley,4353,60.0,1.0,Chicopee,4088,44.0,0.0,Independent,Independent,7:00 P.M.,,0,,,,
-2026-12-17,167320,FINAL,Pioneer Charter II,4964,39.0,0.0,Boston United,4798,71.0,1.0,Charter School Athletic,Boston City,5:45 P.M.,,0,,,,
-2026-12-17,168190,FINAL,Norwood,4297,56.0,0.0,Walpole,4404,59.0,1.0,Tri-Valley,Bay State,,,0,,,,
-2026-12-17,168193,FINAL,Falmouth Academy,4135,27.0,0.0,Sturgis East,4456,33.0,1.0,Cape & Islands,Cape & Islands,4:30 P.M.,,0,,,,
-2026-12-17,168199,FINAL,Innovation Academy,4690,47.0,0.0,Notre Dame (Tyngsborough),4540,73.0,1.0,Commonwealth,Commonwealth,,,0,,,,
-2026-12-17,168200,FINAL,Bancroft,4023,71.0,1.0,Chapel Hill,4082,47.0,0.0,EIL,MBIL,,,0,,,,
-2026-12-17,168232,FINAL,Holliston,4174,57.0,1.0,Medway,4243,44.0,0.0,Tri-Valley,Tri-Valley,6:30 P.M.,,0,,,,
-2026-12-17,168234,FINAL,Rivers,4330,51.0,0.0,Austin Prep,4020,53.0,1.0,ISL,Independent,,,0,,,,
-2026-12-17,168235,FINAL,Collegiate Charter,4986,51.0,1.0,Marlborough,4233,43.0,0.0,Charter School Athletic,Mid-Wach,,,0,,,,
-2026-12-17,168244,FINAL,Keefe Tech,4191,44.0,1.0,Abby Kelley Foster,4503,39.0,0.0,CMAC,CMAC,,,0,,,,
-2026-12-17,168265,FINAL,Mahar,4226,48.0,1.0,Ware,4406,40.0,0.0,Independent,Independent,,,0,,,,
+2026-12-17,159886,FINAL,Pope Francis,4796,54,0,Springfield Central,4360,63,1,Independent,Independent,7:00 P.M.,,0,,,,
+2026-12-17,159889,FINAL,Drury,4120,72,1,Taconic,4385,65,0,Independent,Independent,7:00 P.M.,,0,,,,
+2026-12-17,159892,FINAL,Pittsfield,4314,58,1,Monument Mtn.,4260,51,0,Independent,Independent,7:00 P.M.,,0,,,,
+2026-12-17,159895,FINAL,Algonquin,4005,58,1,Natick,4270,55,0,Mid-Wach,Bay State,7:00 P.M.,,0,,,,
+2026-12-17,160147,FINAL,Sturgis East,4456,33,1,Falmouth Academy,4135,27,0,Cape & Islands,Cape & Islands,7:00 P.M.,,0,,,,
+2026-12-17,160231,FINAL,South Hadley,4353,60,1,Chicopee,4088,44,0,Independent,Independent,7:00 P.M.,,0,,,,
+2026-12-17,167320,FINAL,Pioneer Charter II,4964,39,0,Boston United,4798,71,1,Charter School Athletic,Boston City,5:45 P.M.,,0,,,,
+2026-12-17,168190,FINAL,Norwood,4297,56,0,Walpole,4404,59,1,Tri-Valley,Bay State,,,0,,,,
+2026-12-17,168193,FINAL,Falmouth Academy,4135,27,0,Sturgis East,4456,33,1,Cape & Islands,Cape & Islands,4:30 P.M.,,0,,,,
+2026-12-17,168199,FINAL,Innovation Academy,4690,47,0,Notre Dame (Tyngsborough),4540,73,1,Commonwealth,Commonwealth,,,0,,,,
+2026-12-17,168200,FINAL,Bancroft,4023,71,1,Chapel Hill,4082,47,0,EIL,MBIL,,,0,,,,
+2026-12-17,168232,FINAL,Holliston,4174,57,1,Medway,4243,44,0,Tri-Valley,Tri-Valley,6:30 P.M.,,0,,,,
+2026-12-17,168234,FINAL,Rivers,4330,51,0,Austin Prep,4020,53,1,ISL,Independent,,,0,,,,
+2026-12-17,168235,FINAL,Collegiate Charter,4986,51,1,Marlborough,4233,43,0,Charter School Athletic,Mid-Wach,,,0,,,,
+2026-12-17,168244,FINAL,Keefe Tech,4191,44,1,Abby Kelley Foster,4503,39,0,CMAC,CMAC,,,0,,,,
+2026-12-17,168265,FINAL,Mahar,4226,48,1,Ware,4406,40,0,Independent,Independent,,,0,,,,
 2026-12-18,159877,FINAL,Revere,4329,55.0,0.0,Somerville,4351,58.0,1.0,Greater Boston,Greater Boston,7:00 P.M.,,0,,,,
 2026-12-18,159898,UPCOMING,Ruth Batson Academy,4795,,,Boston Collegiate,4592,,,Independent,Charter School Athletic,4:00 P.M.,,0,,,,
 2026-12-18,159901,FINAL,Pioneer Valley Chinese Immersion,4955,68.0,1.0,Westfield Tech,4420,44.0,0.0,Independent,Independent,4:00 P.M.,,0,,,,
@@ -3496,25 +3496,27 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-23,187887,FINAL,New Bedford,4273,77.0,1.0,Cathedral,4079,54.0,0.0,Big Three,Catholic Central,4:00 P.M.,,0,,,,
 2026-12-23,187892,FINAL,Cohasset,4094,35.0,0.0,Milton,4252,61.0,1.0,South Shore,Bay State,5:30 P.M.,,0,,,,
 2026-12-23,187933,FINAL,Cristo Rey,4453,46.0,1.0,Kennedy Academy,4590,42.0,0.0,Catholic Central,Boston City,,,0,,,,
-2026-12-27,160879,UPCOMING,Holland (Burke),4064,,,Masconomet,4236,,,Boston City,Northeastern,11:00 A.M.,,0,,,"Quincy High School, Quincy","Quincy High School, Quincy"
-2026-12-27,160882,UPCOMING,Everett,4132,,,Old Rochester,4301,,,Greater Boston,South Coast,12:00 P.M.,,0,,,"Bridgewater-Raynham, Bridgewater","Bridgewater-Raynham, Bridgewater"
-2026-12-27,160885,UPCOMING,Andover,4009,,,Lawrence,4203,,,Merrimack Valley,Merrimack Valley,12:00 P.M.,,0,,,,"Merrimack College, North Andover"
-2026-12-27,160888,UPCOMING,Greater Lawrence,4154,,,St. John’s Prep,4369,,,Commonwealth,Catholic Conference,1:45 P.M.,,0,,,"North Andover, North Andover","North Andover, North Andover"
-2026-12-27,160891,UPCOMING,Bedford,4031,,,Burlington,4065,,,Dual County,Middlesex,1:45 P.M.,,0,,,"Tewksbury High School, Tewksbury","Tewksbury High School, Tewksbury"
-2026-12-27,160894,UPCOMING,Quincy,4326,,,BC High,4029,,,Patriot,Catholic Conference,2:15 P.M.,,0,,,,"Quincy High School, Quincy"
-2026-12-27,160897,UPCOMING,Doherty,4116,,,Shrewsbury,4348,,,CMAC,Mid-Wach,4:00 P.M.,,0,,,"Assumption University, Worcester","Assumption University, Worcester"
-2026-12-27,160900,UPCOMING,Southbridge,4357,,,Tyngsborough,4397,,,CMAC,Mid-Wach,4:00 P.M.,,0,,,,
-2026-12-27,160903,UPCOMING,Tewksbury,4389,,,Chelmsford,4085,,,Merrimack Valley,Merrimack Valley,5:15 P.M.,,0,,,,
-2026-12-27,160906,UPCOMING,St. John’s (Shrewsbury),4368,,,Wachusett,4400,,,Catholic Conference,Mid-Wach,5:45 P.M.,,0,,,"Assumption University, Worcester","Assumption University, Worcester"
-2026-12-27,160909,UPCOMING,Central Catholic,4081,,,North Andover,4283,,,Merrimack Valley,Merrimack Valley,6:00 P.M.,,0,,,"Merrimack College, North Andover","Merrimack College, North Andover"
-2026-12-27,160912,UPCOMING,West Boylston,4414,,,Murdock,4263,,,Mid-Wach,Mid-Wach,6:00 P.M.,,0,,,,
-2026-12-27,160915,UPCOMING,Mashpee,4237,,,Upper Cape,4457,,,South Shore,Mayflower,6:30 P.M.,,0,,,,
-2026-12-27,160918,UPCOMING,Beverly,4038,,,Methuen,4246,,,Northeastern,Merrimack Valley,7:45 P.M.,,0,,,"Merrimack College, North Andover","Merrimack College, North Andover"
-2026-12-27,167305,UPCOMING,Madison Park,4225,,,Brooke Charter,5071,,,Boston City,Charter School Athletic,4:30 P.M.,,0,,,"New Mission, Hyde Park","New Mission, Hyde Park"
-2026-12-27,167307,UPCOMING,New Mission,4494,,,Cohasset,4094,,,Boston City,South Shore,6:00 P.M.,,0,,,,
-2026-12-27,167316,UPCOMING,Snowden,4452,,,South Shore Charter,4589,,,Boston City,Charter School Athletic,12:00 P.M.,,0,,,"New Mission, Hyde Park","New Mission, Hyde Park"
-2026-12-27,168023,UPCOMING,Bridgewater-Raynham,4053,,,Bishop Feehan,4042,,,Pioneer,Independent,1:45 P.M.,,0,,,,"Bridgewater-Raynham, Bridgewater"
-2026-12-27,187949,UPCOMING,Charlestown,4084,,,Brookline,4059,,,Boston City,Bay State,12:30 P.M.,,0,,,"Quincy High School, Quincy","Quincy High School, Quincy"
+2026-12-27,160879,FINAL,Holland (Burke),4064,56.0,0.0,Masconomet,4236,62.0,1.0,Boston City,Northeastern,11:00 A.M.,,0,,,"Quincy High School, Quincy","Quincy High School, Quincy"
+2026-12-27,160882,FINAL,Everett,4132,66.0,0.0,Old Rochester,4301,68.0,1.0,Greater Boston,South Coast,12:00 P.M.,,0,,,"Bridgewater-Raynham, Bridgewater","Bridgewater-Raynham, Bridgewater"
+2026-12-27,160885,FINAL,Andover,4009,68.0,1.0,Lawrence,4203,49.0,0.0,Merrimack Valley,Merrimack Valley,12:00 P.M.,,0,,,,"Merrimack College, North Andover"
+2026-12-27,160888,FINAL,Greater Lawrence,4154,50.0,0.0,St. John’s Prep,4369,51.0,1.0,Commonwealth,Catholic Conference,1:45 P.M.,,0,,,"North Andover, North Andover","North Andover, North Andover"
+2026-12-27,160891,FINAL,Bedford,4031,84.0,0.0,Burlington,4065,87.0,1.0,Dual County,Middlesex,1:45 P.M.,2.0,0,,,"Tewksbury High School, Tewksbury","Tewksbury High School, Tewksbury"
+2026-12-27,160894,FINAL,Quincy,4326,49.0,0.0,BC High,4029,70.0,1.0,Patriot,Catholic Conference,2:15 P.M.,,0,,,,"Quincy High School, Quincy"
+2026-12-27,160897,FINAL,Doherty,4116,66.0,1.0,Shrewsbury,4348,59.0,0.0,CMAC,Mid-Wach,4:00 P.M.,,0,,,"Assumption University, Worcester","Assumption University, Worcester"
+2026-12-27,160900,FINAL,Southbridge,4357,37.0,0.0,Tyngsborough,4397,52.0,1.0,CMAC,Mid-Wach,4:00 P.M.,,0,,,,
+2026-12-27,160903,FINAL,Tewksbury,4389,40.0,1.0,Chelmsford,4085,32.0,0.0,Merrimack Valley,Merrimack Valley,5:15 P.M.,,0,,,,
+2026-12-27,160906,FINAL,St. John’s (Shrewsbury),4368,65.0,1.0,Wachusett,4400,29.0,0.0,Catholic Conference,Mid-Wach,5:45 P.M.,,0,,,"Assumption University, Worcester","Assumption University, Worcester"
+2026-12-27,160909,FINAL,Central Catholic,4081,70.0,1.0,North Andover,4283,52.0,0.0,Merrimack Valley,Merrimack Valley,6:00 P.M.,,0,,,"Merrimack College, North Andover","Merrimack College, North Andover"
+2026-12-27,160912,FINAL,West Boylston,4414,75.0,1.0,Murdock,4263,44.0,0.0,Mid-Wach,Mid-Wach,6:00 P.M.,,0,,,,
+2026-12-27,160918,FINAL,Beverly,4038,63.0,1.0,Methuen,4246,47.0,0.0,Northeastern,Merrimack Valley,7:45 P.M.,,0,,,"Merrimack College, North Andover","Merrimack College, North Andover"
+2026-12-27,167305,FINAL,Madison Park,4225,69.0,1.0,Brooke Charter,5071,67.0,0.0,Boston City,Charter School Athletic,4:30 P.M.,,0,,,"New Mission, Hyde Park","New Mission, Hyde Park"
+2026-12-27,167307,FINAL,New Mission,4494,57.0,1.0,Cohasset,4094,44.0,0.0,Boston City,South Shore,6:00 P.M.,,0,,,,
+2026-12-27,167316,FINAL,Snowden,4452,73.0,1.0,South Shore Charter,4589,62.0,0.0,Boston City,Charter School Athletic,12:00 P.M.,,0,,,"New Mission, Hyde Park","New Mission, Hyde Park"
+2026-12-27,168023,FINAL,Bridgewater-Raynham,4053,71.0,1.0,Bishop Feehan,4042,56.0,0.0,Pioneer,Independent,1:45 P.M.,,0,,,,"Bridgewater-Raynham, Bridgewater"
+2026-12-27,187949,FINAL,Charlestown,4084,71.0,1.0,Brookline,4059,57.0,0.0,Boston City,Bay State,12:30 P.M.,,0,,,"Quincy High School, Quincy","Quincy High School, Quincy"
+2026-12-27,188054,FINAL,Waltham,4405,65.0,1.0,Triton,4395,46.0,0.0,Dual County,Cape Ann,5:00 P.M.,,0,,,"Lowell Catholic High School, Lowell","Lowell Catholic High School, Lowell"
+2026-12-27,188057,FINAL,Lowell Catholic,4217,62.0,0.0,Dracut,4119,68.0,1.0,Commonwealth,Merrimack Valley,7:00 P.M.,1.0,0,,,,"Lowell Catholic High School, Lowell"
+2026-12-27,188113,FINAL,TechBoston,4117,46.0,0.0,Roxbury Prep,4847,74.0,1.0,Boston City,Charter School Athletic,3:00 P.M.,,0,,,"New Mission, Hyde Park","New Mission, Hyde Park"
 2026-12-28,160921,UPCOMING,Concord-Carlisle,4097,,,Grafton,4153,,,Dual County,Mid-Wach,5:00 P.M.,,0,,,,
 2026-12-28,160924,UPCOMING,Winchester,4434,,,Medford,4242,,,Middlesex,Greater Boston,11:00 A.M.,,0,,,,"Winchester, Winchester"
 2026-12-28,160927,UPCOMING,Tantasqua,4387,,,Nashoba,4267,,,CMAC,Mid-Wach,11:30 A.M.,,0,,,,
@@ -3533,7 +3535,7 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-28,160969,UPCOMING,St. Paul,4954,,,Tahanto,4513,,,CMAC,Mid-Wach,2:00 P.M.,,0,,,,
 2026-12-28,160972,UPCOMING,Lowell,4216,,,Groton-Dunstable,4160,,,Merrimack Valley,Mid-Wach,2:00 P.M.,,0,,,,
 2026-12-28,160975,UPCOMING,Arlington Catholic,4014,,,North Reading,4288,,,Catholic Central,Cape Ann,2:00 P.M.,,0,,,"Winthrop, Winthrop","Winthrop, Winthrop"
-2026-12-28,160978,UPCOMING,Nantucket,4265,,,Westport,4461,,,Cape & Islands,Mayflower,2:30 P.M.,,0,,,,
+2026-12-28,160978,POSTPONED,Nantucket,4265,,,Westport,4461,,,Cape & Islands,Mayflower,2:30 P.M.,,0,,,,
 2026-12-28,160981,UPCOMING,Westfield,4419,,,Phoenix Charter,4602,,,Independent,Charter School Athletic,3:00 P.M.,,0,,,,
 2026-12-28,160984,UPCOMING,Arlington,4013,,,Catholic Memorial,4080,,,Middlesex,Catholic Conference,3:30 P.M.,,0,,,"Newton North High School, Newton","Newton North High School, Newton"
 2026-12-28,160987,UPCOMING,Nipmuc,4281,,,Leicester,4207,,,CMAC,CMAC,3:30 P.M.,,0,,,,
@@ -3583,7 +3585,17 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-28,161122,UPCOMING,Westford,4421,,,Pelham (N.H.),4307,,,Dual County,Independent,7:15 P.M.,,0,,,,
 2026-12-28,167295,UPCOMING,Amsterdam (N.Y.),5315,,,Charlestown,4084,,,Independent,Boston City,5:30 P.M.,,0,,,,
 2026-12-28,167341,UPCOMING,Boston Prep,4655,,,Collegiate Charter,4986,,,Charter School Athletic,Charter School Athletic,12:30 P.M.,,0,,,,
+2026-12-28,188062,UPCOMING,Central Catholic,4081,,,St. John’s Prep,4369,,,Merrimack Valley,Catholic Conference,6:00 P.M.,,0,,,"Lawler Arena, North Andover","Lawler Arena, North Andover"
+2026-12-28,188065,UPCOMING,Greater Lawrence,4154,,,North Andover,4283,,,Commonwealth,Merrimack Valley,12:00 P.M.,,0,,,"Merrimack College, North Andover","Merrimack College, North Andover"
+2026-12-28,188093,UPCOMING,Bridgewater-Raynham,4053,,,Old Rochester,4301,,,Pioneer,South Coast,6:45 P.M.,,0,,,,
+2026-12-28,188095,UPCOMING,Andover,4009,,,Beverly,4038,,,Merrimack Valley,Northeastern,7:45 P.M.,,0,,,,"Lawler Arena, North Andover"
+2026-12-28,188096,UPCOMING,Methuen,4246,,,Lawrence,4203,,,Merrimack Valley,Merrimack Valley,1:45 P.M.,,0,,,"Merrimack College, North Andover","Merrimack College, North Andover"
+2026-12-28,188099,UPCOMING,Chelmsford,4085,,,Bedford,4031,,,Merrimack Valley,Dual County,1:45 P.M.,,0,,,"Tewksbury High School, Tewksbury","Tewksbury High School, Tewksbury"
+2026-12-28,188105,UPCOMING,Dracut,4119,,,Waltham,4405,,,Merrimack Valley,Dual County,7:30 P.M.,,0,,,"Lowell Catholic High School, Lowell","Lowell Catholic High School, Lowell"
+2026-12-28,188107,UPCOMING,Lowell Catholic,4217,,,Triton,4395,,,Commonwealth,Cape Ann,5:15 P.M.,,0,,,,
+2026-12-28,188108,UPCOMING,Bishop Feehan,4042,,,Everett,4132,,,Independent,Greater Boston,5:00 P.M.,,0,,,"Bridgewater-Raynham, Bridgewater","Bridgewater-Raynham, Bridgewater"
 2026-12-29,159589,UPCOMING,North Quincy,4287,,,Marshfield,4234,,,Patriot,Patriot,6:30 P.M.,,0,,,,
+2026-12-29,160915,UPCOMING,Mashpee,4237,,,Upper Cape,4457,,,South Shore,Mayflower,6:30 P.M.,,0,,,,
 2026-12-29,161125,UPCOMING,Ashland,4015,,,Keefe Tech,4191,,,Tri-Valley,CMAC,12:00 P.M.,,0,,,,
 2026-12-29,161128,UPCOMING,Chelsea,4086,,,Brockton,4058,,,Greater Boston,Big Three,11:30 A.M.,,0,,,,
 2026-12-29,161131,UPCOMING,Westport,4461,,,Norwell,4296,,,Mayflower,South Shore,12:30 P.M.,,0,,,,
@@ -3618,6 +3630,8 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-29,167297,UPCOMING,St. Mary’s,4374,,,Lynn Tech,4222,,,Catholic Central,Commonwealth,5:00 P.M.,,0,,,,
 2026-12-29,167324,UPCOMING,Prospect Hill,4593,,,Boston United,4798,,,Charter School Athletic,Boston City,1:45 P.M.,,0,,,"Somerville High School, Somerville","Somerville High School, Somerville"
 2026-12-29,187946,UPCOMING,Lynn Classical,4220,,,KIPP,4703,,,Greater Boston,Commonwealth,3:15 P.M.,,0,,,"St. Mary's, Lynn","St. Mary's, Lynn"
+2026-12-29,188067,UPCOMING,Tewksbury,4389,,,Burlington,4065,,,Merrimack Valley,Middlesex,5:15 P.M.,,0,,,,"Tewksbury High School, Tewksbury"
+2026-12-29,188073,UPCOMING,Doherty,4116,,,St. John’s (Shrewsbury),4368,,,CMAC,Catholic Conference,7:45 P.M.,,0,,,"Assumption University, Worcester","Assumption University, Worcester"
 2026-12-30,161218,UPCOMING,Cohasset,4094,,,Rockland,4331,,,South Shore,South Shore,5:00 P.M.,,0,,,,
 2026-12-30,161221,UPCOMING,Dover-Sherborn,4118,,,Martha’s Vineyard,4235,,,Tri-Valley,Cape & Islands,12:01 A.M.,,0,,,,
 2026-12-30,161224,UPCOMING,Bishop Stang,4045,,,Dartmouth,4105,,,Catholic Central,Pioneer,12:00 P.M.,,0,,,,
@@ -3727,7 +3741,7 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2027-01-04,172091,UPCOMING,Libertas Academy,5111,,,Mt. Everett,4533,,,Independent,Independent,7:00 P.M.,,0,,,,
 2027-01-04,172094,UPCOMING,Pope Francis,4796,,,Agawam,4004,,,Independent,Independent,7:00 P.M.,,0,,,,
 2027-01-04,172097,UPCOMING,Hudson,4182,,,Littleton,4212,,,Mid-Wach,Mid-Wach,7:00 P.M.,,0,,,,
-2027-01-04,172100,UPCOMING,Swampscott,4383,,,Salem (N.J.),5101,,,Northeastern,Independent,7:00 P.M.,,0,,,,
+2027-01-04,172100,UPCOMING,Swampscott,4383,,,Salem,4336,,,Northeastern,Northeastern,7:00 P.M.,,0,,,,
 2027-01-04,172103,UPCOMING,Wahconah,4401,,,Drury,4120,,,Independent,Independent,7:00 P.M.,,0,,,,
 2027-01-04,172106,UPCOMING,Arlington,4013,,,Holland (Burke),4064,,,Middlesex,Boston City,7:00 P.M.,,0,,,,
 2027-01-04,172109,UPCOMING,Amherst-Pelham,4008,,,Longmeadow,4214,,,Independent,Independent,7:00 P.M.,,0,,,,
@@ -3897,3 +3911,45 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2027-01-06,172601,UPCOMING,Easthampton,4130,,,Belchertown,4032,,,Independent,Independent,7:00 P.M.,,0,,,,
 2027-01-06,172604,UPCOMING,Grafton,4153,,,Nashoba,4267,,,Mid-Wach,Mid-Wach,7:00 P.M.,,0,,,,
 2027-01-06,172607,UPCOMING,Boston Prep,4655,,,Weston,4423,,,Charter School Athletic,Dual County,7:00 P.M.,,0,,,,
+2027-01-07,172610,UPCOMING,CASH,4187,,,Muniz,5018,,,Boston City,Boston City,5:00 P.M.,,0,,,,
+2027-01-07,172613,UPCOMING,Codman Charter,4482,,,Pacific Rim Charter,4478,,,Charter School Athletic,Independent,5:30 P.M.,,0,,,,
+2027-01-07,172616,UPCOMING,Whittier,4428,,,Greater Lowell,4155,,,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
+2027-01-07,172619,UPCOMING,Fenway,4492,,,Holland (Burke),4064,,,Boston City,Boston City,5:30 P.M.,,0,,,,
+2027-01-07,172622,UPCOMING,Cristo Rey,4453,,,St. John Paul II,4689,,,Catholic Central,Cape & Islands,5:30 P.M.,,0,,,,
+2027-01-07,172625,UPCOMING,New Mission,4494,,,Brighton,4055,,,Boston City,Boston City,5:30 P.M.,,0,,,,
+2027-01-07,172628,UPCOMING,New Heights Charter,5088,,,Foxborough Charter,4588,,,Charter School Athletic,Charter School Athletic,5:30 P.M.,,0,,,,
+2027-01-07,172631,UPCOMING,Northeast,4293,,,Nashoba Valley Tech,4268,,,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
+2027-01-07,172634,UPCOMING,Mystic Valley,4264,,,Notre Dame (Tyngsborough),4540,,,Commonwealth,Commonwealth,5:30 P.M.,,0,,,,
+2027-01-07,172637,UPCOMING,Kennedy Academy,4590,,,Ruth Batson Academy,4795,,,Boston City,Independent,6:00 P.M.,,0,,,,
+2027-01-07,172640,UPCOMING,Lynn Tech,4222,,,Lowell Catholic,4217,,,Commonwealth,Commonwealth,6:00 P.M.,,0,,,,
+2027-01-07,172643,UPCOMING,Keefe Tech,4191,,,Norfolk Aggie,4458,,,CMAC,Mayflower,6:30 P.M.,,0,,,,
+2027-01-07,172646,UPCOMING,Canton,4071,,,Attleboro,4018,,,Hockomock,Hockomock,6:30 P.M.,,0,,,,
+2027-01-07,172649,UPCOMING,Hull,4184,,,Carver,4077,,,South Shore,South Shore,6:30 P.M.,,0,,,,
+2027-01-07,172652,UPCOMING,Mansfield,4230,,,Bishop Feehan,4042,,,Hockomock,Independent,6:30 P.M.,,0,,,,
+2027-01-07,172655,UPCOMING,Gloucester,4150,,,Winthrop,4437,,,Northeastern,Northeastern,6:30 P.M.,,0,,,,
+2027-01-07,172658,UPCOMING,Sutton,4512,,,Medway,4243,,,CMAC,Tri-Valley,6:30 P.M.,,0,,,,
+2027-01-07,172661,UPCOMING,Lowell,4216,,,Millbury,4250,,,Merrimack Valley,CMAC,6:30 P.M.,,0,,,,
+2027-01-07,172664,UPCOMING,Minnechaug,4254,,,Springfield International,4480,,,Independent,Independent,6:30 P.M.,,0,,,,
+2027-01-07,172667,UPCOMING,Sizer,4509,,,Murdock,4263,,,Worcester County,Mid-Wach,6:30 P.M.,,0,,,,
+2027-01-07,172670,UPCOMING,Danvers,4103,,,Marblehead,4231,,,Northeastern,Northeastern,7:00 P.M.,,0,,,,
+2027-01-07,172673,UPCOMING,Agawam,4004,,,Putnam,4362,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172676,UPCOMING,Lunenburg,4219,,,Clinton,4093,,,Mid-Wach,Mid-Wach,7:00 P.M.,,0,,,,
+2027-01-07,172679,UPCOMING,Swampscott,4383,,,Saugus,4341,,,Northeastern,Northeastern,7:00 P.M.,,0,,,,
+2027-01-07,172682,UPCOMING,Pittsfield,4314,,,Taconic,4385,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172685,UPCOMING,East Longmeadow,4127,,,Chicopee,4088,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172688,UPCOMING,Springfield Sci-Tech,4363,,,Amherst-Pelham,4008,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172691,UPCOMING,Hoosac Valley,4178,,,Drury,4120,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172694,UPCOMING,Monument Mtn.,4260,,,Wahconah,4401,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172697,UPCOMING,Libertas Academy,5111,,,Veritas Prep,5040,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172700,UPCOMING,Lynn Classical,4220,,,Malden,4227,,,Greater Boston,Greater Boston,7:00 P.M.,,0,,,,
+2027-01-07,172703,UPCOMING,Salem,4336,,,Malden Catholic,4228,,,Northeastern,Catholic Conference,7:00 P.M.,,0,,,,
+2027-01-07,172706,UPCOMING,Westfield,4419,,,South Hadley,4353,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172709,UPCOMING,Peabody,4306,,,Masconomet,4236,,,Northeastern,Northeastern,7:00 P.M.,,0,,,,
+2027-01-07,172712,UPCOMING,Somerville,4351,,,Revere,4329,,,Greater Boston,Greater Boston,7:00 P.M.,,0,,,,
+2027-01-07,172715,UPCOMING,Springfield Central,4360,,,Holyoke,4176,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172718,UPCOMING,Lynn English,4221,,,Everett,4132,,,Greater Boston,Greater Boston,7:00 P.M.,,0,,,,
+2027-01-07,172721,UPCOMING,West Springfield,4417,,,Belchertown,4032,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172724,UPCOMING,Lenox,4532,,,Lee,4206,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172727,UPCOMING,Pope Francis,4796,,,Chicopee Comp,4089,,,Independent,Independent,7:00 P.M.,,0,,,,
+2027-01-07,172730,UPCOMING,Northampton,4291,,,Longmeadow,4214,,,Independent,Independent,7:30 P.M.,,0,,,,
+2027-01-07,172733,UPCOMING,Hopkins,4531,,,Greenfield,4157,,,Independent,Independent,7:30 P.M.,,0,,,,

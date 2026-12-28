@@ -1,6 +1,6 @@
 # Girls Gymnastics - 2026 Season
 
-Generated: 2026-12-27 13:51
+Generated: 2026-12-28 17:09
 
 ## Upcoming Games
 
@@ -14,7 +14,6 @@ Generated: 2026-12-27 13:51
 | 2026-12-23 | Hingham/Hull | 134 | Cohasset/Norwell | 117 | +11.8 | +16.3 |
 | 2026-12-22 | Newton North | 145 | Natick | 127 | +12.7 | +18.1 |
 | 2026-12-21 | Newton North | 144 | Newton South | 124 | +15.5 | +19.8 |
-| 2026-12-20 | Masconomet | 135 | Danvers | 128 | +2.0 | +7.4 |
 
 ## Current Elo Ratings
 
