@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-28 17:09
+Generated: 2026-12-29 15:21
 
 ## Upcoming Games
 
@@ -25,7 +25,6 @@ Generated: 2026-12-28 17:09
 | 2026-12-22 | Archbishop Williams | 41 | Malden Catholic | 58 | +2.0 | -17.0 |
 | 2026-12-22 | Cristo Rey | 9 | Arlington Catholic | 58 | -7.2 | -49.0 |
 | 2026-12-22 | Central Catholic | 58 | Chelmsford | 42 | +7.2 | +16.0 |
-| 2026-12-21 | Bishop Feehan | 82 | Diman | 14 | +6.2 | +68.0 |
 
 ## Current Elo Ratings
 
@@ -86,8 +85,8 @@ Generated: 2026-12-28 17:09
 | 53 | Holliston | 1505.9 |
 | 54 | Canton | 1503.5 |
 | 55 | Essex Tech | 1501.7 |
-| 56 | Winthrop | 1501.7 |
-| 57 | North Reading | 1501.7 |
+| 56 | North Reading | 1501.7 |
+| 57 | Winthrop | 1501.7 |
 | 58 | Hingham | 1501.5 |
 | 59 | Medfield | 1497.8 |
 | 60 | Nauset | 1495.0 |
@@ -114,8 +113,8 @@ Generated: 2026-12-28 17:09
 | 81 | Dighton-Rehoboth | 1454.9 |
 | 82 | Woburn | 1453.6 |
 | 83 | Stoughton | 1453.1 |
-| 84 | Stoneham | 1451.2 |
-| 85 | Belmont | 1451.2 |
+| 84 | Belmont | 1451.2 |
+| 85 | Stoneham | 1451.2 |
 | 86 | Bishop Fenwick | 1450.8 |
 | 87 | Watertown | 1449.0 |
 | 88 | Salem | 1446.5 |
@@ -200,7 +199,7 @@ Generated: 2026-12-28 17:09
 | 15 | North Quincy/Quincy | 1474.1 | 69 |
 | 16 | Chelmsford | 1471.7 | 71 |
 | 17 | Woburn | 1453.6 | 82 |
-| 18 | Belmont | 1451.2 | 85 |
+| 18 | Belmont | 1451.2 | 84 |
 | 19 | Malden | 1441.6 | 91 |
 | 20 | Beverly | 1434.2 | 97 |
 | 21 | Everett | 1429.3 | 98 |
@@ -285,15 +284,15 @@ Generated: 2026-12-28 17:09
 | 9 | Green Academy | 1564.5 | 30 |
 | 10 | Wilmington | 1552.1 | 36 |
 | 11 | Triton | 1542.0 | 43 |
-| 12 | Winthrop | 1501.7 | 56 |
-| 13 | North Reading | 1501.7 | 57 |
+| 12 | North Reading | 1501.7 | 56 |
+| 13 | Winthrop | 1501.7 | 57 |
 | 14 | New Mission | 1473.4 | 70 |
 | 15 | Joseph Case | 1469.1 | 72 |
 | 16 | Fairhaven | 1466.0 | 73 |
 | 17 | Amesbury | 1462.5 | 75 |
 | 18 | Martha’s Vineyard | 1455.6 | 80 |
 | 19 | Dighton-Rehoboth | 1454.9 | 81 |
-| 20 | Stoneham | 1451.2 | 84 |
+| 20 | Stoneham | 1451.2 | 85 |
 | 21 | West Bridgewater | 1438.8 | 93 |
 | 22 | Hamilton-Wenham | 1422.3 | 102 |
 | 23 | East Boston | 1414.2 | 105 |

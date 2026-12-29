@@ -1,6 +1,6 @@
 # Boys Indoor Track - 2026 Season
 
-Generated: 2026-12-28 17:09
+Generated: 2026-12-29 15:21
 
 ## Upcoming Games
 
@@ -19,7 +19,6 @@ Generated: 2026-12-28 17:09
 | 2026-12-22 | Chelmsford | 42 | Central Catholic | 58 | +1.1 | -16.0 |
 | 2026-12-22 | Lowell | 28 | North Andover | 72 | +5.8 | -44.0 |
 | 2026-12-22 | Billerica | 14 | North Andover | 86 | -1.4 | -72.0 |
-| 2026-12-21 | Bishop Feehan | 67 | Diman | 32 | +5.7 | +35.0 |
 
 ## Current Elo Ratings
 
@@ -81,39 +80,39 @@ Generated: 2026-12-28 17:09
 | 54 | Needham | 1513.1 |
 | 55 | TechBoston | 1512.2 |
 | 56 | Madison Park | 1505.5 |
-| 57 | Carver | 1501.7 |
-| 58 | Rockland | 1501.7 |
-| 59 | Wayland | 1501.7 |
-| 60 | Bedford | 1501.7 |
-| 61 | Nantucket | 1501.7 |
-| 62 | Concord-Carlisle | 1501.7 |
-| 63 | Bourne | 1501.7 |
-| 64 | Sandwich | 1501.7 |
-| 65 | Lynn English | 1501.7 |
-| 66 | Cambridge | 1501.7 |
+| 57 | Lincoln-Sudbury | 1501.7 |
+| 58 | Cambridge | 1501.7 |
+| 59 | Essex Tech | 1501.7 |
+| 60 | Chelsea | 1501.7 |
+| 61 | Newton South | 1501.7 |
+| 62 | Weston | 1501.7 |
+| 63 | Norwell | 1501.7 |
+| 64 | Bellingham | 1501.7 |
+| 65 | Boston Latin | 1501.7 |
+| 66 | Medway | 1501.7 |
 | 67 | Andover | 1501.7 |
-| 68 | Ashland | 1501.7 |
-| 69 | Abington | 1501.7 |
-| 70 | Chelsea | 1501.7 |
-| 71 | Bellingham | 1501.7 |
+| 68 | Abington | 1501.7 |
+| 69 | Hull | 1501.7 |
+| 70 | Wayland | 1501.7 |
+| 71 | Revere | 1501.7 |
 | 72 | Westford | 1501.7 |
-| 73 | Randolph | 1501.7 |
-| 74 | Lincoln-Sudbury | 1501.7 |
-| 75 | Hull | 1501.7 |
+| 73 | Middleborough | 1501.7 |
+| 74 | Hopkinton | 1501.7 |
+| 75 | Lynn English | 1501.7 |
 | 76 | Lynn Classical | 1501.7 |
-| 77 | Mashpee | 1501.7 |
-| 78 | Boston Latin | 1501.7 |
-| 79 | Essex Tech | 1501.7 |
-| 80 | Newton South | 1501.7 |
-| 81 | Weston | 1501.7 |
-| 82 | Middleborough | 1501.7 |
-| 83 | Revere | 1501.7 |
-| 84 | North Reading | 1501.7 |
-| 85 | Norwell | 1501.7 |
-| 86 | Medway | 1501.7 |
-| 87 | Hopkinton | 1501.7 |
-| 88 | Waltham | 1501.7 |
-| 89 | Monomoy | 1501.7 |
+| 77 | Waltham | 1501.7 |
+| 78 | Bourne | 1501.7 |
+| 79 | Mashpee | 1501.7 |
+| 80 | Ashland | 1501.7 |
+| 81 | Randolph | 1501.7 |
+| 82 | Concord-Carlisle | 1501.7 |
+| 83 | Bedford | 1501.7 |
+| 84 | Sandwich | 1501.7 |
+| 85 | Nantucket | 1501.7 |
+| 86 | Rockland | 1501.7 |
+| 87 | North Reading | 1501.7 |
+| 88 | Monomoy | 1501.7 |
+| 89 | Carver | 1501.7 |
 | 90 | Dighton-Rehoboth | 1496.6 |
 | 91 | Beverly | 1488.5 |
 | 92 | Nauset | 1485.2 |
@@ -191,10 +190,10 @@ Generated: 2026-12-28 17:09
 | 7 | Lexington | 1553.2 | 32 |
 | 8 | Weymouth | 1547.2 | 38 |
 | 9 | Needham | 1513.1 | 54 |
-| 10 | Cambridge | 1501.7 | 66 |
-| 11 | Andover | 1501.7 | 67 |
-| 12 | Boston Latin | 1501.7 | 78 |
-| 13 | Newton South | 1501.7 | 80 |
+| 10 | Cambridge | 1501.7 | 58 |
+| 11 | Newton South | 1501.7 | 61 |
+| 12 | Boston Latin | 1501.7 | 65 |
+| 13 | Andover | 1501.7 | 67 |
 | 14 | Lowell | 1478.8 | 94 |
 | 15 | Framingham | 1447.8 | 109 |
 | 16 | Natick | 1447.1 | 111 |
@@ -212,14 +211,14 @@ Generated: 2026-12-28 17:09
 | 5 | Peabody | 1524.8 | 50 |
 | 6 | King Philip | 1521.2 | 52 |
 | 7 | Diman | 1517.8 | 53 |
-| 8 | Concord-Carlisle | 1501.7 | 62 |
-| 9 | Lynn English | 1501.7 | 65 |
-| 10 | Westford | 1501.7 | 72 |
-| 11 | Lincoln-Sudbury | 1501.7 | 74 |
-| 12 | Essex Tech | 1501.7 | 79 |
-| 13 | Revere | 1501.7 | 83 |
-| 14 | Hopkinton | 1501.7 | 87 |
-| 15 | Waltham | 1501.7 | 88 |
+| 8 | Lincoln-Sudbury | 1501.7 | 57 |
+| 9 | Essex Tech | 1501.7 | 59 |
+| 10 | Revere | 1501.7 | 71 |
+| 11 | Westford | 1501.7 | 72 |
+| 12 | Hopkinton | 1501.7 | 74 |
+| 13 | Lynn English | 1501.7 | 75 |
+| 14 | Waltham | 1501.7 | 77 |
+| 15 | Concord-Carlisle | 1501.7 | 82 |
 | 16 | Beverly | 1488.5 | 91 |
 | 17 | Winchester | 1462.5 | 103 |
 | 18 | Chelmsford | 1455.8 | 105 |
@@ -249,10 +248,10 @@ Generated: 2026-12-28 17:09
 | 11 | Reading | 1540.8 | 44 |
 | 12 | Southeastern | 1536.6 | 46 |
 | 13 | Marblehead | 1529.2 | 48 |
-| 14 | Bedford | 1501.7 | 60 |
-| 15 | Ashland | 1501.7 | 68 |
-| 16 | Chelsea | 1501.7 | 70 |
-| 17 | Lynn Classical | 1501.7 | 76 |
+| 14 | Chelsea | 1501.7 | 60 |
+| 15 | Lynn Classical | 1501.7 | 76 |
+| 16 | Ashland | 1501.7 | 80 |
+| 17 | Bedford | 1501.7 | 83 |
 | 18 | Walpole | 1476.2 | 97 |
 | 19 | Burlington | 1452.7 | 106 |
 | 20 | Norwood | 1442.9 | 113 |
@@ -285,9 +284,9 @@ Generated: 2026-12-28 17:09
 | 14 | Norton | 1544.2 | 41 |
 | 15 | Medfield | 1529.6 | 47 |
 | 16 | Madison Park | 1505.5 | 56 |
-| 17 | Wayland | 1501.7 | 59 |
-| 18 | Weston | 1501.7 | 81 |
-| 19 | Middleborough | 1501.7 | 82 |
+| 17 | Weston | 1501.7 | 62 |
+| 18 | Wayland | 1501.7 | 70 |
+| 19 | Middleborough | 1501.7 | 73 |
 | 20 | Nauset | 1485.2 | 92 |
 | 21 | Danvers | 1463.8 | 102 |
 | 22 | Watertown | 1447.8 | 110 |
@@ -316,19 +315,19 @@ Generated: 2026-12-28 17:09
 | 9 | Green Academy | 1525.3 | 49 |
 | 10 | Seekonk | 1522.8 | 51 |
 | 11 | TechBoston | 1512.2 | 55 |
-| 12 | Carver | 1501.7 | 57 |
-| 13 | Rockland | 1501.7 | 58 |
-| 14 | Nantucket | 1501.7 | 61 |
-| 15 | Bourne | 1501.7 | 63 |
-| 16 | Sandwich | 1501.7 | 64 |
-| 17 | Abington | 1501.7 | 69 |
-| 18 | Bellingham | 1501.7 | 71 |
-| 19 | Randolph | 1501.7 | 73 |
-| 20 | Hull | 1501.7 | 75 |
-| 21 | Mashpee | 1501.7 | 77 |
-| 22 | North Reading | 1501.7 | 84 |
-| 23 | Norwell | 1501.7 | 85 |
-| 24 | Medway | 1501.7 | 86 |
+| 12 | Norwell | 1501.7 | 63 |
+| 13 | Bellingham | 1501.7 | 64 |
+| 14 | Medway | 1501.7 | 66 |
+| 15 | Abington | 1501.7 | 68 |
+| 16 | Hull | 1501.7 | 69 |
+| 17 | Bourne | 1501.7 | 78 |
+| 18 | Mashpee | 1501.7 | 79 |
+| 19 | Randolph | 1501.7 | 81 |
+| 20 | Sandwich | 1501.7 | 84 |
+| 21 | Nantucket | 1501.7 | 85 |
+| 22 | Rockland | 1501.7 | 86 |
+| 23 | North Reading | 1501.7 | 87 |
+| 24 | Carver | 1501.7 | 89 |
 | 25 | Dighton-Rehoboth | 1496.6 | 90 |
 | 26 | Pentucket | 1481.4 | 93 |
 | 27 | Triton | 1477.9 | 95 |
@@ -354,7 +353,7 @@ Non-MIAA opponents and teams without a known division.
 
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
-| Monomoy | 1501.7 | 89 | unknown |
+| Monomoy | 1501.7 | 88 | unknown |
 | Quincy | 1465.2 | 101 | unknown |
 | English High | 1430.3 | 122 | unknown |
 | CASH | 1398.6 | 136 | unknown |

@@ -1085,26 +1085,27 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-27,165561,FINAL,Marblehead,4231,3.0,0.0,Oakmont,4299,6.0,1.0,Northeast,Central/West,10:30 A.M.,,0,,,,
 2026-12-27,165564,FINAL,Pope Francis,4796,2.0,1.0,Chariho (R.I.),4778,0.0,0.0,Central/West,Independent,1:00 P.M.,,0,,,,
 2026-12-28,165567,POSTPONED,Stoneham,4380,,,Nantucket,4265,,,Middlesex,Cape & Islands,12:00 P.M.,,0,,,,
-2026-12-28,165570,UPCOMING,Bishop Fenwick,4043,,,Gloucester,4150,,,Catholic Central,Northeast,12:50 P.M.,,0,,,,
-2026-12-28,165573,UPCOMING,Wellesley/L-S,4413,,,Acton-Boxboro,4003,,,Bay State,Merrimack Valley/Dual County,1:30 P.M.,,0,,,,
-2026-12-28,165576,UPCOMING,Methuen/Tewksbury,4246,,,Winchester,4434,,,Merrimack Valley/Dual County,Middlesex,2:00 P.M.,,0,,,,
-2026-12-28,165579,UPCOMING,Ursuline,4448,,,Braintree,4051,,,Independent,Bay State,2:00 P.M.,,0,,,"Murphy Memorial Rink, South Boston","Murphy Memorial Rink, South Boston"
-2026-12-28,165582,UPCOMING,Bishop Feehan,4042,,,Hingham,4171,,,Independent,Patriot,2:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
-2026-12-28,165585,UPCOMING,St. Mary’s,4374,,,HPNA,4283,,,Catholic Central,Merrimack Valley/Dual County,2:00 P.M.,,0,,,,
-2026-12-28,165588,UPCOMING,Grafton,4153,,,Waltham,4405,,,Independent,Merrimack Valley/Dual County,3:00 P.M.,,0,,,,
-2026-12-28,165591,UPCOMING,Andover,4009,,,Woburn,4438,,,Merrimack Valley/Dual County,Middlesex,3:45 P.M.,,0,,,,
-2026-12-28,165594,UPCOMING,Algonquin,4005,,,Shrewsbury,4348,,,Independent,Merrimack Valley/Dual County,4:00 P.M.,,0,,,,
-2026-12-28,165597,UPCOMING,Boston Latin,4049,,,Westford,4421,,,Merrimack Valley/Dual County,Merrimack Valley/Dual County,4:00 P.M.,,0,,,"Murphy Memorial Rink, South Boston","Murphy Memorial Rink, South Boston"
-2026-12-28,165600,UPCOMING,Malden Catholic,4228,,,Milton,4252,,,Independent,Bay State,4:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-28,165570,FINAL,Bishop Fenwick,4043,0.0,0.0,Gloucester,4150,3.0,1.0,Catholic Central,Northeast,12:50 P.M.,,0,,,,
+2026-12-28,165573,FINAL,Natick,4270,2.0,1.0,Acton-Boxboro,4003,1.0,0.0,Bay State,Merrimack Valley/Dual County,1:30 P.M.,,0,,,,"William Chase Arena, Natick"
+2026-12-28,165576,FINAL,Methuen/Tewksbury,4246,3.0,1.0,Winchester,4434,1.0,0.0,Merrimack Valley/Dual County,Middlesex,2:00 P.M.,,0,,,,
+2026-12-28,165579,FINAL,Ursuline,4448,5.0,0.0,Braintree,4051,6.0,1.0,Independent,Bay State,2:00 P.M.,,0,,,"Murphy Memorial Rink, South Boston","Murphy Memorial Rink, South Boston"
+2026-12-28,165582,FINAL,Bishop Feehan,4042,1.0,0.0,Hingham,4171,3.0,1.0,Independent,Patriot,2:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-28,165585,FINAL,St. Mary’s,4374,4.0,1.0,HPNA,4283,1.0,0.0,Catholic Central,Merrimack Valley/Dual County,2:00 P.M.,,0,,,,
+2026-12-28,165588,FINAL,Grafton,4153,0.0,0.0,Waltham,4405,2.0,1.0,Independent,Merrimack Valley/Dual County,3:00 P.M.,,0,,,,
+2026-12-28,165591,FINAL,Andover,4009,1.0,0.0,Woburn,4438,6.0,1.0,Merrimack Valley/Dual County,Middlesex,3:45 P.M.,,0,,,,
+2026-12-28,165594,FINAL,Algonquin,4005,3.0,1.0,Shrewsbury,4348,1.0,0.0,Independent,Merrimack Valley/Dual County,4:00 P.M.,,0,,,,
+2026-12-28,165597,FINAL,Boston Latin,4049,1.0,0.0,Westford,4421,5.0,1.0,Merrimack Valley/Dual County,Merrimack Valley/Dual County,4:00 P.M.,,0,,,"Murphy Memorial Rink, South Boston","Murphy Memorial Rink, South Boston"
+2026-12-28,165600,FINAL,Malden Catholic,4228,0.0,0.0,Milton,4252,2.0,1.0,Independent,Bay State,4:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
 2026-12-28,165603,UPCOMING,Marshfield,4234,,,Silver Lake,4349,,,Patriot,Independent,4:30 P.M.,,0,,,,
-2026-12-28,165606,UPCOMING,Quincy,4326,,,Barnstable,4024,,,Independent,Cape & Islands,5:30 P.M.,,0,,,,
-2026-12-28,165609,UPCOMING,ADK United,5149,,,Natick,4270,,,Independent,Bay State,5:30 P.M.,,0,,,,
-2026-12-28,165612,UPCOMING,Archbishop Williams,4012,,,Notre Dame (Hingham),4449,,,Catholic Central,Independent,6:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
-2026-12-28,165615,UPCOMING,Masconomet,4236,,,Framingham,4143,,,Northeast,Bay State,6:15 P.M.,,0,,,,
-2026-12-28,165618,UPCOMING,Reading,4328,,,Belmont,4034,,,Middlesex,Middlesex,7:30 P.M.,,0,,,,
-2026-12-28,165621,UPCOMING,Duxbury,4123,,,Sandwich,4340,,,Patriot,Cape & Islands,8:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
-2026-12-28,168461,UPCOMING,Marshfield,4234,,,Whitman-Hanson/SL,4427,,,Patriot,Patriot,4:30 P.M.,,0,,,,
-2026-12-28,187953,UPCOMING,Falmouth,4134,,,Westwood,4424,,,Cape & Islands,Tri-Valley,3:00 P.M.,,0,,,,
+2026-12-28,165606,FINAL,Quincy,4326,3.0,2.0,Barnstable,4024,3.0,2.0,Independent,Cape & Islands,5:30 P.M.,1.0,0,,,,
+2026-12-28,165609,FINAL,ADK United,5149,9.0,1.0,Wellesley/L-S,4413,3.0,0.0,Independent,Bay State,5:30 P.M.,,0,,,,
+2026-12-28,165612,FINAL,Archbishop Williams,4012,6.0,1.0,Notre Dame (Hingham),4449,1.0,0.0,Catholic Central,Independent,6:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-28,165615,FINAL,Masconomet,4236,0.0,0.0,Framingham,4143,4.0,1.0,Northeast,Bay State,6:15 P.M.,,0,,,,
+2026-12-28,165618,POSTPONED,Reading,4328,,,Belmont,4034,,,Middlesex,Middlesex,7:30 P.M.,,0,,,,
+2026-12-28,165621,FINAL,Duxbury,4123,1.0,1.0,Sandwich,4340,0.0,0.0,Patriot,Cape & Islands,8:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-28,168461,FINAL,Marshfield,4234,4.0,2.0,Whitman-Hanson/SL,4427,4.0,2.0,Patriot,Patriot,4:30 P.M.,,0,,,,
+2026-12-28,187953,FINAL,Falmouth,4134,1.0,2.0,Westwood,4424,1.0,2.0,Cape & Islands,Tri-Valley,3:00 P.M.,,0,,,,
+2026-12-28,191484,FINAL,Longmeadow,4214,4.0,1.0,Suffield (Conn.),5043,1.0,0.0,Central/West,Independent,,,0,,,,
 2026-12-29,165624,UPCOMING,Dennis-Yarmouth,4111,,,NSA,4343,,,Cape & Islands,Patriot,12:01 A.M.,,0,,,,
 2026-12-29,165627,UPCOMING,Stoughton,4381,,,Cambridge,4067,,,Hockomock,Merrimack Valley/Dual County,12:00 P.M.,,0,,,,
 2026-12-29,165630,UPCOMING,Auburn,4019,,,Oakmont,4299,,,Independent,Central/West,2:00 P.M.,,0,,,,
@@ -1112,6 +1113,10 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-29,165636,UPCOMING,Medford,4242,,,Peabody,4306,,,Northeast,Northeast,4:00 P.M.,,0,,,,
 2026-12-29,165639,UPCOMING,Nauset,4271,,,NSA,4343,,,Cape & Islands,Patriot,5:00 P.M.,,0,,,,
 2026-12-29,165642,UPCOMING,Marblehead,4231,,,Pope Francis,4796,,,Northeast,Central/West,7:30 P.M.,,0,,,,
+2026-12-29,187956,UPCOMING,Boston Latin,4049,,,Ursuline,4448,,,Merrimack Valley/Dual County,Independent,10:00 A.M.,,0,,,"Murphy Memorial Rink, South Boston","Murphy Memorial Rink, South Boston"
+2026-12-29,187958,UPCOMING,Westford,4421,,,Braintree,4051,,,Merrimack Valley/Dual County,Bay State,4:00 P.M.,,0,,,"Murphy Memorial Rink, South Boston","Murphy Memorial Rink, South Boston"
+2026-12-29,191551,UPCOMING,Natick,4270,,,ADK United,5149,,,Bay State,Independent,1:30 P.M.,,0,,,,"William Chase Arena, Natick"
+2026-12-29,191553,UPCOMING,Acton-Boxboro,4003,,,Wellesley/L-S,4413,,,Merrimack Valley/Dual County,Bay State,1:30 P.M.,,0,,,"William Chase Arena, Natick","William Chase Arena, Natick"
 2026-12-30,165645,UPCOMING,Burlington,4065,,,Tewksbury,4389,,,Middlesex,Independent,12:01 A.M.,,0,,,,
 2026-12-30,165648,UPCOMING,Stoneham,4380,,,Masconomet,4236,,,Middlesex,Northeast,12:00 P.M.,,0,,,,
 2026-12-30,165651,UPCOMING,Beverly/Danvers,4038,,,Woburn,4438,,,Northeast,Middlesex,2:00 P.M.,,0,,,,
@@ -1127,6 +1132,10 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-30,168462,UPCOMING,Quincy,4326,,,Whitman-Hanson/SL,4427,,,Independent,Patriot,4:00 P.M.,,0,,,,
 2026-12-30,187961,UPCOMING,Winchester,4434,,,HPNA,4283,,,Middlesex,Merrimack Valley/Dual County,10:00 A.M.,,0,,,,
 2026-12-30,187963,UPCOMING,Burlington,4065,,,Methuen/Tewksbury,4246,,,Middlesex,Merrimack Valley/Dual County,1:30 P.M.,,0,,,,
+2026-12-30,187969,UPCOMING,Sandwich,4340,,,Notre Dame (Hingham),4449,,,Cape & Islands,Independent,8:00 P.M.,,0,,,,
+2026-12-30,187972,UPCOMING,Hingham,4171,,,Milton,4252,,,Patriot,Bay State,2:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-30,187976,UPCOMING,Malden Catholic,4228,,,Bishop Feehan,4042,,,Independent,Independent,6:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-30,187979,UPCOMING,Duxbury,4123,,,Archbishop Williams,4012,,,Patriot,Catholic Central,4:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
 2026-12-31,165684,UPCOMING,Belmont,4034,,,Boston Latin,4049,,,Middlesex,Merrimack Valley/Dual County,11:00 A.M.,,0,,,,
 2026-12-31,165687,UPCOMING,Falmouth,4134,,,Pembroke,4308,,,Cape & Islands,Patriot,1:00 P.M.,,0,,,,
 2026-12-31,165690,UPCOMING,NSA,4343,,,Marshfield,4234,,,Patriot,Patriot,1:20 P.M.,,0,,,,
@@ -1205,3 +1214,5 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2027-01-06,186339,UPCOMING,Masconomet,4236,,,Medford,4242,,,Northeast,Northeast,8:00 P.M.,,0,,,,
 2027-01-06,186342,UPCOMING,Bishop Feehan,4042,,,Arlington Catholic,4014,,,Independent,Catholic Central,8:30 P.M.,,0,,,,
 2027-01-07,186345,UPCOMING,Winchester,4434,,,Melrose,4244,,,Middlesex,Middlesex,7:00 P.M.,,0,,,,
+2027-01-08,186348,UPCOMING,Franklin,4144,,,Ashland,4015,,,Hockomock,Independent,4:00 P.M.,,0,,,,
+2027-01-08,186351,UPCOMING,Billerica/Chelmsford,4040,,,Winchester,4434,,,Merrimack Valley/Dual County,Middlesex,7:00 P.M.,,0,,,,
