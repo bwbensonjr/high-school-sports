@@ -1,6 +1,6 @@
 team,elo,team_id,overall_rank,division,division_status,division_rank
-Quincy/North Quincy,1743.7084757865985,4326,1,,unknown,
-Chelmsford,1726.9343854478313,4085,2,N 1,assigned,1
+Chelmsford,1746.7854774791256,4085,1,N 1,assigned,1
+Quincy/North Quincy,1743.7084757865985,4326,2,,unknown,
 Westford,1699.3828048945693,4421,3,N 1,assigned,2
 Sharon,1688.0127811904401,4345,4,S 1,assigned,1
 Martha’s Vineyard,1681.8098877553368,4235,5,S 2,assigned,1
@@ -42,38 +42,38 @@ North Quincy/Quincy,1532.9651656744898,4287,40,S 1,assigned,11
 Bridgewater-Raynham,1531.3734123007014,4053,41,S 1,assigned,12
 Grafton,1530.1824888988601,4153,42,CW 1,assigned,6
 Milford,1528.2835290432608,4249,43,S 1,assigned,13
-Natick,1528.0645487153758,4270,44,S 1,assigned,14
-Ashland,1523.766482917537,4015,45,S 2,assigned,10
-Andover,1522.1307036340072,4009,46,N 1,assigned,7
-Bishop Feehan,1521.1898393124454,4042,47,S 1,assigned,15
+Ashland,1523.766482917537,4015,44,S 2,assigned,10
+Andover,1522.1307036340072,4009,45,N 1,assigned,7
+Bishop Feehan,1521.1898393124454,4042,46,S 1,assigned,14
+Apponequet/Old Colony,1519.7205984513978,4011,47,S 2,assigned,11
 Westborough,1515.6074767874104,4418,48,CW 1,assigned,7
 Haverhill,1513.8806943270163,4167,49,N 1,assigned,8
 Renaissance,1513.596902642175,4664,50,CW 1,assigned,8
-Mansfield,1509.3849445894102,4230,51,S 1,assigned,16
-Brookline,1507.3642091247598,4059,52,S 1,assigned,17
-Turners Falls,1500.591314130484,4396,53,CW 2,assigned,5
-Whitman-Hanson,1500.0,4427,54,,unknown,
-Reading,1500.0,4328,55,N 2,assigned,5
-Northampton/Smith Voc.,1500.0,4291,56,CW 1,assigned,9
-Bromfield,1500.0,4505,57,CW 2,assigned,6
-North Reading/Wilmington,1500.0,4432,58,,unknown,
-Deerfield,1500.0,4110,59,,non-member,
-Minnechaug,1500.0,4254,60,CW 1,assigned,10
-Lynnfield,1500.0,4223,61,N 2,assigned,6
-Cambridge,1500.0,4067,62,N 1,assigned,9
-King Philip,1500.0,4197,63,S 1,assigned,18
-Palmer,1500.0,4304,64,CW 2,assigned,7
-East Longmeadow,1500.0,4127,65,CW 2,assigned,8
-Longmeadow,1500.0,4214,66,CW 1,assigned,11
-Newton North,1500.0,4279,67,S 1,assigned,19
-Worcester,1500.0,4116,68,CW 1,assigned,12
-Dover-Sherborn,1500.0,4118,69,S 2,assigned,11
-Weston (Conn),1500.0,4944,70,,unknown,
-Burlington,1500.0,4065,71,N 2,assigned,7
-Dedham,1497.1876890951646,4108,72,S 2,assigned,12
-Lincoln-Sudbury,1494.9807670289351,4211,73,N 1,assigned,10
-North Attleborough,1493.9888244088174,4284,74,S 1,assigned,20
-Apponequet/Old Colony,1489.1572136054779,4011,75,S 2,assigned,13
+Mansfield,1509.3849445894102,4230,51,S 1,assigned,15
+Natick,1508.2134566840816,4270,52,S 1,assigned,16
+Brookline,1507.3642091247598,4059,53,S 1,assigned,17
+Turners Falls,1500.591314130484,4396,54,CW 2,assigned,5
+Worcester,1500.0,4116,55,CW 1,assigned,9
+Cambridge,1500.0,4067,56,N 1,assigned,9
+Longmeadow,1500.0,4214,57,CW 1,assigned,10
+Newton North,1500.0,4279,58,S 1,assigned,18
+Weston (Conn),1500.0,4944,59,,unknown,
+Dover-Sherborn,1500.0,4118,60,S 2,assigned,12
+Northampton/Smith Voc.,1500.0,4291,61,CW 1,assigned,11
+Palmer,1500.0,4304,62,CW 2,assigned,6
+Burlington,1500.0,4065,63,N 2,assigned,5
+Minnechaug,1500.0,4254,64,CW 1,assigned,12
+King Philip,1500.0,4197,65,S 1,assigned,19
+Deerfield,1500.0,4110,66,,non-member,
+Whitman-Hanson,1500.0,4427,67,,unknown,
+Reading,1500.0,4328,68,N 2,assigned,6
+North Reading/Wilmington,1500.0,4432,69,,unknown,
+East Longmeadow,1500.0,4127,70,CW 2,assigned,7
+Bromfield,1500.0,4505,71,CW 2,assigned,8
+Lynnfield,1500.0,4223,72,N 2,assigned,7
+Dedham,1497.1876890951646,4108,73,S 2,assigned,13
+Lincoln-Sudbury,1494.9807670289351,4211,74,N 1,assigned,10
+North Attleborough,1493.9888244088174,4284,75,S 1,assigned,20
 Springfield Central,1488.8334670002837,4360,76,,unknown,
 Acton-Boxborough,1488.3857310741037,4003,77,N 1,assigned,11
 Bishop Stang,1484.2023277598119,4045,78,S 2,assigned,14
@@ -119,5 +119,5 @@ St. John’s (Shrewsbury),1343.494692239272,4368,117,CW 1,assigned,16
 Stoughton,1316.2234652889676,4381,118,S 2,assigned,25
 Wachusett,1311.7024469956095,4400,119,CW 1,assigned,17
 Nashoba,1265.523293635436,4267,120,CW 1,assigned,18
-Durfee,1259.0525741379993,4122,121,S 1,assigned,31
-Central Catholic,1246.6124310515584,4081,122,N 1,assigned,18
+Central Catholic,1246.6124310515584,4081,121,N 1,assigned,18
+Durfee,1228.4891892920793,4122,122,S 1,assigned,31

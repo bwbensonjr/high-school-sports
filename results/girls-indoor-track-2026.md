@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-29 15:21
+Generated: 2026-12-30 14:39
 
 ## Upcoming Games
 
@@ -11,20 +11,9 @@ Generated: 2026-12-29 15:21
 
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
+| 2026-12-29 | Dedham | 71 | Bellingham | 22 | +2.6 | +49.0 |
 | 2026-12-23 | St. Mary’s | 75 | Arlington Catholic | 24 | +15.7 | +51.0 |
 | 2026-12-23 | St. Mary’s | 98 | Cristo Rey | 0 | +27.8 | +98.0 |
-| 2026-12-22 | Bishop Fenwick | 37 | Ursuline | 43 | +5.1 | -6.0 |
-| 2026-12-22 | Bishop Fenwick | 63 | Arlington Catholic | 0 | -2.4 | +63.0 |
-| 2026-12-22 | Lowell | 77 | North Andover | 23 | +12.8 | +54.0 |
-| 2026-12-22 | Billerica | 78 | North Andover | 21 | +12.0 | +57.0 |
-| 2026-12-22 | Cristo Rey | 5 | St. Mary’s | 98 | -20.9 | -93.0 |
-| 2026-12-22 | Arlington Catholic | 24 | St. Mary’s | 75 | -11.4 | -51.0 |
-| 2026-12-22 | Malden Catholic | 24 | Cardinal Spellman | 55 | -3.8 | -31.0 |
-| 2026-12-22 | Archbishop Williams | 26 | Cardinal Spellman | 73 | -5.5 | -47.0 |
-| 2026-12-22 | Bishop Fenwick | 37 | Fontbonne | 43 | +7.8 | -6.0 |
-| 2026-12-22 | Archbishop Williams | 41 | Malden Catholic | 58 | +2.0 | -17.0 |
-| 2026-12-22 | Cristo Rey | 9 | Arlington Catholic | 58 | -7.2 | -49.0 |
-| 2026-12-22 | Central Catholic | 58 | Chelmsford | 42 | +7.2 | +16.0 |
 
 ## Current Elo Ratings
 
@@ -61,32 +50,32 @@ Generated: 2026-12-29 15:21
 | 29 | Dover-Sherborn | 1566.5 |
 | 30 | Green Academy | 1564.5 |
 | 31 | Sharon | 1564.3 |
-| 32 | Newburyport | 1561.6 |
-| 33 | Malden Catholic | 1559.0 |
-| 34 | Gloucester | 1556.8 |
-| 35 | Wakefield | 1554.3 |
-| 36 | Wilmington | 1552.1 |
+| 32 | Dedham | 1563.4 |
+| 33 | Newburyport | 1561.6 |
+| 34 | Malden Catholic | 1559.0 |
+| 35 | Gloucester | 1556.8 |
+| 36 | Wakefield | 1554.3 |
 | 37 | Arlington | 1552.1 |
-| 38 | Norton | 1551.4 |
-| 39 | Lexington | 1549.7 |
-| 40 | North Quincy | 1547.4 |
-| 41 | Masconomet | 1545.1 |
-| 42 | Winchester | 1544.5 |
-| 43 | Triton | 1542.0 |
-| 44 | Andover | 1538.7 |
-| 45 | Marshfield | 1538.1 |
-| 46 | Billerica | 1535.1 |
-| 47 | Southeastern | 1533.2 |
-| 48 | Diman | 1530.0 |
-| 49 | Franklin | 1522.7 |
-| 50 | Melrose | 1520.5 |
-| 51 | Dedham | 1515.4 |
+| 38 | Wilmington | 1552.1 |
+| 39 | Norton | 1551.4 |
+| 40 | Lexington | 1549.7 |
+| 41 | North Quincy | 1547.4 |
+| 42 | Masconomet | 1545.1 |
+| 43 | Winchester | 1544.5 |
+| 44 | Triton | 1542.0 |
+| 45 | Andover | 1538.7 |
+| 46 | Marshfield | 1538.1 |
+| 47 | Billerica | 1535.1 |
+| 48 | Southeastern | 1533.2 |
+| 49 | Diman | 1530.0 |
+| 50 | Franklin | 1522.7 |
+| 51 | Melrose | 1520.5 |
 | 52 | Brookline | 1507.0 |
 | 53 | Holliston | 1505.9 |
 | 54 | Canton | 1503.5 |
-| 55 | Essex Tech | 1501.7 |
-| 56 | North Reading | 1501.7 |
-| 57 | Winthrop | 1501.7 |
+| 55 | Winthrop | 1501.7 |
+| 56 | Essex Tech | 1501.7 |
+| 57 | North Reading | 1501.7 |
 | 58 | Hingham | 1501.5 |
 | 59 | Medfield | 1497.8 |
 | 60 | Nauset | 1495.0 |
@@ -111,49 +100,50 @@ Generated: 2026-12-29 15:21
 | 79 | Quincy | 1455.9 |
 | 80 | Martha’s Vineyard | 1455.6 |
 | 81 | Dighton-Rehoboth | 1454.9 |
-| 82 | Woburn | 1453.6 |
-| 83 | Stoughton | 1453.1 |
-| 84 | Belmont | 1451.2 |
-| 85 | Stoneham | 1451.2 |
-| 86 | Bishop Fenwick | 1450.8 |
-| 87 | Watertown | 1449.0 |
-| 88 | Salem | 1446.5 |
-| 89 | English High | 1445.9 |
-| 90 | Silver Lake | 1443.1 |
-| 91 | Malden | 1441.6 |
-| 92 | Madison Park | 1439.8 |
-| 93 | West Bridgewater | 1438.8 |
-| 94 | O’Bryant | 1438.7 |
-| 95 | Norwood | 1437.9 |
-| 96 | Milford | 1436.6 |
-| 97 | Beverly | 1434.2 |
-| 98 | Everett | 1429.3 |
-| 99 | Bishop Stang | 1428.2 |
-| 100 | St. John Paul II | 1424.7 |
-| 101 | Ursuline | 1423.3 |
-| 102 | Hamilton-Wenham | 1422.3 |
-| 103 | North Attleborough | 1418.2 |
-| 104 | Mansfield | 1417.9 |
-| 105 | East Boston | 1414.2 |
-| 106 | Tri-County | 1413.6 |
-| 107 | Charlestown | 1411.7 |
-| 108 | Attleboro | 1401.5 |
-| 109 | Pentucket | 1401.3 |
-| 110 | Wareham | 1396.6 |
-| 111 | CASH | 1396.4 |
-| 112 | Fontbonne | 1393.0 |
-| 113 | TechBoston | 1388.2 |
-| 114 | Whitman-Hanson | 1384.2 |
-| 115 | Danvers | 1375.2 |
-| 116 | Lynnfield | 1374.6 |
-| 117 | Natick | 1369.5 |
-| 118 | Millis | 1367.4 |
-| 119 | Apponequet | 1326.2 |
-| 120 | Walpole | 1320.8 |
-| 121 | Framingham | 1313.9 |
-| 122 | Weymouth | 1285.7 |
-| 123 | North Andover | 1248.0 |
-| 124 | Cristo Rey | 1176.0 |
+| 82 | Bellingham | 1453.6 |
+| 83 | Woburn | 1453.6 |
+| 84 | Stoughton | 1453.1 |
+| 85 | Belmont | 1451.2 |
+| 86 | Stoneham | 1451.2 |
+| 87 | Bishop Fenwick | 1450.8 |
+| 88 | Watertown | 1449.0 |
+| 89 | Salem | 1446.5 |
+| 90 | English High | 1445.9 |
+| 91 | Silver Lake | 1443.1 |
+| 92 | Malden | 1441.6 |
+| 93 | Madison Park | 1439.8 |
+| 94 | West Bridgewater | 1438.8 |
+| 95 | O’Bryant | 1438.7 |
+| 96 | Norwood | 1437.9 |
+| 97 | Milford | 1436.6 |
+| 98 | Beverly | 1434.2 |
+| 99 | Everett | 1429.3 |
+| 100 | Bishop Stang | 1428.2 |
+| 101 | St. John Paul II | 1424.7 |
+| 102 | Ursuline | 1423.3 |
+| 103 | Hamilton-Wenham | 1422.3 |
+| 104 | North Attleborough | 1418.2 |
+| 105 | Mansfield | 1417.9 |
+| 106 | East Boston | 1414.2 |
+| 107 | Tri-County | 1413.6 |
+| 108 | Charlestown | 1411.7 |
+| 109 | Attleboro | 1401.5 |
+| 110 | Pentucket | 1401.3 |
+| 111 | Wareham | 1396.6 |
+| 112 | CASH | 1396.4 |
+| 113 | Fontbonne | 1393.0 |
+| 114 | TechBoston | 1388.2 |
+| 115 | Whitman-Hanson | 1384.2 |
+| 116 | Danvers | 1375.2 |
+| 117 | Lynnfield | 1374.6 |
+| 118 | Natick | 1369.5 |
+| 119 | Millis | 1367.4 |
+| 120 | Apponequet | 1326.2 |
+| 121 | Walpole | 1320.8 |
+| 122 | Framingham | 1313.9 |
+| 123 | Weymouth | 1285.7 |
+| 124 | North Andover | 1248.0 |
+| 125 | Cristo Rey | 1176.0 |
 
 ## Elo Ratings by Division
 
@@ -167,16 +157,16 @@ Generated: 2026-12-29 15:21
 | 3 | Central Catholic | 1646.7 | 10 |
 | 4 | Lowell | 1569.7 | 27 |
 | 5 | Arlington | 1552.1 | 37 |
-| 6 | Lexington | 1549.7 | 39 |
-| 7 | Andover | 1538.7 | 44 |
-| 8 | Franklin | 1522.7 | 49 |
+| 6 | Lexington | 1549.7 | 40 |
+| 7 | Andover | 1538.7 | 45 |
+| 8 | Franklin | 1522.7 | 50 |
 | 9 | Brookline | 1507.0 | 52 |
 | 10 | Taunton | 1476.7 | 66 |
 | 11 | Needham | 1462.7 | 74 |
-| 12 | Attleboro | 1401.5 | 108 |
-| 13 | Natick | 1369.5 | 117 |
-| 14 | Framingham | 1313.9 | 121 |
-| 15 | Weymouth | 1285.7 | 122 |
+| 12 | Attleboro | 1401.5 | 109 |
+| 13 | Natick | 1369.5 | 118 |
+| 14 | Framingham | 1313.9 | 122 |
+| 15 | Weymouth | 1285.7 | 123 |
 
 ### Division 2
 
@@ -189,21 +179,21 @@ Generated: 2026-12-29 15:21
 | 5 | Hopkinton | 1591.2 | 21 |
 | 6 | Plymouth North | 1576.2 | 24 |
 | 7 | Sharon | 1564.3 | 31 |
-| 8 | Malden Catholic | 1559.0 | 33 |
-| 9 | North Quincy | 1547.4 | 40 |
-| 10 | Winchester | 1544.5 | 42 |
-| 11 | Marshfield | 1538.1 | 45 |
-| 12 | Billerica | 1535.1 | 46 |
-| 13 | Diman | 1530.0 | 48 |
-| 14 | Essex Tech | 1501.7 | 55 |
+| 8 | Malden Catholic | 1559.0 | 34 |
+| 9 | North Quincy | 1547.4 | 41 |
+| 10 | Winchester | 1544.5 | 43 |
+| 11 | Marshfield | 1538.1 | 46 |
+| 12 | Billerica | 1535.1 | 47 |
+| 13 | Diman | 1530.0 | 49 |
+| 14 | Essex Tech | 1501.7 | 56 |
 | 15 | North Quincy/Quincy | 1474.1 | 69 |
 | 16 | Chelmsford | 1471.7 | 71 |
-| 17 | Woburn | 1453.6 | 82 |
-| 18 | Belmont | 1451.2 | 84 |
-| 19 | Malden | 1441.6 | 91 |
-| 20 | Beverly | 1434.2 | 97 |
-| 21 | Everett | 1429.3 | 98 |
-| 22 | North Andover | 1248.0 | 123 |
+| 17 | Woburn | 1453.6 | 83 |
+| 18 | Belmont | 1451.2 | 85 |
+| 19 | Malden | 1441.6 | 92 |
+| 20 | Beverly | 1434.2 | 98 |
+| 21 | Everett | 1429.3 | 99 |
+| 22 | North Andover | 1248.0 | 124 |
 
 ### Division 3
 
@@ -215,9 +205,9 @@ Generated: 2026-12-29 15:21
 | 4 | Somerset Berkley | 1617.2 | 18 |
 | 5 | Milton | 1590.3 | 22 |
 | 6 | Duxbury | 1566.9 | 28 |
-| 7 | Masconomet | 1545.1 | 41 |
-| 8 | Southeastern | 1533.2 | 47 |
-| 9 | Melrose | 1520.5 | 50 |
+| 7 | Masconomet | 1545.1 | 42 |
+| 8 | Southeastern | 1533.2 | 48 |
+| 9 | Melrose | 1520.5 | 51 |
 | 10 | Canton | 1503.5 | 54 |
 | 11 | Hingham | 1501.5 | 58 |
 | 12 | Greater New Bedford | 1490.9 | 61 |
@@ -225,14 +215,14 @@ Generated: 2026-12-29 15:21
 | 14 | Westwood | 1481.3 | 64 |
 | 15 | Marblehead | 1474.5 | 68 |
 | 16 | Reading | 1458.8 | 78 |
-| 17 | Stoughton | 1453.1 | 83 |
-| 18 | Silver Lake | 1443.1 | 90 |
-| 19 | Norwood | 1437.9 | 95 |
-| 20 | Milford | 1436.6 | 96 |
-| 21 | North Attleborough | 1418.2 | 103 |
-| 22 | Mansfield | 1417.9 | 104 |
-| 23 | Whitman-Hanson | 1384.2 | 114 |
-| 24 | Walpole | 1320.8 | 120 |
+| 17 | Stoughton | 1453.1 | 84 |
+| 18 | Silver Lake | 1443.1 | 91 |
+| 19 | Norwood | 1437.9 | 96 |
+| 20 | Milford | 1436.6 | 97 |
+| 21 | North Attleborough | 1418.2 | 104 |
+| 22 | Mansfield | 1417.9 | 105 |
+| 23 | Whitman-Hanson | 1384.2 | 115 |
+| 24 | Walpole | 1320.8 | 121 |
 
 ### Division 4
 
@@ -243,11 +233,11 @@ Generated: 2026-12-29 15:21
 | 3 | Foxborough | 1594.7 | 20 |
 | 4 | Pembroke | 1574.0 | 25 |
 | 5 | Dover-Sherborn | 1566.5 | 29 |
-| 6 | Newburyport | 1561.6 | 32 |
-| 7 | Gloucester | 1556.8 | 34 |
-| 8 | Wakefield | 1554.3 | 35 |
-| 9 | Norton | 1551.4 | 38 |
-| 10 | Dedham | 1515.4 | 51 |
+| 6 | Dedham | 1563.4 | 32 |
+| 7 | Newburyport | 1561.6 | 33 |
+| 8 | Gloucester | 1556.8 | 35 |
+| 9 | Wakefield | 1554.3 | 36 |
+| 10 | Norton | 1551.4 | 39 |
 | 11 | Holliston | 1505.9 | 53 |
 | 12 | Medfield | 1497.8 | 59 |
 | 13 | Nauset | 1495.0 | 60 |
@@ -256,18 +246,18 @@ Generated: 2026-12-29 15:21
 | 16 | Hanover | 1475.2 | 67 |
 | 17 | Arlington Catholic | 1459.3 | 76 |
 | 18 | Archbishop Williams | 1459.0 | 77 |
-| 19 | Bishop Fenwick | 1450.8 | 86 |
-| 20 | Watertown | 1449.0 | 87 |
-| 21 | Salem | 1446.5 | 88 |
-| 22 | Madison Park | 1439.8 | 92 |
-| 23 | O’Bryant | 1438.7 | 94 |
-| 24 | Bishop Stang | 1428.2 | 99 |
-| 25 | St. John Paul II | 1424.7 | 100 |
-| 26 | Ursuline | 1423.3 | 101 |
-| 27 | Fontbonne | 1393.0 | 112 |
-| 28 | Danvers | 1375.2 | 115 |
-| 29 | Apponequet | 1326.2 | 119 |
-| 30 | Cristo Rey | 1176.0 | 124 |
+| 19 | Bishop Fenwick | 1450.8 | 87 |
+| 20 | Watertown | 1449.0 | 88 |
+| 21 | Salem | 1446.5 | 89 |
+| 22 | Madison Park | 1439.8 | 93 |
+| 23 | O’Bryant | 1438.7 | 95 |
+| 24 | Bishop Stang | 1428.2 | 100 |
+| 25 | St. John Paul II | 1424.7 | 101 |
+| 26 | Ursuline | 1423.3 | 102 |
+| 27 | Fontbonne | 1393.0 | 113 |
+| 28 | Danvers | 1375.2 | 116 |
+| 29 | Apponequet | 1326.2 | 120 |
+| 30 | Cristo Rey | 1176.0 | 125 |
 
 ### Division 5
 
@@ -282,27 +272,28 @@ Generated: 2026-12-29 15:21
 | 7 | Brighton | 1588.7 | 23 |
 | 8 | Manchester Essex | 1571.7 | 26 |
 | 9 | Green Academy | 1564.5 | 30 |
-| 10 | Wilmington | 1552.1 | 36 |
-| 11 | Triton | 1542.0 | 43 |
-| 12 | North Reading | 1501.7 | 56 |
-| 13 | Winthrop | 1501.7 | 57 |
+| 10 | Wilmington | 1552.1 | 38 |
+| 11 | Triton | 1542.0 | 44 |
+| 12 | Winthrop | 1501.7 | 55 |
+| 13 | North Reading | 1501.7 | 57 |
 | 14 | New Mission | 1473.4 | 70 |
 | 15 | Joseph Case | 1469.1 | 72 |
 | 16 | Fairhaven | 1466.0 | 73 |
 | 17 | Amesbury | 1462.5 | 75 |
 | 18 | Martha’s Vineyard | 1455.6 | 80 |
 | 19 | Dighton-Rehoboth | 1454.9 | 81 |
-| 20 | Stoneham | 1451.2 | 85 |
-| 21 | West Bridgewater | 1438.8 | 93 |
-| 22 | Hamilton-Wenham | 1422.3 | 102 |
-| 23 | East Boston | 1414.2 | 105 |
-| 24 | Tri-County | 1413.6 | 106 |
-| 25 | Charlestown | 1411.7 | 107 |
-| 26 | Pentucket | 1401.3 | 109 |
-| 27 | Wareham | 1396.6 | 110 |
-| 28 | TechBoston | 1388.2 | 113 |
-| 29 | Lynnfield | 1374.6 | 116 |
-| 30 | Millis | 1367.4 | 118 |
+| 20 | Bellingham | 1453.6 | 82 |
+| 21 | Stoneham | 1451.2 | 86 |
+| 22 | West Bridgewater | 1438.8 | 94 |
+| 23 | Hamilton-Wenham | 1422.3 | 103 |
+| 24 | East Boston | 1414.2 | 106 |
+| 25 | Tri-County | 1413.6 | 107 |
+| 26 | Charlestown | 1411.7 | 108 |
+| 27 | Pentucket | 1401.3 | 110 |
+| 28 | Wareham | 1396.6 | 111 |
+| 29 | TechBoston | 1388.2 | 114 |
+| 30 | Lynnfield | 1374.6 | 117 |
+| 31 | Millis | 1367.4 | 119 |
 
 ### Other teams
 
@@ -311,5 +302,5 @@ Non-MIAA opponents and teams without a known division.
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
 | Quincy | 1455.9 | 79 | unknown |
-| English High | 1445.9 | 89 | unknown |
-| CASH | 1396.4 | 111 | unknown |
+| English High | 1445.9 | 90 | unknown |
+| CASH | 1396.4 | 112 | unknown |
