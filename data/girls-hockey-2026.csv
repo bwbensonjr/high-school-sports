@@ -1118,24 +1118,26 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-29,191551,FINAL,Natick,4270,0.0,0.0,ADK United,5149,1.0,1.0,Bay State,Independent,1:30 P.M.,,0,,,,"William Chase Arena, Natick"
 2026-12-29,191553,FINAL,Acton-Boxboro,4003,11.0,1.0,Wellesley/L-S,4413,4.0,0.0,Merrimack Valley/Dual County,Bay State,5:30 P.M.,,0,,,"William Chase Arena, Natick","William Chase Arena, Natick"
 2026-12-30,165645,UPCOMING,Burlington,4065,,,Tewksbury,4389,,,Middlesex,Independent,12:01 A.M.,,0,,,,
-2026-12-30,165648,UPCOMING,Stoneham,4380,,,Masconomet,4236,,,Middlesex,Northeast,12:00 P.M.,,0,,,,
-2026-12-30,165651,UPCOMING,Beverly/Danvers,4038,,,Woburn,4438,,,Northeast,Middlesex,2:00 P.M.,,0,,,,
-2026-12-30,165654,UPCOMING,Framingham,4143,,,Shrewsbury,4348,,,Bay State,Merrimack Valley/Dual County,3:50 P.M.,,0,,,,
-2026-12-30,165660,UPCOMING,Algonquin,4005,,,Bishop Stang,4045,,,Independent,Catholic Central,4:00 P.M.,,0,,,,
-2026-12-30,165663,UPCOMING,Gloucester,4150,,,St. Mary’s,4374,,,Northeast,Catholic Central,4:00 P.M.,,0,,,,
-2026-12-30,165666,UPCOMING,Latin Academy/Fontbonne,4202,,,Ashland,4015,,,Independent,Independent,4:00 P.M.,,0,,,,
-2026-12-30,165669,UPCOMING,Waltham,4405,,,Newton North,4279,,,Merrimack Valley/Dual County,Bay State,5:00 P.M.,,0,,,,
-2026-12-30,165672,UPCOMING,Barnstable,4024,,,East/West Bridgewater,4126,,,Cape & Islands,Independent,6:00 P.M.,,0,,,,
-2026-12-30,165675,UPCOMING,Winthrop,4437,,,Newburyport,4276,,,Northeast,Northeast,6:10 P.M.,,0,,,,
-2026-12-30,165678,UPCOMING,Bishop Fenwick,4043,,,Arlington Catholic,4014,,,Catholic Central,Catholic Central,6:30 P.M.,,0,,,,
-2026-12-30,165681,UPCOMING,King Philip,4197,,,Brookline,4059,,,Hockomock,Bay State,7:40 P.M.,,0,,,,
-2026-12-30,168462,UPCOMING,Quincy,4326,,,Whitman-Hanson/SL,4427,,,Independent,Patriot,4:00 P.M.,,0,,,,
-2026-12-30,187961,UPCOMING,Winchester,4434,,,HPNA,4283,,,Middlesex,Merrimack Valley/Dual County,10:00 A.M.,,0,,,,
-2026-12-30,187963,UPCOMING,Burlington,4065,,,Methuen/Tewksbury,4246,,,Middlesex,Merrimack Valley/Dual County,1:30 P.M.,,0,,,,
-2026-12-30,187969,UPCOMING,Sandwich,4340,,,Notre Dame (Hingham),4449,,,Cape & Islands,Independent,8:00 P.M.,,0,,,,
-2026-12-30,187972,UPCOMING,Hingham,4171,,,Milton,4252,,,Patriot,Bay State,2:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
-2026-12-30,187976,UPCOMING,Malden Catholic,4228,,,Bishop Feehan,4042,,,Independent,Independent,6:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
-2026-12-30,187979,UPCOMING,Duxbury,4123,,,Archbishop Williams,4012,,,Patriot,Catholic Central,4:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-30,165648,FINAL,Stoneham,4380,1.0,0.0,Masconomet,4236,2.0,1.0,Middlesex,Northeast,12:00 P.M.,,0,,,,
+2026-12-30,165651,FINAL,Beverly/Danvers,4038,2.0,0.0,Woburn,4438,6.0,1.0,Northeast,Middlesex,2:00 P.M.,,0,,,,
+2026-12-30,165654,FINAL,Framingham,4143,3.0,1.0,Shrewsbury,4348,2.0,0.0,Bay State,Merrimack Valley/Dual County,3:50 P.M.,,0,,,,
+2026-12-30,165660,FINAL,Algonquin,4005,0.0,0.0,Bishop Stang,4045,1.0,1.0,Independent,Catholic Central,4:00 P.M.,,0,,,,
+2026-12-30,165663,FINAL,Gloucester,4150,0.0,0.0,St. Mary’s,4374,6.0,1.0,Northeast,Catholic Central,4:00 P.M.,,0,,,,
+2026-12-30,165666,FINAL,Latin Academy/Fontbonne,4202,0.0,0.0,Ashland,4015,3.0,1.0,Independent,Independent,4:00 P.M.,,0,,,,
+2026-12-30,165669,FINAL,Waltham,4405,4.0,1.0,Newton North,4279,1.0,0.0,Merrimack Valley/Dual County,Bay State,5:00 P.M.,,0,,,,
+2026-12-30,165672,FINAL,Barnstable,4024,7.0,1.0,East/West Bridgewater,4126,1.0,0.0,Cape & Islands,Independent,6:00 P.M.,,0,,,,
+2026-12-30,165675,FINAL,Winthrop,4437,10.0,1.0,Newburyport,4276,4.0,0.0,Northeast,Northeast,6:10 P.M.,,0,,,,
+2026-12-30,165678,FINAL,Bishop Fenwick,4043,4.0,1.0,Arlington Catholic,4014,1.0,0.0,Catholic Central,Catholic Central,6:30 P.M.,,0,,,,
+2026-12-30,165681,FINAL,King Philip,4197,1.0,0.0,Brookline,4059,4.0,1.0,Hockomock,Bay State,7:40 P.M.,,0,,,,
+2026-12-30,168462,FINAL,Quincy,4326,1.0,0.0,Whitman-Hanson/SL,4427,5.0,1.0,Independent,Patriot,4:00 P.M.,,0,,,,
+2026-12-30,187961,FINAL,Winchester,4434,2.0,0.0,HPNA,4283,4.0,1.0,Middlesex,Merrimack Valley/Dual County,10:00 A.M.,,0,,,,
+2026-12-30,187963,FINAL,Burlington,4065,1.0,0.0,Methuen/Tewksbury,4246,7.0,1.0,Middlesex,Merrimack Valley/Dual County,1:30 P.M.,,0,,,,
+2026-12-30,187969,FINAL,Sandwich,4340,1.0,0.0,Notre Dame (Hingham),4449,6.0,1.0,Cape & Islands,Independent,8:00 P.M.,,0,,,,
+2026-12-30,187972,FINAL,Hingham,4171,2.0,1.0,Milton,4252,0.0,0.0,Patriot,Bay State,2:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-30,187976,FINAL,Malden Catholic,4228,2.0,2.0,Bishop Feehan,4042,2.0,2.0,Independent,Independent,6:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-30,187979,FINAL,Duxbury,4123,0.0,0.0,Archbishop Williams,4012,2.0,1.0,Patriot,Catholic Central,4:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2026-12-30,187982,FINAL,Medfield,4241,3.0,1.0,Hanover,4164,0.0,0.0,Tri-Valley,Patriot,12:00 P.M.,,0,,,"Cadillac Ice Arena, Walpole","Cadillac Ice Arena, Walpole"
+2026-12-30,187985,FINAL,Walpole,4404,2.0,1.0,Wakefield/Wilmington,4402,1.0,0.0,Bay State,Middlesex,2:10 P.M.,,0,,,,"Cadillac Ice Arena, Walpole"
 2026-12-31,165684,UPCOMING,Belmont,4034,,,Boston Latin,4049,,,Middlesex,Merrimack Valley/Dual County,11:00 A.M.,,0,,,,
 2026-12-31,165687,UPCOMING,Falmouth,4134,,,Pembroke,4308,,,Cape & Islands,Patriot,1:00 P.M.,,0,,,,
 2026-12-31,165690,UPCOMING,NSA,4343,,,Marshfield,4234,,,Patriot,Patriot,1:20 P.M.,,0,,,,
@@ -1143,6 +1145,10 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2026-12-31,165696,UPCOMING,Andover,4009,,,Peabody,4306,,,Merrimack Valley/Dual County,Northeast,2:10 P.M.,,0,,,,
 2026-12-31,165699,UPCOMING,Reading,4328,,,Billerica/Chelmsford,4040,,,Middlesex,Merrimack Valley/Dual County,3:00 P.M.,,0,,,,
 2027-01-01,186132,UPCOMING,Walpole,4404,,,Dedham,4108,,,Bay State,Tri-Valley,2:50 P.M.,,0,,,,
+2027-01-01,187986,UPCOMING,Duxbury,4123,,,Milton,4252,,,Patriot,Bay State,3:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2027-01-01,187992,UPCOMING,Hingham,4171,,,Archbishop Williams,4012,,,Patriot,Catholic Central,5:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2027-01-01,187998,UPCOMING,Bishop Feehan,4042,,,Notre Dame (Hingham),4449,,,Independent,Independent,1:00 P.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
+2027-01-01,188003,UPCOMING,Sandwich,4340,,,Malden Catholic,4228,,,Cape & Islands,Independent,11:00 A.M.,,0,,,"The Bog, Kingston","The Bog, Kingston"
 2027-01-02,186135,UPCOMING,Plymouth,4316,,,Quincy,4326,,,Patriot,Independent,10:00 A.M.,,0,,,,
 2027-01-02,186138,UPCOMING,Bishop Feehan,4042,,,Bishop Fenwick,4043,,,Independent,Catholic Central,12:00 P.M.,,0,,,,
 2027-01-02,186141,UPCOMING,Newburyport,4276,,,Melrose,4244,,,Northeast,Middlesex,12:00 P.M.,,0,,,,
@@ -1251,3 +1257,5 @@ date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,
 2027-01-09,186450,UPCOMING,King Philip,4197,,,Medfield,4241,,,Hockomock,Tri-Valley,7:30 P.M.,,0,,,,
 2027-01-09,186453,UPCOMING,Pembroke,4308,,,Hanover,4164,,,Patriot,Patriot,7:30 P.M.,,0,,,,
 2027-01-09,186456,UPCOMING,Quincy,4326,,,Hingham,4171,,,Independent,Patriot,8:00 P.M.,,0,,,,
+2027-01-10,186459,UPCOMING,Wakefield/Wilmington,4402,,,Winchester,4434,,,Middlesex,Middlesex,11:00 A.M.,,0,,,,
+2027-01-10,186462,UPCOMING,Nauset,4271,,,Archbishop Williams,4012,,,Cape & Islands,Catholic Central,2:00 P.M.,,0,,,,

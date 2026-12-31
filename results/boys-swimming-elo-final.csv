@@ -53,24 +53,24 @@ Mansfield,1509.3849445894102,4230,51,S 1,assigned,15
 Natick,1508.2134566840816,4270,52,S 1,assigned,16
 Brookline,1507.3642091247598,4059,53,S 1,assigned,17
 Turners Falls,1500.591314130484,4396,54,CW 2,assigned,5
-Worcester,1500.0,4116,55,CW 1,assigned,9
-Cambridge,1500.0,4067,56,N 1,assigned,9
-Longmeadow,1500.0,4214,57,CW 1,assigned,10
-Newton North,1500.0,4279,58,S 1,assigned,18
-Weston (Conn),1500.0,4944,59,,unknown,
+Weston (Conn),1500.0,4944,55,,unknown,
+Whitman-Hanson,1500.0,4427,56,,unknown,
+Cambridge,1500.0,4067,57,N 1,assigned,9
+Palmer,1500.0,4304,58,CW 2,assigned,6
+Minnechaug,1500.0,4254,59,CW 1,assigned,9
 Dover-Sherborn,1500.0,4118,60,S 2,assigned,12
-Northampton/Smith Voc.,1500.0,4291,61,CW 1,assigned,11
-Palmer,1500.0,4304,62,CW 2,assigned,6
-Burlington,1500.0,4065,63,N 2,assigned,5
-Minnechaug,1500.0,4254,64,CW 1,assigned,12
-King Philip,1500.0,4197,65,S 1,assigned,19
-Deerfield,1500.0,4110,66,,non-member,
-Whitman-Hanson,1500.0,4427,67,,unknown,
-Reading,1500.0,4328,68,N 2,assigned,6
-North Reading/Wilmington,1500.0,4432,69,,unknown,
-East Longmeadow,1500.0,4127,70,CW 2,assigned,7
-Bromfield,1500.0,4505,71,CW 2,assigned,8
-Lynnfield,1500.0,4223,72,N 2,assigned,7
+Lynnfield,1500.0,4223,61,N 2,assigned,5
+Worcester,1500.0,4116,62,CW 1,assigned,10
+Newton North,1500.0,4279,63,S 1,assigned,18
+East Longmeadow,1500.0,4127,64,CW 2,assigned,7
+Deerfield,1500.0,4110,65,,non-member,
+King Philip,1500.0,4197,66,S 1,assigned,19
+Burlington,1500.0,4065,67,N 2,assigned,6
+Bromfield,1500.0,4505,68,CW 2,assigned,8
+Longmeadow,1500.0,4214,69,CW 1,assigned,11
+North Reading/Wilmington,1500.0,4432,70,,unknown,
+Northampton/Smith Voc.,1500.0,4291,71,CW 1,assigned,12
+Reading,1500.0,4328,72,N 2,assigned,7
 Dedham,1497.1876890951646,4108,73,S 2,assigned,13
 Lincoln-Sudbury,1494.9807670289351,4211,74,N 1,assigned,10
 North Attleborough,1493.9888244088174,4284,75,S 1,assigned,20

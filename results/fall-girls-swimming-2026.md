@@ -1,12 +1,11 @@
 # Fall Girls Swimming - 2026 Season
 
-Generated: 2026-12-30 14:39
+Generated: 2026-12-31 14:50
 
 ## Upcoming Games
 
 | Date | Time | Home Team | Away Team | Home Win % | Predicted Spread |
 |------|------|-----------|-----------|------------|------------------|
-| 2026-12-30 | 7:45 P.M. | Sharon | Milford | 76.1% | +20.2 |
 | 2027-01-02 | 11:15 A.M. | Wayland | Waltham | 71.0% | +15.6 |
 | 2027-01-04 | 4:00 P.M. | Palmer | West Springfield | 52.0% | +1.4 |
 | 2027-01-04 | 4:00 P.M. | Chicopee | Renaissance | 64.6% | +10.4 |
@@ -20,42 +19,42 @@ Generated: 2026-12-30 14:39
 | 2027-01-05 | 5:15 P.M. | Hingham/Cohasset | Plymouth North/South | 71.2% | +15.7 |
 | 2027-01-05 | 4:30 P.M. | Lincoln-Sudbury | Weston | 43.2% | -4.7 |
 | 2027-01-05 | 4:30 P.M. | Amherst-Pelham | Ludlow | 60.0% | +7.1 |
+| 2027-01-05 | 4:00 P.M. | Chicopee Comp | Easthampton/Hampshire | 66.2% | +11.7 |
 | 2027-01-05 | 4:00 P.M. | New Bedford | Barnstable | 68.7% | +13.7 |
-| 2027-01-05 | 4:00 P.M. | Bishop Feehan | Seekonk | 42.0% | -5.6 |
-| 2027-01-05 | 4:00 P.M. | Concord-Carlisle | Waltham | 87.6% | +33.9 |
 | 2027-01-05 | 4:00 P.M. | Westborough | Bromfield | 70.2% | +14.9 |
+| 2027-01-05 | 4:00 P.M. | Bishop Feehan | Seekonk | 42.0% | -5.6 |
 | 2027-01-05 | 4:00 P.M. | Agawam | Minnechaug | 51.1% | +0.8 |
 | 2027-01-05 | 4:00 P.M. | Longmeadow | Westfield/Westfield Tech | 68.0% | +13.1 |
 | 2027-01-05 | 4:00 P.M. | Belchertown | East Longmeadow | 60.0% | +7.1 |
-| 2027-01-05 | 4:00 P.M. | Chicopee Comp | Easthampton/Hampshire | 66.2% | +11.7 |
+| 2027-01-05 | 4:00 P.M. | Concord-Carlisle | Waltham | 87.6% | +33.9 |
+| 2027-01-06 | 3:00 P.M. | Sandwich | Nauset | 79.8% | +23.8 |
+| 2027-01-06 | 3:00 P.M. | Nauset | Martha’s Vineyard | 34.3% | -11.3 |
+| 2027-01-06 | 3:45 P.M. | Dedham | Westwood | 50.9% | +0.6 |
+| 2027-01-06 | 4:00 P.M. | Tantasqua | Grafton | 66.3% | +11.7 |
 | 2027-01-06 | 4:00 P.M. | Advanced Math and Science | Algonquin | 45.5% | -3.1 |
 | 2027-01-06 | 4:15 P.M. | Wayland | Winsor | 62.0% | +8.5 |
-| 2027-01-06 | 4:00 P.M. | Tantasqua | Grafton | 66.3% | +11.7 |
 | 2027-01-06 | 6:00 P.M. | Medfield/Norwood | Dover-Sherborn | 61.3% | +8.0 |
-| 2027-01-06 | 3:00 P.M. | Nauset | Martha’s Vineyard | 34.3% | -11.3 |
-| 2027-01-06 | 3:00 P.M. | Sandwich | Nauset | 79.8% | +23.8 |
-| 2027-01-06 | 3:45 P.M. | Dedham | Westwood | 50.9% | +0.6 |
 | 2027-01-07 | 5:00 P.M. | Oliver Ames | Foxborough | 62.2% | +8.7 |
-| 2027-01-07 | 4:00 P.M. | Palmer | Monson | 44.9% | -3.6 |
-| 2027-01-07 | 4:00 P.M. | Agawam | West Springfield | 46.0% | -2.8 |
 | 2027-01-07 | 7:30 P.M. | Wilmington | Ipswich | 65.3% | +10.9 |
+| 2027-01-07 | 4:00 P.M. | Palmer | Monson | 44.9% | -3.6 |
 | 2027-01-07 | 4:00 P.M. | New Bedford | Bishop Feehan | 50.4% | +0.3 |
-| 2027-01-07 | 3:30 P.M. | Worcester | Bromfield | 57.1% | +5.0 |
 | 2027-01-07 | 4:00 P.M. | Westborough | Gardner | 57.7% | +5.4 |
-| 2027-01-08 | 4:30 P.M. | Wayland | Concord-Carlisle | 31.7% | -13.4 |
+| 2027-01-07 | 3:30 P.M. | Worcester | Bromfield | 57.1% | +5.0 |
+| 2027-01-07 | 4:00 P.M. | Agawam | West Springfield | 46.0% | -2.8 |
+| 2027-01-08 | 7:45 P.M. | Sharon | Attleboro | 71.8% | +16.2 |
 | 2027-01-08 | 7:00 P.M. | Norton | Ashland | 52.8% | +1.9 |
 | 2027-01-08 | 7:00 P.M. | Norton | Holliston/Medway | 75.7% | +19.8 |
 | 2027-01-08 | 7:00 P.M. | North Attleborough | King Philip | 46.5% | -2.5 |
 | 2027-01-08 | 6:30 P.M. | Triton | Lynnfield | 65.7% | +11.3 |
 | 2027-01-08 | 6:30 P.M. | Medfield/Norwood | Dedham | 51.0% | +0.7 |
-| 2027-01-08 | 7:45 P.M. | Sharon | Attleboro | 71.8% | +16.2 |
 | 2027-01-08 | 5:15 P.M. | Chicopee Comp | Westfield/Westfield Tech | 68.0% | +13.1 |
 | 2027-01-08 | 5:00 P.M. | Bridgewater-Raynham | Old Rochester | 65.9% | +11.4 |
+| 2027-01-08 | 4:30 P.M. | Wayland | Concord-Carlisle | 31.7% | -13.4 |
 | 2027-01-08 | 4:30 P.M. | Waltham | Newton South | 47.9% | -1.4 |
-| 2027-01-08 | 4:00 P.M. | Chicopee | Northampton/Smith Voc. | 50.4% | +0.3 |
 | 2027-01-08 | 4:00 P.M. | Palmer | Hampden Charter East | 64.0% | +10.0 |
 | 2027-01-08 | 4:00 P.M. | Marshfield/Hanover | Scituate | 61.6% | +8.2 |
 | 2027-01-08 | 4:00 P.M. | Milford | Stoughton | 65.8% | +11.4 |
+| 2027-01-08 | 4:00 P.M. | Chicopee | Northampton/Smith Voc. | 50.4% | +0.3 |
 | 2027-01-08 | 4:00 P.M. | Belchertown | Turners Falls | 61.5% | +8.2 |
 | 2027-01-08 | 4:00 P.M. | Springfield Central | Amherst-Pelham | 72.4% | +16.7 |
 | 2027-01-08 | 4:00 P.M. | Canton | Mansfield | 48.4% | -1.1 |
@@ -64,6 +63,8 @@ Generated: 2026-12-30 14:39
 | 2027-01-08 | 4:30 P.M. | Minnechaug | Monson | 44.9% | -3.6 |
 | 2027-01-09 | 3:00 P.M. | Westford | Weston | 53.3% | +2.3 |
 | 2027-01-09 | 6:00 P.M. | Grafton | Advanced Math and Science | 52.1% | +1.5 |
+| 2027-01-10 | 12:00 P.M. | Bromfield | Shrewsbury | 69.1% | +14.0 |
+| 2027-01-10 | 5:30 P.M. | Algonquin | Westborough | 46.6% | -2.4 |
 
 ## Recent Games
 
@@ -132,23 +133,23 @@ Generated: 2026-12-30 14:39
 | 55 | Mansfield | 1509.9 |
 | 56 | Acton-Boxborough | 1504.6 |
 | 57 | Barnstable | 1504.5 |
-| 58 | Dover-Sherborn | 1501.7 |
-| 59 | Wilmington | 1501.7 |
-| 60 | Brockton | 1501.7 |
-| 61 | Northampton/Smith Voc. | 1501.7 |
-| 62 | Ashland | 1501.7 |
-| 63 | Palmer | 1501.7 |
-| 64 | Lynnfield | 1501.7 |
-| 65 | Winsor | 1501.7 |
-| 66 | Bromfield | 1501.7 |
-| 67 | Minnechaug | 1501.7 |
-| 68 | East Longmeadow | 1501.7 |
-| 69 | North Reading/Wilmington | 1501.7 |
-| 70 | Worcester | 1501.7 |
-| 71 | Duggan Academy | 1501.7 |
-| 72 | King Philip | 1501.7 |
-| 73 | Weston (Conn) | 1501.7 |
-| 74 | Deerfield | 1501.7 |
+| 58 | Brockton | 1501.7 |
+| 59 | Winsor | 1501.7 |
+| 60 | Deerfield | 1501.7 |
+| 61 | King Philip | 1501.7 |
+| 62 | Duggan Academy | 1501.7 |
+| 63 | Minnechaug | 1501.7 |
+| 64 | Ashland | 1501.7 |
+| 65 | Worcester | 1501.7 |
+| 66 | Palmer | 1501.7 |
+| 67 | Dover-Sherborn | 1501.7 |
+| 68 | Lynnfield | 1501.7 |
+| 69 | Wilmington | 1501.7 |
+| 70 | East Longmeadow | 1501.7 |
+| 71 | Weston (Conn) | 1501.7 |
+| 72 | Bromfield | 1501.7 |
+| 73 | North Reading/Wilmington | 1501.7 |
+| 74 | Northampton/Smith Voc. | 1501.7 |
 | 75 | Needham | 1501.5 |
 | 76 | Attleboro | 1498.0 |
 | 77 | Easthampton/Hampshire | 1495.4 |
@@ -314,23 +315,23 @@ Non-MIAA opponents and teams without a known division.
 | Westford | 1511.7 | 54 | unknown |
 | Mansfield | 1509.9 | 55 | unknown |
 | Barnstable | 1504.5 | 57 | unknown |
-| Dover-Sherborn | 1501.7 | 58 | unknown |
-| Wilmington | 1501.7 | 59 | unknown |
-| Brockton | 1501.7 | 60 | unknown |
-| Northampton/Smith Voc. | 1501.7 | 61 | unknown |
-| Ashland | 1501.7 | 62 | unknown |
-| Palmer | 1501.7 | 63 | unknown |
-| Lynnfield | 1501.7 | 64 | unknown |
-| Winsor | 1501.7 | 65 | non-member |
-| Bromfield | 1501.7 | 66 | unknown |
-| Minnechaug | 1501.7 | 67 | unknown |
-| East Longmeadow | 1501.7 | 68 | unknown |
-| North Reading/Wilmington | 1501.7 | 69 | unknown |
-| Worcester | 1501.7 | 70 | unknown |
-| Duggan Academy | 1501.7 | 71 | unknown |
-| King Philip | 1501.7 | 72 | unknown |
-| Weston (Conn) | 1501.7 | 73 | unknown |
-| Deerfield | 1501.7 | 74 | non-member |
+| Brockton | 1501.7 | 58 | unknown |
+| Winsor | 1501.7 | 59 | non-member |
+| Deerfield | 1501.7 | 60 | non-member |
+| King Philip | 1501.7 | 61 | unknown |
+| Duggan Academy | 1501.7 | 62 | unknown |
+| Minnechaug | 1501.7 | 63 | unknown |
+| Ashland | 1501.7 | 64 | unknown |
+| Worcester | 1501.7 | 65 | unknown |
+| Palmer | 1501.7 | 66 | unknown |
+| Dover-Sherborn | 1501.7 | 67 | unknown |
+| Lynnfield | 1501.7 | 68 | unknown |
+| Wilmington | 1501.7 | 69 | unknown |
+| East Longmeadow | 1501.7 | 70 | unknown |
+| Weston (Conn) | 1501.7 | 71 | unknown |
+| Bromfield | 1501.7 | 72 | unknown |
+| North Reading/Wilmington | 1501.7 | 73 | unknown |
+| Northampton/Smith Voc. | 1501.7 | 74 | unknown |
 | Attleboro | 1498.0 | 76 | unknown |
 | Easthampton/Hampshire | 1495.4 | 77 | unknown |
 | Newton South | 1495.1 | 78 | unknown |

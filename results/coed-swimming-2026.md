@@ -1,6 +1,6 @@
 # Coed Swimming - 2026 Season
 
-Generated: 2026-12-30 14:39
+Generated: 2026-12-31 14:50
 
 ## Upcoming Games
 
@@ -9,9 +9,8 @@ Generated: 2026-12-30 14:39
 
 ## Recent Games
 
-| Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
-|------|-----------|-------|-----------|-------|------------------|---------------|
-| 2026-12-23 | Marblehead | 97 | Danvers | 78 | +3.7 | +19.0 |
+*No games in the last 7 days*
+
 
 ## Current Elo Ratings
 

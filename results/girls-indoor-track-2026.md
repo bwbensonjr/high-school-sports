@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2026 Season
 
-Generated: 2026-12-30 14:39
+Generated: 2026-12-31 14:50
 
 ## Upcoming Games
 
@@ -12,8 +12,6 @@ Generated: 2026-12-30 14:39
 | Date | Home Team | Score | Away Team | Score | Predicted Spread | Actual Spread |
 |------|-----------|-------|-----------|-------|------------------|---------------|
 | 2026-12-29 | Dedham | 71 | Bellingham | 22 | +2.6 | +49.0 |
-| 2026-12-23 | St. Mary’s | 75 | Arlington Catholic | 24 | +15.7 | +51.0 |
-| 2026-12-23 | St. Mary’s | 98 | Cristo Rey | 0 | +27.8 | +98.0 |
 
 ## Current Elo Ratings
 
@@ -55,8 +53,8 @@ Generated: 2026-12-30 14:39
 | 34 | Malden Catholic | 1559.0 |
 | 35 | Gloucester | 1556.8 |
 | 36 | Wakefield | 1554.3 |
-| 37 | Arlington | 1552.1 |
-| 38 | Wilmington | 1552.1 |
+| 37 | Wilmington | 1552.1 |
+| 38 | Arlington | 1552.1 |
 | 39 | Norton | 1551.4 |
 | 40 | Lexington | 1549.7 |
 | 41 | North Quincy | 1547.4 |
@@ -73,8 +71,8 @@ Generated: 2026-12-30 14:39
 | 52 | Brookline | 1507.0 |
 | 53 | Holliston | 1505.9 |
 | 54 | Canton | 1503.5 |
-| 55 | Winthrop | 1501.7 |
-| 56 | Essex Tech | 1501.7 |
+| 55 | Essex Tech | 1501.7 |
+| 56 | Winthrop | 1501.7 |
 | 57 | North Reading | 1501.7 |
 | 58 | Hingham | 1501.5 |
 | 59 | Medfield | 1497.8 |
@@ -156,7 +154,7 @@ Generated: 2026-12-30 14:39
 | 2 | Braintree | 1701.3 | 6 |
 | 3 | Central Catholic | 1646.7 | 10 |
 | 4 | Lowell | 1569.7 | 27 |
-| 5 | Arlington | 1552.1 | 37 |
+| 5 | Arlington | 1552.1 | 38 |
 | 6 | Lexington | 1549.7 | 40 |
 | 7 | Andover | 1538.7 | 45 |
 | 8 | Franklin | 1522.7 | 50 |
@@ -185,7 +183,7 @@ Generated: 2026-12-30 14:39
 | 11 | Marshfield | 1538.1 | 46 |
 | 12 | Billerica | 1535.1 | 47 |
 | 13 | Diman | 1530.0 | 49 |
-| 14 | Essex Tech | 1501.7 | 56 |
+| 14 | Essex Tech | 1501.7 | 55 |
 | 15 | North Quincy/Quincy | 1474.1 | 69 |
 | 16 | Chelmsford | 1471.7 | 71 |
 | 17 | Woburn | 1453.6 | 83 |
@@ -272,9 +270,9 @@ Generated: 2026-12-30 14:39
 | 7 | Brighton | 1588.7 | 23 |
 | 8 | Manchester Essex | 1571.7 | 26 |
 | 9 | Green Academy | 1564.5 | 30 |
-| 10 | Wilmington | 1552.1 | 38 |
+| 10 | Wilmington | 1552.1 | 37 |
 | 11 | Triton | 1542.0 | 44 |
-| 12 | Winthrop | 1501.7 | 55 |
+| 12 | Winthrop | 1501.7 | 56 |
 | 13 | North Reading | 1501.7 | 57 |
 | 14 | New Mission | 1473.4 | 70 |
 | 15 | Joseph Case | 1469.1 | 72 |
