@@ -1,197 +1,199 @@
 team,elo,team_id,overall_rank,division,division_status,division_rank
-Triton,1779.7547278612594,4395,1,N 3,assigned,1
-Roxbury Latin,1698.5318739445363,4334,2,,non-member,
-Wayland,1686.0470552076474,4411,3,C 2,assigned,1
-Scituate,1636.7827678171318,4343,4,S 3,assigned,1
-Holliston,1636.4657412948898,4174,5,C 3,assigned,1
-Gloucester,1635.652333100752,4150,6,N 3,assigned,2
-Lynnfield/North Reading,1620.4805141186848,4223,7,N 3,assigned,3
-Weymouth,1617.4062598350986,4425,8,S 1,assigned,1
-Central Catholic,1615.4713514346224,4081,9,N 1,assigned,1
-Westford,1615.3531704287352,4421,10,WC 1,assigned,1
-Chelmsford,1609.2040231121696,4085,11,WC 1,assigned,2
-Ashland,1601.9597955033262,4015,12,C 2,assigned,2
-Burlington,1583.3211001357315,4065,13,N 2,assigned,1
-Hingham,1583.2164673383459,4171,14,S 2,assigned,1
-Thayer,1579.603426663334,4390,15,,non-member,
-Woburn,1571.895339746581,4438,16,N 2,assigned,2
-Pentucket,1571.6400369103035,4309,17,N 3,assigned,4
-New Bedford,1565.6378204362932,4273,18,S 1,assigned,2
-Newton South,1565.261016399771,4280,19,CM 1,assigned,1
-Methuen,1562.4797601505918,4246,20,N 1,assigned,2
-Hopkinton,1558.3097657593764,4180,21,WC 1,assigned,3
-Greater Lowell,1557.8179708259022,4155,22,N 1,assigned,3
-Lawrence,1555.6045897414242,4203,23,N 1,assigned,4
-St. John’s Prep,1555.1840644028898,4369,24,N 1,assigned,5
-St. John’s (Shrewsbury),1551.9778975942772,4368,25,WC 1,assigned,4
-Waltham,1551.5464302996031,4405,26,CM 1,assigned,2
-Eagle Hill,1551.5187021211639,4733,27,,non-member,
-Taunton,1550.2611281922664,4388,28,S 1,assigned,3
-Melrose,1548.3543891714767,4244,29,N 2,assigned,3
-Shepherd Hill,1546.7651949914268,4347,30,W 2,assigned,1
-Shawsheen,1546.5948621729226,4346,31,N 1,assigned,6
-Duxbury,1546.3318247453935,4123,32,S 2,assigned,2
-Phillips Exeter,1545.6437526810546,4311,33,,non-member,
-Brockton,1544.1477051440872,4058,34,S 1,assigned,4
-Londonderry (N.H.),1542.6009750167,4213,35,,non-member,
-Brunswick,1542.5094743819106,4062,36,,non-member,
-Milton Academy,1541.3822103431562,4253,37,,non-member,
-Winchester,1539.140704633267,4434,38,CM 1,assigned,3
-Xaverian,1538.6627788077196,4446,39,S 1,assigned,5
-Belchertown,1538.5134530876378,4032,40,C 3,assigned,2
-Landmark,1537.865008185045,4200,41,,non-member,
-Barnstable,1537.833875197113,4024,42,S 2,assigned,3
-Mahar,1537.6689841983261,4226,43,C 3,assigned,3
-Nauset,1536.8564583145287,4271,44,S 3,assigned,2
-Sharon,1535.7313857153915,4345,45,S 2,assigned,4
-Rockland,1534.8149817324584,4331,46,S 3,assigned,3
-Cohasset,1534.7747526117,4094,47,S 3,assigned,4
-Carver,1533.6855994625691,4077,48,S 3,assigned,5
-Malden Catholic,1532.8128653965366,4228,49,CM 1,assigned,4
-Agawam,1531.94622447694,4004,50,W 2,assigned,2
-Plymouth North,1530.8275969495858,4315,51,S 2,assigned,5
-Saugus/Peabody,1530.6290067907062,4341,52,N 2,assigned,4
-Beverly,1528.669684299725,4038,53,N 2,assigned,5
-Watertown,1527.634492109194,4409,54,N 3,assigned,5
-Keefe Tech,1527.5142527788694,4191,55,C 3,assigned,4
-Brookline,1526.7335218740895,4059,56,CM 1,assigned,5
-Brooks,1521.7634371677054,4060,57,,non-member,
-Dedham,1520.9375749611208,4108,58,C 3,assigned,5
-Greens Farms,1518.069032655335,4158,59,,non-member,
-Latin Academy,1516.54206605319,4202,60,C 2,assigned,3
-Tyngsborough/Dracut,1513.0770710478748,4397,61,N 3,assigned,6
-Middleborough,1507.7236710701425,4247,62,S 3,assigned,6
-Concord-Carlisle,1504.048897005584,4097,63,C 2,assigned,4
-Attleboro,1500.0,4018,64,,unknown,
-Holyoke,1500.0,4176,65,W 3,assigned,1
-Athol,1500.0,4017,66,C 3,assigned,6
-Foxborough Charter,1500.0,4588,67,,unknown,
-Chicopee,1500.0,4088,68,W 2,assigned,3
-Ludlow,1500.0,4218,69,C 3,assigned,7
-Northbridge,1500.0,4292,70,W 2,assigned,4
-Northampton/Smith Voc.,1500.0,4291,71,W 2,assigned,5
-King Philip,1500.0,4197,72,C 2,assigned,5
-Springfield International,1500.0,4480,73,W 3,assigned,2
-Tri-County,1500.0,4392,74,C 2,assigned,6
-Natick,1500.0,4270,75,WC 1,assigned,5
-Monument Mtn.,1500.0,4260,76,W 3,assigned,3
-Hanover,1500.0,4164,77,S 3,assigned,7
-Longmeadow,1500.0,4214,78,W 2,assigned,6
-Falmouth/Mashpee,1500.0,4134,79,,unknown,
-Salem (N.J.),1500.0,5101,80,,unknown,
-Pathfinder,1500.0,4305,81,C 3,assigned,8
-Plymouth South,1500.0,4316,82,S 2,assigned,6
-Putnam,1500.0,4362,83,W 2,assigned,7
-Excel Academy,1500.0,4969,84,N 3,assigned,7
-Stoughton,1500.0,4381,85,S 2,assigned,7
-Toll Gate (R.I.),1500.0,4836,86,,non-member,
-Bristol-Plymouth,1500.0,4057,87,S 1,assigned,6
-Ravena-Coeymans-Selkirk,1500.0,5329,88,,unknown,
-Westfield/Westfield Tech,1500.0,4419,89,W 2,assigned,8
-Greater Lawrence,1500.0,4154,90,N 1,assigned,7
-Keene (N.H.),1500.0,4192,91,,non-member,
-Springfield Central,1500.0,4360,92,WC 1,assigned,6
-Quabbin,1500.0,4325,93,C 3,assigned,9
-West Springfield,1500.0,4417,94,W 2,assigned,9
-Hampshire,1500.0,4518,95,W 3,assigned,4
-Mansfield,1500.0,4230,96,S 2,assigned,8
-Lowell,1500.0,4216,97,N 1,assigned,8
-Mt. Everett,1500.0,4533,98,W 3,assigned,5
-Frontier,1500.0,4146,99,W 3,assigned,6
-Cumberland (R.I.),1500.0,4714,100,,non-member,
-Pioneer Valley Chinese Immersion,1500.0,4955,101,,unknown,
-Lexington,1500.0,4209,102,CM 1,assigned,6
-Newton North,1500.0,4279,103,CM 1,assigned,7
-Belmont,1500.0,4034,104,CM 1,assigned,8
-Wellesley,1500.0,4413,105,CM 1,assigned,9
-North Attleborough,1500.0,4284,106,C 2,assigned,7
-Hampden Charter East,1500.0,4712,107,C 3,assigned,10
-South Boston,1500.0,4352,108,,unknown,
-Martha’s Vineyard,1500.0,4235,109,S 3,assigned,8
-Simsbury (Conn.),1500.0,4700,110,,non-member,
-Framingham,1500.0,4143,111,WC 1,assigned,7
-Mt. Greylock/McCann Tech,1500.0,4262,112,W 3,assigned,7
-Somerset Berkley,1500.0,4350,113,S 2,assigned,9
-Silver Lake,1500.0,4349,114,S 2,assigned,10
-South Shore Voc-Tech,1500.0,4356,115,S 3,assigned,9
-Canton,1500.0,4071,116,C 2,assigned,8
-Taconic,1500.0,4385,117,W 3,assigned,8
-Southeastern,1500.0,4358,118,S 1,assigned,7
-Salem (N.H.),1500.0,4337,119,,non-member,
-Swampscott,1500.0,4383,120,,unknown,
-South Hadley,1500.0,4353,121,C 3,assigned,11
-Needham,1500.0,4272,122,CM 1,assigned,10
-Nashua South (N.H.),1500.0,4579,123,,non-member,
-Milford,1500.0,4249,124,C 2,assigned,9
-Franklin County Tech,1500.0,4145,125,W 3,assigned,9
-Tewksbury,1497.6097811062803,4389,126,N 3,assigned,8
-Lexington Christian,1492.9723573054487,4210,127,,non-member,
-Nashoba,1490.1477051339582,4267,128,N 2,assigned,6
-Norwood,1484.9953719050188,4297,129,C 2,assigned,10
-Worcester Tech,1480.535027508743,4445,130,W 2,assigned,10
-Sandwich,1476.8539338060652,4340,131,S 3,assigned,10
-Malden/Everett,1475.393654515229,4227,132,CM 1,assigned,11
-Lincoln-Sudbury,1474.830178130486,4211,133,WC 1,assigned,8
-Oliver Ames,1474.4495047695843,4302,134,S 2,assigned,11
-Braintree,1473.2664781259105,4051,135,S 1,assigned,8
-Franklin,1473.2204626510488,4144,136,WC 1,assigned,9
-Middlesex,1472.8393313429897,4248,137,,non-member,
-Mount St. Charles (R.I.),1470.9871408858248,4488,138,,non-member,
-Wheeler (R.I.),1469.1724030504142,4426,139,,non-member,
-Greater New Bedford,1469.1724030504142,4156,140,,unknown,
-Beaver Country Day,1469.1209940922236,4030,141,,non-member,
-Duggan Academy,1468.05377552306,4843,142,W 3,assigned,10
-Quincy/North Quincy,1467.5737436829618,4326,143,S 1,assigned,9
-Leominster,1466.066321489031,4208,144,WC 1,assigned,10
-North Andover,1463.5025131080492,4283,145,N 1,assigned,9
-East Longmeadow,1462.3310158016739,4127,146,C 3,assigned,12
-Minnechaug,1461.4865469123622,4254,147,W 2,assigned,11
-Upper Cape,1461.2153321186634,4457,148,S 3,assigned,11
-Reading,1460.859295366733,4328,149,N 2,assigned,7
-Hyde,1460.2612290923844,4186,150,,non-member,
-Foxborough,1457.2828821030607,4142,151,C 3,assigned,13
-Boston Latin,1456.5500684068247,4049,152,S 1,assigned,10
-Wakefield,1456.3524133751796,4402,153,N 2,assigned,8
-Hopkins (Conn.),1455.446042407017,4612,154,,non-member,
-Northeast/Bishop Fenwick,1454.871839572571,4293,155,N 2,assigned,9
-Nashoba Valley Tech,1454.7358297421063,4268,156,N 3,assigned,9
-Lynn Tech,1454.2920667560352,4222,157,N 2,assigned,10
-Pembroke,1453.9298989621798,4308,158,S 3,assigned,12
-Algonquin,1453.2348050085732,4005,159,W 2,assigned,12
-Scituate (R.I.),1452.9365637146552,5257,160,,non-member,
-Marianapolis,1452.7532693232363,4567,161,,non-member,
-Wilmington,1451.6456108285233,4432,162,N 3,assigned,10
-Andover,1451.3500551343545,4009,163,N 1,assigned,10
-BB&N,1448.992164228257,4028,164,,non-member,
-Whitman-Hanson,1448.8566480747252,4427,165,S 2,assigned,12
-Monty Tech/Fitchburg,1448.0221024057228,4259,166,WC 1,assigned,11
-Catholic Memorial,1447.2141233123275,4080,167,CM 1,assigned,12
-Bellingham,1447.0966397875873,4033,168,WC 1,assigned,12
-Walpole,1445.3895484392183,4404,169,C 2,assigned,11
-Whittier,1444.8159355971102,4428,170,N 1,assigned,11
-Haverhill,1444.0667250828856,4167,171,N 1,assigned,12
-Quincy Upper,1443.9896874315316,4515,172,C 3,assigned,14
-Marlborough,1443.600709627225,4233,173,N 3,assigned,11
-Portsmouth Abbey,1443.035683340464,4320,174,,non-member,
-Salem,1437.6376101996352,4336,175,N 2,assigned,11
-Weston,1436.7138200017687,4423,176,N 3,assigned,12
-Billerica,1435.6422067913288,4040,177,N 2,assigned,12
-Essex Tech / Masco,1434.0896302224803,4745,178,N 1,assigned,13
-Arlington,1428.85818576328,4013,179,CM 1,assigned,13
-Randolph,1428.6602259100532,4327,180,S 3,assigned,13
-Marblehead/Swampscott,1422.9759265287983,4231,181,N 2,assigned,13
-Bedford / A-B,1421.9714116032633,4031,182,WC 1,assigned,13
-Norton,1416.214251827203,4295,183,C 3,assigned,15
-Cambridge,1416.0729748279555,4067,184,CM 1,assigned,14
-Atlantis Charter,1415.2130717815737,4818,185,S 3,assigned,14
-Durfee,1414.9384170278593,4122,186,S 1,assigned,11
-Bristol Aggie/D-R,1413.3861869384077,4463,187,S 3,assigned,15
-St. Sebastian’s,1402.1136524713172,4378,188,,non-member,
-Milton,1399.2978618969105,4252,189,C 2,assigned,12
-North Middlesex,1398.215771582177,4286,190,N 3,assigned,13
-Marshfield,1397.9189239479733,4234,191,S 2,assigned,13
-BC High,1388.792431102704,4029,192,S 1,assigned,12
-Danvers,1383.789910304366,4103,193,N 3,assigned,14
-Bridgewater-Raynham,1382.8283455261162,4053,194,S 1,assigned,13
-East Boston,1380.4731950485882,4125,195,,unknown,
-Nobles,1299.625279953119,4282,196,,non-member,
+Triton,1781.4047278612595,4395,1,N 3,assigned,1
+Lynnfield/North Reading,1700.9347182457566,4223,2,N 3,assigned,2
+Roxbury Latin,1700.1818739445364,4334,3,,non-member,
+Burlington,1691.0786055575795,4065,4,N 2,assigned,1
+Wayland,1687.6970552076475,4411,5,C 2,assigned,1
+Shawsheen,1686.2173887125407,4346,6,N 1,assigned,1
+St. John’s Prep,1661.374293593484,4369,7,N 1,assigned,2
+Scituate,1638.432767817132,4343,8,S 3,assigned,1
+Holliston,1638.1157412948899,4174,9,C 3,assigned,1
+Gloucester,1637.302333100752,4150,10,N 3,assigned,3
+Westford,1617.0031704287353,4421,11,WC 1,assigned,1
+Chelmsford,1610.8540231121697,4085,12,WC 1,assigned,2
+Central Catholic,1605.0329037509782,4081,13,N 1,assigned,3
+Ashland,1603.6097955033263,4015,14,C 2,assigned,2
+Hingham,1584.866467338346,4171,15,S 2,assigned,1
+Thayer,1581.2345522581536,4390,16,,non-member,
+Woburn,1573.545339746581,4438,17,N 2,assigned,2
+New Bedford,1567.2878204362933,4273,18,S 1,assigned,1
+Newton South,1566.9110163997711,4280,19,CM 1,assigned,1
+Methuen,1564.129760150592,4246,20,N 1,assigned,4
+Hopkinton,1559.9597657593765,4180,21,WC 1,assigned,3
+Greater Lowell,1559.4679708259023,4155,22,N 1,assigned,5
+Lawrence,1557.2545897414243,4203,23,N 1,assigned,6
+St. John’s (Shrewsbury),1553.6278975942773,4368,24,WC 1,assigned,4
+Eagle Hill,1553.168702121164,4733,25,,non-member,
+Taunton,1551.9111281922665,4388,26,S 1,assigned,2
+Melrose,1550.0043891714768,4244,27,N 2,assigned,3
+Watertown,1549.2309797990265,4409,28,N 3,assigned,4
+Shepherd Hill,1548.415194991427,4347,29,W 2,assigned,1
+Duxbury,1547.9818247453936,4123,30,S 2,assigned,2
+Phillips Exeter,1547.2937526810547,4311,31,,non-member,
+Brockton,1545.7977051440873,4058,32,S 1,assigned,3
+Londonderry (N.H.),1544.2509750167,4213,33,,non-member,
+Brunswick,1544.11851748338,4062,34,,non-member,
+Milton Academy,1543.0322103431563,4253,35,,non-member,
+Winchester,1540.790704633267,4434,36,CM 1,assigned,2
+Xaverian,1540.3127788077197,4446,37,S 1,assigned,4
+Belchertown,1540.163453087638,4032,38,C 3,assigned,2
+Landmark,1539.5150081850452,4200,39,,non-member,
+Barnstable,1539.483875197113,4024,40,S 2,assigned,3
+Mahar,1539.3189841983262,4226,41,C 3,assigned,3
+Sharon,1537.3813857153916,4345,42,S 2,assigned,4
+Rockland,1536.4649817324585,4331,43,S 3,assigned,2
+Carver,1535.3355994625692,4077,44,S 3,assigned,3
+Cohasset,1535.0146042695574,4094,45,S 3,assigned,4
+Malden Catholic,1534.4628653965367,4228,46,CM 1,assigned,3
+Agawam,1533.59622447694,4004,47,W 2,assigned,2
+Waltham,1533.3190132379082,4405,48,CM 1,assigned,4
+Plymouth North,1532.4775969495859,4315,49,S 2,assigned,5
+Natick,1531.0849917230344,4270,50,WC 1,assigned,5
+Brookline,1528.3835218740896,4059,51,CM 1,assigned,5
+Nauset,1526.0846364232425,4271,52,S 3,assigned,5
+Pentucket,1526.0686332917908,4309,53,N 3,assigned,5
+Pilgrim (R.I.),1525.253964749296,4656,54,,non-member,
+Bristol-Plymouth,1524.779006666668,4057,55,S 1,assigned,5
+Brooks,1523.4134371677055,4060,56,,non-member,
+Dedham,1522.587574961121,4108,57,C 3,assigned,4
+Keefe Tech,1519.9744666321085,4191,58,C 3,assigned,5
+Greens Farms,1519.719032655335,4158,59,,non-member,
+Latin Academy,1516.8973444086953,4202,60,C 2,assigned,3
+Tyngsborough/Dracut,1514.727071047875,4397,61,N 3,assigned,6
+Saugus/Peabody,1511.645713001581,4341,62,N 2,assigned,4
+Middleborough,1509.3736710701426,4247,63,S 3,assigned,6
+Concord-Carlisle,1504.970294453809,4097,64,C 2,assigned,4
+Arlington,1504.7091734421695,4013,65,CM 1,assigned,6
+Newton North,1501.65,4279,66,CM 1,assigned,7
+Northampton/Smith Voc.,1501.65,4291,67,W 2,assigned,3
+Nashua South (N.H.),1501.65,4579,68,,non-member,
+Salem (N.J.),1501.65,5101,69,,unknown,
+Putnam,1501.65,4362,70,W 2,assigned,4
+Tri-County,1501.65,4392,71,C 2,assigned,5
+Quabbin,1501.65,4325,72,C 3,assigned,6
+Southeastern,1501.65,4358,73,S 1,assigned,6
+Keene (N.H.),1501.65,4192,74,,non-member,
+Silver Lake,1501.65,4349,75,S 2,assigned,6
+Hanover,1501.65,4164,76,S 3,assigned,7
+Longmeadow,1501.65,4214,77,W 2,assigned,5
+Canton,1501.65,4071,78,C 2,assigned,6
+Attleboro,1501.65,4018,79,,unknown,
+North Attleborough,1501.65,4284,80,C 2,assigned,7
+West Springfield,1501.65,4417,81,W 2,assigned,6
+Greater Lawrence,1501.65,4154,82,N 1,assigned,7
+Martha’s Vineyard,1501.65,4235,83,S 3,assigned,8
+South Boston,1501.65,4352,84,,unknown,
+Needham,1501.65,4272,85,CM 1,assigned,8
+Lowell,1501.65,4216,86,N 1,assigned,8
+Northbridge,1501.65,4292,87,W 2,assigned,7
+South Hadley,1501.65,4353,88,C 3,assigned,7
+South Shore Voc-Tech,1501.65,4356,89,S 3,assigned,9
+Springfield International,1501.65,4480,90,W 3,assigned,1
+Frontier,1501.65,4146,91,W 3,assigned,2
+Wellesley,1501.65,4413,92,CM 1,assigned,9
+Belmont,1501.65,4034,93,CM 1,assigned,10
+Athol,1501.65,4017,94,C 3,assigned,8
+Lexington,1501.65,4209,95,CM 1,assigned,11
+Simsbury (Conn.),1501.65,4700,96,,non-member,
+Ludlow,1501.65,4218,97,C 3,assigned,9
+Foxborough Charter,1501.65,4588,98,,unknown,
+Mansfield,1501.65,4230,99,S 2,assigned,7
+Taconic,1501.65,4385,100,W 3,assigned,3
+Cumberland (R.I.),1501.65,4714,101,,non-member,
+Excel Academy,1501.65,4969,102,N 3,assigned,7
+Stoughton,1501.65,4381,103,S 2,assigned,8
+Westfield/Westfield Tech,1501.65,4419,104,W 2,assigned,8
+King Philip,1501.65,4197,105,C 2,assigned,8
+Mt. Greylock/McCann Tech,1501.65,4262,106,W 3,assigned,4
+Springfield Central,1501.65,4360,107,WC 1,assigned,6
+Hampshire,1501.65,4518,108,W 3,assigned,5
+Franklin County Tech,1501.65,4145,109,W 3,assigned,6
+Hampden Charter East,1501.65,4712,110,C 3,assigned,10
+Milford,1501.65,4249,111,C 2,assigned,9
+Framingham,1501.65,4143,112,WC 1,assigned,7
+Ravena-Coeymans-Selkirk,1501.65,5329,113,,unknown,
+Pathfinder,1501.65,4305,114,C 3,assigned,11
+Pioneer Valley Chinese Immersion,1501.65,4955,115,,unknown,
+Swampscott,1501.65,4383,116,,unknown,
+Holyoke,1501.65,4176,117,W 3,assigned,7
+Plymouth South,1501.65,4316,118,S 2,assigned,9
+Chicopee,1501.65,4088,119,W 2,assigned,9
+Falmouth/Mashpee,1501.65,4134,120,,unknown,
+Somerset Berkley,1501.65,4350,121,S 2,assigned,10
+Mt. Everett,1501.65,4533,122,W 3,assigned,8
+Monument Mtn.,1501.65,4260,123,W 3,assigned,9
+Toll Gate (R.I.),1501.65,4836,124,,non-member,
+Beverly,1500.690903670292,4038,125,N 2,assigned,5
+Tewksbury,1497.1204110636354,4389,126,N 3,assigned,8
+Lexington Christian,1494.5994861193137,4210,127,,non-member,
+Nashoba,1491.7977051339583,4267,128,N 2,assigned,6
+Leominster,1490.5298641628713,4208,129,WC 1,assigned,8
+Norwood,1486.645371905019,4297,130,C 2,assigned,10
+Wilmington,1483.3307988333052,4432,131,N 3,assigned,9
+Sandwich,1478.5039338060653,4340,132,S 3,assigned,10
+Malden/Everett,1477.043654515229,4227,133,CM 1,assigned,12
+Lincoln-Sudbury,1476.4801781304861,4211,134,WC 1,assigned,9
+Oliver Ames,1476.0995047695844,4302,135,S 2,assigned,11
+Braintree,1474.9164781259105,4051,136,S 1,assigned,7
+Franklin,1474.870462651049,4144,137,WC 1,assigned,10
+Middlesex,1474.4893313429898,4248,138,,non-member,
+Mount St. Charles (R.I.),1472.637140885825,4488,139,,non-member,
+Greater New Bedford,1470.8224030504143,4156,140,,unknown,
+Wheeler (R.I.),1470.8224030504143,4426,141,,non-member,
+Beaver Country Day,1470.7709940922236,4030,142,,non-member,
+Duggan Academy,1469.7037755230601,4843,143,W 3,assigned,10
+Quincy/North Quincy,1469.2237436829619,4326,144,S 1,assigned,8
+Andover,1469.0545369400174,4009,145,N 1,assigned,9
+Weymouth,1468.9929630860952,4425,146,S 1,assigned,9
+North Andover,1464.9699853967966,4283,147,N 1,assigned,10
+East Longmeadow,1463.981015801674,4127,148,C 3,assigned,12
+Minnechaug,1463.1365469123623,4254,149,W 2,assigned,10
+Upper Cape,1462.8653321186634,4457,150,S 3,assigned,11
+Reading,1462.509295366733,4328,151,N 2,assigned,7
+Hyde,1461.9112290923845,4186,152,,non-member,
+Foxborough,1458.9328821030608,4142,153,C 3,assigned,13
+Boston Latin,1458.2000684068248,4049,154,S 1,assigned,10
+Hopkins (Conn.),1457.0960424070172,4612,155,,non-member,
+Nashoba Valley Tech,1456.3858297421064,4268,156,N 3,assigned,10
+Lynn Tech,1455.9420667560353,4222,157,N 2,assigned,8
+Pembroke,1455.5798989621799,4308,158,S 3,assigned,12
+Bishop Fenwick,1455.172786907436,4043,159,,unknown,
+Algonquin,1454.8848050085733,4005,160,W 2,assigned,11
+Scituate (R.I.),1454.5865637146553,5257,161,,non-member,
+Marianapolis,1454.4032693232364,4567,162,,non-member,
+BB&N,1450.6421642282571,4028,163,,non-member,
+Whitman-Hanson,1450.5066480747253,4427,164,S 2,assigned,12
+Monty Tech/Fitchburg,1449.6721024057229,4259,165,WC 1,assigned,11
+Catholic Memorial,1448.8641233123276,4080,166,CM 1,assigned,13
+Bellingham,1448.7466397875874,4033,167,WC 1,assigned,12
+Walpole,1447.0395484392184,4404,168,C 2,assigned,11
+Haverhill,1445.7167250828857,4167,169,N 1,assigned,11
+Quincy Upper,1445.6396874315317,4515,170,C 3,assigned,14
+Marlborough,1445.250709627225,4233,171,N 3,assigned,11
+Atlantis Charter,1444.8427580936543,4818,172,S 3,assigned,13
+Portsmouth Abbey,1444.6693671558912,4320,173,,non-member,
+Worcester Tech,1443.9322194945332,4445,174,W 2,assigned,12
+Salem,1439.2876101996353,4336,175,N 2,assigned,9
+Weston,1438.3638200017688,4423,176,N 3,assigned,12
+Essex Tech / Masco,1435.7396302224804,4745,177,N 1,assigned,12
+Billerica,1435.6480704232079,4040,178,N 2,assigned,10
+Randolph,1430.0852605829732,4327,179,S 3,assigned,14
+Wakefield,1429.1455380533878,4402,180,N 2,assigned,11
+Marblehead/Swampscott,1424.6259265287983,4231,181,N 2,assigned,12
+Bedford / A-B,1423.6214116032634,4031,182,WC 1,assigned,13
+Whittier,1421.771145609349,4428,183,N 1,assigned,13
+Norton,1417.8642518272031,4295,184,C 3,assigned,15
+Bristol Aggie/D-R,1415.0361869384078,4463,185,S 3,assigned,15
+Durfee,1414.1342460605931,4122,186,S 1,assigned,11
+Salem (N.H.),1409.2005410187915,4337,187,,non-member,
+St. Sebastian’s,1403.7636524713173,4378,188,,non-member,
+Northeast/Bishop Fenwick,1403.0700481652414,4293,189,N 2,assigned,13
+Milton,1400.9478618969106,4252,190,C 2,assigned,12
+North Middlesex,1399.865771582177,4286,191,N 3,assigned,13
+Marshfield,1399.5689239479734,4234,192,S 2,assigned,13
+BC High,1390.4424311027042,4029,193,S 1,assigned,12
+Danvers,1385.439910304366,4103,194,N 3,assigned,14
+East Boston,1382.1231950485883,4125,195,,unknown,
+Cambridge,1375.4026336539987,4067,196,CM 1,assigned,14
+Bridgewater-Raynham,1327.8171808872348,4053,197,S 1,assigned,13
+Nobles,1301.1188291862638,4282,198,,non-member,

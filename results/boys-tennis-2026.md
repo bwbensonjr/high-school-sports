@@ -1,6 +1,6 @@
 # Boys Tennis - 2026 Season
 
-Generated: 2026-12-31 14:50
+Generated: 2027-01-01 15:16
 
 ## Upcoming Games
 
@@ -134,9 +134,9 @@ Generated: 2026-12-31 14:50
 | 116 | Pioneer Valley Christian | 1507.0 |
 | 117 | Chicopee | 1503.1 |
 | 118 | Fellowship Christian | 1500.0 |
-| 119 | Greater Lowell | 1500.0 |
-| 120 | Greater Lawrence | 1500.0 |
-| 121 | Pittsfield | 1500.0 |
+| 119 | Pittsfield | 1500.0 |
+| 120 | Greater Lowell | 1500.0 |
+| 121 | Greater Lawrence | 1500.0 |
 | 122 | Diman | 1488.7 |
 | 123 | Millbury | 1487.5 |
 | 124 | Austin Prep | 1476.8 |
@@ -292,7 +292,7 @@ Generated: 2026-12-31 14:50
 | 28 | Brookline | 1534.8 | 106 |
 | 29 | Wachusett | 1517.3 | 112 |
 | 30 | Beverly | 1508.8 | 113 |
-| 31 | Greater Lawrence | 1500.0 | 120 |
+| 31 | Greater Lawrence | 1500.0 | 121 |
 | 32 | Diman | 1488.7 | 122 |
 | 33 | Franklin | 1469.5 | 126 |
 | 34 | Plymouth North | 1426.1 | 146 |
@@ -410,7 +410,7 @@ Generated: 2026-12-31 14:50
 | 30 | Medway | 1518.4 | 110 |
 | 31 | Pioneer Valley Christian | 1507.0 | 116 |
 | 32 | Chicopee | 1503.1 | 117 |
-| 33 | Pittsfield | 1500.0 | 121 |
+| 33 | Pittsfield | 1500.0 | 119 |
 | 34 | Holliston | 1466.9 | 128 |
 | 35 | Lynnfield | 1458.4 | 131 |
 | 36 | Amherst-Pelham | 1447.3 | 138 |
@@ -509,7 +509,7 @@ Non-MIAA opponents and teams without a known division.
 | Cushing | 1530.7 | 108 | non-member |
 | Worcester Academy | 1507.8 | 115 | non-member |
 | Fellowship Christian | 1500.0 | 118 | non-member |
-| Greater Lowell | 1500.0 | 119 | unknown |
+| Greater Lowell | 1500.0 | 120 | unknown |
 | Austin Prep | 1476.8 | 124 | non-member |
 | Beaver Country Day | 1468.8 | 127 | non-member |
 | Governor’s Academy | 1455.4 | 133 | non-member |

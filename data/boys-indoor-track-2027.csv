@@ -1,0 +1,13 @@
+date,game_id,status,home_team,home_team_id,home_score,home_outcome,visitor_team,visitor_team_id,visitor_score,visitor_outcome,home_conference,visitor_conference,time,overtime,is_shootout_win,tourney_name,tourney_level,venue,neutral_site
+2026-12-22,168516,FINAL,Bishop Fenwick,4043,46,1,Arlington Catholic,4014,26,0,Catholic Central,Catholic Central,,,0,,,,
+2026-12-22,168527,FINAL,Canton,4071,77,1,Foxborough,4142,23,0,Hockomock,Hockomock,,,0,,,,
+2026-12-22,168543,FINAL,Cardinal Spellman,4075,48,0,St. Mary’s,4374,52,1,Tri-County,Catholic Central,,,0,,,,
+2026-12-22,168545,FINAL,Cristo Rey,4453,12,0,Archbishop Williams,4012,69,1,Catholic Central,Catholic Central,,,0,,,,
+2026-12-22,168569,FINAL,Chelmsford,4085,42,0,Central Catholic,4081,58,1,Merrimack Valley,Merrimack Valley,,,0,,,,
+2026-12-22,168571,FINAL,Lowell,4216,28,0,North Andover,4283,72,1,Merrimack Valley,Merrimack Valley,,,0,,,,
+2026-12-22,168573,FINAL,Billerica,4040,14,0,North Andover,4283,86,1,Merrimack Valley,Merrimack Valley,,,0,,,,
+2026-12-23,187875,FINAL,St. Mary’s,4374,52,1,Cardinal Spellman,4075,48,0,Catholic Central,Tri-County,,,0,,,,
+2026-12-29,191751,FINAL,Dedham,4108,53,1,Bellingham,4033,41,0,Tri-Valley,Tri-Valley,,,0,,,,
+2026-12-31,191851,FINAL,Reading,4328,68,1,Belmont,4034,32,0,Middlesex,Middlesex,,,0,,,,
+2026-12-31,191854,FINAL,Watertown,4409,18,0,Burlington,4065,82,1,Middlesex,Middlesex,,,0,,,,
+2026-12-31,191857,FINAL,Lexington,4209,59,1,Winchester,4434,40,0,Middlesex,Middlesex,,,0,,,,
