@@ -1,6 +1,6 @@
 # Boys Swimming - 2027 Season
 
-Generated: 2027-01-01 15:16
+Generated: 2027-01-02 13:59
 
 ## Upcoming Games
 
@@ -15,18 +15,18 @@ Generated: 2027-01-01 15:16
 | 2027-01-04 | 6:00 P.M. | Bishop Stang | Durfee | 84.5% | +11.8 |
 | 2027-01-04 | 7:00 P.M. | Nashoba | Wachusett | 50.7% | +0.2 |
 | 2027-01-04 | 7:00 P.M. | Gardner | Advanced Math and Science | 44.6% | -1.5 |
-| 2027-01-05 | 4:30 P.M. | Amherst-Pelham | Ludlow | 60.4% | +2.9 |
 | 2027-01-05 | 4:30 P.M. | Lincoln-Sudbury | Weston | 55.2% | +1.5 |
 | 2027-01-05 | 4:30 P.M. | Andover | Lexington | 67.0% | +4.9 |
+| 2027-01-05 | 4:30 P.M. | Burlington | Melrose | 61.8% | +3.4 |
 | 2027-01-05 | 5:15 P.M. | Hingham/Cohasset | Plymouth North/South | 65.5% | +4.5 |
 | 2027-01-05 | 7:45 P.M. | Newton South | Cambridge | 53.0% | +0.8 |
 | 2027-01-05 | 7:00 P.M. | Silver Lake/Whitman-Hanson | Marshfield/Hanover | 53.8% | +1.1 |
 | 2027-01-05 | 7:30 P.M. | Needham | Newton North | 68.8% | +5.5 |
-| 2027-01-05 | 4:30 P.M. | Acton-Boxborough | Westford | 33.0% | -4.9 |
+| 2027-01-05 | 4:30 P.M. | Amherst-Pelham | Ludlow | 60.4% | +2.9 |
 | 2027-01-05 | 6:00 P.M. | Wellesley | Natick | 64.4% | +4.1 |
-| 2027-01-05 | 4:00 P.M. | Quincy/North Quincy | Pembroke | 84.8% | +11.9 |
-| 2027-01-05 | 4:30 P.M. | Burlington | Melrose | 61.8% | +3.4 |
+| 2027-01-05 | 4:30 P.M. | Acton-Boxborough | Westford | 33.0% | -4.9 |
 | 2027-01-05 | 4:00 P.M. | Chicopee Comp | Easthampton/Hampshire | 76.1% | +8.0 |
+| 2027-01-05 | 4:00 P.M. | New Bedford | Barnstable | 79.3% | +9.3 |
 | 2027-01-05 | 4:00 P.M. | Concord-Carlisle | Waltham | 73.6% | +7.1 |
 | 2027-01-05 | 4:00 P.M. | Westborough | Bromfield | 60.3% | +2.9 |
 | 2027-01-05 | 4:00 P.M. | Brookline | Framingham | 64.0% | +4.0 |
@@ -35,73 +35,99 @@ Generated: 2027-01-01 15:16
 | 2027-01-05 | 4:00 P.M. | Agawam | Minnechaug | 64.5% | +4.1 |
 | 2027-01-05 | 4:00 P.M. | Longmeadow | Westfield/Westfield Tech | 64.9% | +4.3 |
 | 2027-01-05 | 4:00 P.M. | Belchertown | East Longmeadow | 64.9% | +4.3 |
-| 2027-01-05 | 4:00 P.M. | New Bedford | Barnstable | 79.3% | +9.3 |
+| 2027-01-05 | 4:00 P.M. | Quincy/North Quincy | Pembroke | 84.8% | +11.9 |
+| 2027-01-06 | 4:15 P.M. | Wayland | Boston Latin | 69.0% | +5.6 |
 | 2027-01-06 | 7:30 P.M. | Needham | Chelmsford | 39.6% | -2.9 |
 | 2027-01-06 | 6:00 P.M. | Medfield/Norwood | Dover-Sherborn | 42.8% | -2.0 |
 | 2027-01-06 | 5:00 P.M. | Acton-Boxborough | St. John’s Prep | 38.7% | -3.2 |
 | 2027-01-06 | 4:15 P.M. | Haverhill | Triton | 51.7% | +0.5 |
-| 2027-01-06 | 4:15 P.M. | Wayland | Boston Latin | 69.0% | +5.6 |
 | 2027-01-06 | 4:00 P.M. | Advanced Math and Science | Algonquin | 47.1% | -0.8 |
-| 2027-01-06 | 3:45 P.M. | Catholic Memorial | Malden Catholic | 67.6% | +5.1 |
-| 2027-01-06 | 4:00 P.M. | BC High | Xaverian | 37.6% | -3.5 |
 | 2027-01-06 | 3:45 P.M. | Dedham | Westwood | 50.0% | +0.0 |
+| 2027-01-06 | 4:00 P.M. | BC High | Xaverian | 37.6% | -3.5 |
+| 2027-01-06 | 3:45 P.M. | Catholic Memorial | Malden Catholic | 67.6% | +5.1 |
 | 2027-01-06 | 3:30 P.M. | Sandwich | Martha’s Vineyard | 43.1% | -1.9 |
 | 2027-01-06 | 3:00 P.M. | Nauset | Martha’s Vineyard | 29.2% | -6.1 |
 | 2027-01-06 | 3:00 P.M. | Sandwich | Nauset | 71.0% | +6.2 |
 | 2027-01-06 | 4:00 P.M. | Tantasqua | Grafton | 59.7% | +2.7 |
-| 2027-01-07 | 4:30 P.M. | Winchester | Belmont | 53.1% | +0.9 |
 | 2027-01-07 | 7:30 P.M. | North Reading/Wilmington | Ipswich | 65.5% | +4.5 |
 | 2027-01-07 | 6:30 P.M. | Melrose | Reading | 52.3% | +0.6 |
-| 2027-01-07 | 6:30 P.M. | St. John’s (Shrewsbury) | St. John’s Prep | 25.4% | -7.5 |
 | 2027-01-07 | 4:30 P.M. | Burlington | Lexington | 65.1% | +4.3 |
+| 2027-01-07 | 4:30 P.M. | Winchester | Belmont | 53.1% | +0.9 |
 | 2027-01-07 | 4:00 P.M. | Palmer | Monson | 46.5% | -1.0 |
+| 2027-01-07 | 6:30 P.M. | St. John’s (Shrewsbury) | St. John’s Prep | 25.4% | -7.5 |
 | 2027-01-07 | 4:00 P.M. | Agawam | West Springfield | 55.2% | +1.4 |
 | 2027-01-07 | 4:00 P.M. | Westborough | Gardner | 66.4% | +4.7 |
 | 2027-01-07 | 4:00 P.M. | New Bedford | Bishop Feehan | 63.2% | +3.8 |
 | 2027-01-07 | 4:00 P.M. | Durfee | Brockton | 29.9% | -5.9 |
 | 2027-01-07 | 3:30 P.M. | Worcester | Bromfield | 57.1% | +2.0 |
 | 2027-01-07 | 4:00 P.M. | Quincy/North Quincy | Norwell | 85.1% | +12.1 |
-| 2027-01-08 | 4:30 P.M. | Wayland | Concord-Carlisle | 51.4% | +0.4 |
 | 2027-01-08 | 4:30 P.M. | Minnechaug | Monson | 46.5% | -1.0 |
+| 2027-01-08 | 4:30 P.M. | Wayland | Concord-Carlisle | 51.4% | +0.4 |
 | 2027-01-08 | 4:30 P.M. | Sandwich | Plymouth North/South | 62.2% | +3.4 |
 | 2027-01-08 | 4:30 P.M. | Framingham | Needham | 37.8% | -3.5 |
 | 2027-01-08 | 4:30 P.M. | Acton-Boxborough | Cambridge | 56.0% | +1.7 |
 | 2027-01-08 | 6:30 P.M. | Medfield/Norwood | Dedham | 42.3% | -2.2 |
 | 2027-01-08 | 5:15 P.M. | Chicopee Comp | Westfield/Westfield Tech | 71.1% | +6.3 |
-| 2027-01-08 | 4:30 P.M. | Newton North | Wellesley | 50.1% | +0.0 |
 | 2027-01-08 | 6:30 P.M. | Triton | Lynnfield | 63.7% | +3.9 |
 | 2027-01-08 | 7:00 P.M. | North Attleborough | King Philip | 54.5% | +1.3 |
 | 2027-01-08 | 7:45 P.M. | Sharon | Attleboro | 82.1% | +10.6 |
+| 2027-01-08 | 4:30 P.M. | Newton North | Wellesley | 50.1% | +0.0 |
 | 2027-01-08 | 5:00 P.M. | Bridgewater-Raynham | Old Rochester | 40.0% | -2.8 |
-| 2027-01-08 | 4:00 P.M. | Palmer | Hampden Charter East | 64.0% | +4.0 |
 | 2027-01-08 | 4:30 P.M. | Waltham | Newton South | 52.3% | +0.6 |
-| 2027-01-08 | 3:30 P.M. | Chelmsford | Haverhill | 81.0% | +10.1 |
+| 2027-01-08 | 4:00 P.M. | Springfield Central | Amherst-Pelham | 58.2% | +2.3 |
+| 2027-01-08 | 4:00 P.M. | Brookline | Natick | 57.8% | +2.2 |
 | 2027-01-08 | 3:30 P.M. | Wachusett | Tantasqua | 27.7% | -6.7 |
 | 2027-01-08 | 3:30 P.M. | Taunton | Franklin | 58.1% | +2.3 |
-| 2027-01-08 | 4:00 P.M. | Brookline | Natick | 57.8% | +2.2 |
 | 2027-01-08 | 3:45 P.M. | Catholic Memorial | Xaverian | 60.1% | +2.8 |
-| 2027-01-08 | 4:00 P.M. | Springfield Central | Amherst-Pelham | 58.2% | +2.3 |
 | 2027-01-08 | 4:00 P.M. | Canton | Mansfield | 67.1% | +5.0 |
+| 2027-01-08 | 4:00 P.M. | Palmer | Hampden Charter East | 64.0% | +4.0 |
+| 2027-01-08 | 3:30 P.M. | Chelmsford | Haverhill | 81.0% | +10.1 |
 | 2027-01-08 | 4:00 P.M. | Shrewsbury | Nashoba | 91.7% | +16.7 |
 | 2027-01-08 | 4:00 P.M. | Chicopee | Northampton/Smith Voc. | 52.2% | +0.6 |
 | 2027-01-08 | 4:00 P.M. | Bedford | Boston Latin | 58.8% | +2.5 |
 | 2027-01-08 | 4:00 P.M. | Milford | Stoughton | 78.7% | +9.1 |
 | 2027-01-08 | 4:00 P.M. | Marshfield/Hanover | Scituate | 58.5% | +2.4 |
 | 2027-01-08 | 4:00 P.M. | Belchertown | Turners Falls | 64.8% | +4.2 |
-| 2027-01-09 | 6:00 P.M. | Grafton | Advanced Math and Science | 55.9% | +1.7 |
 | 2027-01-09 | 12:00 P.M. | Newton South | Boston Latin | 62.0% | +3.4 |
 | 2027-01-09 | 1:30 P.M. | Reading | Andover | 55.0% | +1.4 |
 | 2027-01-09 | 3:00 P.M. | Westford | Weston | 75.3% | +7.7 |
+| 2027-01-09 | 6:00 P.M. | Grafton | Advanced Math and Science | 55.9% | +1.7 |
 | 2027-01-10 | 12:00 P.M. | Bromfield | Shrewsbury | 34.9% | -4.3 |
 | 2027-01-11 | 6:00 P.M. | Stoughton | Foxborough | 28.8% | -6.3 |
+| 2027-01-11 | 7:30 P.M. | Ipswich | Bishop Fenwick | 48.4% | -0.5 |
 | 2027-01-11 | 7:00 P.M. | Advanced Math and Science | Worcester | 62.9% | +3.7 |
 | 2027-01-11 | 4:30 P.M. | Westfield/Westfield Tech | Minnechaug | 49.0% | -0.3 |
-| 2027-01-11 | 7:30 P.M. | Ipswich | Bishop Fenwick | 48.4% | -0.5 |
+| 2027-01-11 | 8:00 P.M. | Lexington | Reading | 48.8% | -0.3 |
 | 2027-01-11 | 4:00 P.M. | Xaverian | Westwood | 56.0% | +1.7 |
 | 2027-01-11 | 4:00 P.M. | Nashoba | Gardner | 34.2% | -4.6 |
 | 2027-01-11 | 4:00 P.M. | East Longmeadow | Agawam | 49.5% | -0.1 |
 | 2027-01-11 | 4:30 P.M. | Amherst-Pelham | Belchertown | 46.3% | -1.0 |
-| 2027-01-11 | 8:00 P.M. | Lexington | Reading | 48.8% | -0.3 |
+| 2027-01-12 | 6:00 P.M. | Bishop Stang | Old Rochester | 35.7% | -4.1 |
+| 2027-01-12 | 6:00 P.M. | Wellesley | Brookline | 63.8% | +3.9 |
+| 2027-01-12 | 4:30 P.M. | Belmont | Burlington | 65.6% | +4.5 |
+| 2027-01-12 | 4:30 P.M. | Nauset | Norwell | 58.1% | +2.3 |
+| 2027-01-12 | 4:30 P.M. | Sandwich | Norwell | 71.8% | +6.5 |
+| 2027-01-12 | 4:30 P.M. | Acton-Boxborough | Waltham | 64.7% | +4.2 |
+| 2027-01-12 | 4:30 P.M. | Lincoln-Sudbury | Bedford | 65.5% | +4.4 |
+| 2027-01-12 | 4:30 P.M. | Newton South | Weston | 49.8% | -0.1 |
+| 2027-01-12 | 4:15 P.M. | Wayland | Westford | 37.2% | -3.6 |
+| 2027-01-12 | 4:00 P.M. | Quincy/North Quincy | Silver Lake/Whitman-Hanson | 87.5% | +13.5 |
+| 2027-01-12 | 4:00 P.M. | Concord-Carlisle | Boston Latin | 73.7% | +7.2 |
+| 2027-01-12 | 4:00 P.M. | Newton North | Framingham | 63.9% | +4.0 |
+| 2027-01-12 | 4:00 P.M. | Bishop Feehan | Bridgewater-Raynham | 54.3% | +1.2 |
+| 2027-01-12 | 4:00 P.M. | New Bedford | Brockton | 70.6% | +6.1 |
+| 2027-01-12 | 4:00 P.M. | Seekonk | Apponequet/Old Colony | 61.0% | +3.1 |
+| 2027-01-12 | 4:00 P.M. | Turners Falls | Renaissance | 55.3% | +1.5 |
+| 2027-01-12 | 4:00 P.M. | Duxbury | Plymouth North/South | 61.3% | +3.2 |
+| 2027-01-12 | 4:00 P.M. | Longmeadow | West Springfield | 47.5% | -0.7 |
+| 2027-01-12 | 4:00 P.M. | Springfield Central | Palmer | 55.6% | +1.6 |
+| 2027-01-12 | 4:00 P.M. | Ludlow | Chicopee Comp | 44.0% | -1.7 |
+| 2027-01-12 | 4:00 P.M. | Monson | Hampden Charter East | 73.2% | +7.0 |
+| 2027-01-12 | 3:30 P.M. | Central Catholic | Haverhill | 31.3% | -5.5 |
+| 2027-01-12 | 3:30 P.M. | Andover | Chelmsford | 30.1% | -5.8 |
+| 2027-01-12 | 7:30 P.M. | Needham | Natick | 69.3% | +5.6 |
+| 2027-01-12 | 4:00 P.M. | Chicopee | Easthampton/Hampshire | 66.2% | +4.7 |
+| 2027-01-12 | 7:30 P.M. | Hopkinton | Holliston/Medway | 69.1% | +5.6 |
 
 ## Recent Games
 
@@ -170,25 +196,25 @@ Generated: 2027-01-01 15:16
 | 53 | Brookline | 1502.6 |
 | 54 | Bishop Feehan | 1502.6 |
 | 55 | Turners Falls | 1502.2 |
-| 56 | Newton North | 1501.7 |
-| 57 | North Reading/Wilmington | 1501.7 |
-| 58 | Worcester | 1501.7 |
-| 59 | Palmer | 1501.7 |
-| 60 | Longmeadow | 1501.7 |
-| 61 | Bishop Fenwick | 1501.7 |
-| 62 | Reading | 1501.7 |
-| 63 | Burlington | 1501.7 |
-| 64 | East Longmeadow | 1501.7 |
-| 65 | Dover-Sherborn | 1501.7 |
-| 66 | Whitman-Hanson | 1501.7 |
+| 56 | Bishop Fenwick | 1501.7 |
+| 57 | Reading | 1501.7 |
+| 58 | Whitman-Hanson | 1501.7 |
+| 59 | Cambridge | 1501.7 |
+| 60 | Newton North | 1501.7 |
+| 61 | Bromfield | 1501.7 |
+| 62 | Worcester | 1501.7 |
+| 63 | Dover-Sherborn | 1501.7 |
+| 64 | Palmer | 1501.7 |
+| 65 | Deerfield | 1501.7 |
+| 66 | Burlington | 1501.7 |
 | 67 | King Philip | 1501.7 |
-| 68 | Northampton/Smith Voc. | 1501.7 |
-| 69 | Cambridge | 1501.7 |
-| 70 | Minnechaug | 1501.7 |
-| 71 | Weston (Conn) | 1501.7 |
-| 72 | Lynnfield | 1501.7 |
-| 73 | Deerfield | 1501.7 |
-| 74 | Bromfield | 1501.7 |
+| 68 | Weston (Conn) | 1501.7 |
+| 69 | East Longmeadow | 1501.7 |
+| 70 | Longmeadow | 1501.7 |
+| 71 | Northampton/Smith Voc. | 1501.7 |
+| 72 | Minnechaug | 1501.7 |
+| 73 | North Reading/Wilmington | 1501.7 |
+| 74 | Lynnfield | 1501.7 |
 | 75 | Plymouth North/South | 1500.8 |
 | 76 | Natick | 1497.7 |
 | 77 | Acton-Boxborough | 1493.9 |
@@ -254,10 +280,10 @@ Generated: 2027-01-01 15:16
 | 6 | Grafton | 1534.9 | 39 |
 | 7 | Westborough | 1524.1 | 43 |
 | 8 | Renaissance | 1515.2 | 48 |
-| 9 | Worcester | 1501.7 | 58 |
-| 10 | Longmeadow | 1501.7 | 60 |
-| 11 | Northampton/Smith Voc. | 1501.7 | 68 |
-| 12 | Minnechaug | 1501.7 | 70 |
+| 9 | Worcester | 1501.7 | 62 |
+| 10 | Longmeadow | 1501.7 | 70 |
+| 11 | Northampton/Smith Voc. | 1501.7 | 71 |
+| 12 | Minnechaug | 1501.7 | 72 |
 | 13 | Amherst-Pelham | 1482.8 | 82 |
 | 14 | Gardner | 1455.9 | 96 |
 | 15 | Westfield/Westfield Tech | 1444.8 | 101 |
@@ -274,9 +300,9 @@ Generated: 2027-01-01 15:16
 | 3 | Tantasqua | 1553.4 | 26 |
 | 4 | Advanced Math and Science | 1543.4 | 34 |
 | 5 | Turners Falls | 1502.2 | 55 |
-| 6 | Palmer | 1501.7 | 59 |
-| 7 | East Longmeadow | 1501.7 | 64 |
-| 8 | Bromfield | 1501.7 | 74 |
+| 6 | Bromfield | 1501.7 | 61 |
+| 7 | Palmer | 1501.7 | 64 |
+| 8 | East Longmeadow | 1501.7 | 69 |
 | 9 | Chicopee | 1466.8 | 91 |
 | 10 | Ludlow | 1459.3 | 94 |
 | 11 | Hampden Charter East | 1451.6 | 98 |
@@ -295,8 +321,8 @@ Generated: 2027-01-01 15:16
 | 7 | Andover | 1516.5 | 47 |
 | 8 | Haverhill | 1511.0 | 49 |
 | 9 | Lincoln-Sudbury | 1510.3 | 50 |
-| 10 | Bishop Fenwick | 1501.7 | 61 |
-| 11 | Cambridge | 1501.7 | 69 |
+| 10 | Bishop Fenwick | 1501.7 | 56 |
+| 11 | Cambridge | 1501.7 | 59 |
 | 12 | Acton-Boxborough | 1493.9 | 77 |
 | 13 | Malden Catholic | 1490.6 | 79 |
 | 14 | Newton South | 1472.4 | 86 |
@@ -314,9 +340,9 @@ Generated: 2027-01-01 15:16
 | 2 | Marblehead | 1526.5 | 41 |
 | 3 | Wayland | 1526.5 | 42 |
 | 4 | Weston | 1523.7 | 44 |
-| 5 | Reading | 1501.7 | 62 |
-| 6 | Burlington | 1501.7 | 63 |
-| 7 | Lynnfield | 1501.7 | 72 |
+| 5 | Reading | 1501.7 | 57 |
+| 6 | Burlington | 1501.7 | 66 |
+| 7 | Lynnfield | 1501.7 | 74 |
 | 8 | Swampscott | 1476.8 | 84 |
 | 9 | Melrose | 1467.8 | 90 |
 | 10 | Bedford | 1449.3 | 99 |
@@ -342,7 +368,7 @@ Generated: 2027-01-01 15:16
 | 14 | Mansfield | 1507.9 | 51 |
 | 15 | Brookline | 1502.6 | 53 |
 | 16 | Bishop Feehan | 1502.6 | 54 |
-| 17 | Newton North | 1501.7 | 56 |
+| 17 | Newton North | 1501.7 | 60 |
 | 18 | King Philip | 1501.7 | 67 |
 | 19 | Plymouth North/South | 1500.8 | 75 |
 | 20 | Natick | 1497.7 | 76 |
@@ -374,7 +400,7 @@ Generated: 2027-01-01 15:16
 | 10 | Duxbury | 1530.9 | 40 |
 | 11 | Ashland | 1517.6 | 46 |
 | 12 | Dedham | 1505.7 | 52 |
-| 13 | Dover-Sherborn | 1501.7 | 65 |
+| 13 | Dover-Sherborn | 1501.7 | 63 |
 | 14 | Bishop Stang | 1491.1 | 78 |
 | 15 | O’Bryant | 1479.1 | 83 |
 | 16 | Latin Academy | 1460.6 | 93 |
@@ -395,9 +421,9 @@ Non-MIAA opponents and teams without a known division.
 | Team | Elo Rating | Overall Rank | Status |
 |------|------------|--------------|--------|
 | Quincy/North Quincy | 1677.6 | 2 | unknown |
-| North Reading/Wilmington | 1501.7 | 57 | unknown |
-| Whitman-Hanson | 1501.7 | 66 | unknown |
-| Weston (Conn) | 1501.7 | 71 | unknown |
-| Deerfield | 1501.7 | 73 | non-member |
+| Whitman-Hanson | 1501.7 | 58 | unknown |
+| Deerfield | 1501.7 | 65 | non-member |
+| Weston (Conn) | 1501.7 | 68 | unknown |
+| North Reading/Wilmington | 1501.7 | 73 | unknown |
 | Springfield Central | 1490.5 | 80 | unknown |
 | Hamilton-Wenham | 1470.8 | 87 | unknown |

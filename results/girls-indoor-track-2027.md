@@ -1,6 +1,6 @@
 # Girls Indoor Track - 2027 Season
 
-Generated: 2027-01-01 15:16
+Generated: 2027-01-02 13:59
 
 ## Upcoming Games
 
@@ -77,9 +77,9 @@ Generated: 2027-01-01 15:16
 | 55 | Reading | 1507.6 |
 | 56 | Holliston | 1505.6 |
 | 57 | Canton | 1504.0 |
-| 58 | North Reading | 1502.8 |
+| 58 | Winthrop | 1502.8 |
 | 59 | Essex Tech | 1502.8 |
-| 60 | Winthrop | 1502.8 |
+| 60 | North Reading | 1502.8 |
 | 61 | Winchester | 1501.8 |
 | 62 | Swampscott | 1501.4 |
 | 63 | New Mission | 1498.4 |
@@ -275,8 +275,8 @@ Generated: 2027-01-01 15:16
 | 9 | Wilmington | 1553.2 | 29 |
 | 10 | Manchester Essex | 1549.7 | 33 |
 | 11 | Triton | 1529.8 | 43 |
-| 12 | North Reading | 1502.8 | 58 |
-| 13 | Winthrop | 1502.8 | 60 |
+| 12 | Winthrop | 1502.8 | 58 |
+| 13 | North Reading | 1502.8 | 60 |
 | 14 | New Mission | 1498.4 | 63 |
 | 15 | Joseph Case | 1480.9 | 71 |
 | 16 | Fairhaven | 1478.9 | 73 |

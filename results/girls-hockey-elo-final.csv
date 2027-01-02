@@ -1,14 +1,14 @@
 team,elo,team_id,overall_rank,division,division_status,division_rank
-Archbishop Williams,2112.6594453766093,4012,1,1,assigned,1
-Methuen/Tewksbury,2007.1533007179983,4246,2,1,assigned,2
+Methuen/Tewksbury,2007.1533007179983,4246,1,1,assigned,1
+Archbishop Williams,2003.094599417415,4012,2,1,assigned,2
 Woburn,1979.1254337550895,4438,3,1,assigned,3
 St. Mary’s,1972.5838182315229,4374,4,1,assigned,4
-Duxbury,1913.4580802695793,4123,5,2,assigned,1
-Notre Dame (Hingham),1909.6916451494562,4449,6,1,assigned,5
-Westwood,1905.0556189467895,4424,7,2,assigned,2
-Bishop Stang,1900.6881977981877,4045,8,1,assigned,6
-Reading,1886.855633731869,4328,9,1,assigned,7
-Hingham,1835.868341854626,4171,10,1,assigned,8
+Hingham,1945.43318781382,4171,5,1,assigned,5
+Duxbury,1933.5798889135094,4123,6,2,assigned,1
+Notre Dame (Hingham),1929.62444538239,4449,7,1,assigned,6
+Westwood,1905.0556189467895,4424,8,2,assigned,2
+Bishop Stang,1900.6881977981877,4045,9,1,assigned,7
+Reading,1886.855633731869,4328,10,1,assigned,8
 NSA,1821.8027494387145,4343,11,2,assigned,3
 Billerica/Chelmsford,1774.6817479808194,4040,12,1,assigned,9
 Auburn,1774.6699837112358,4019,13,2,assigned,4
@@ -20,8 +20,8 @@ King Philip,1739.8961230727734,4197,18,2,assigned,6
 Pembroke,1735.0011130458097,4308,19,2,assigned,7
 Beverly/Danvers,1722.7805880293085,4038,20,1,assigned,12
 Algonquin,1715.326085916792,4005,21,1,assigned,13
-Milton,1715.0347240162564,4252,22,2,assigned,8
-Medfield,1708.2754027806586,4241,23,2,assigned,9
+Medfield,1708.2754027806586,4241,22,2,assigned,8
+Milton,1694.9129153723263,4252,23,2,assigned,9
 Loomis Chaffee (Conn.),1686.357679091709,4215,24,,non-member,
 Thayer,1683.1565834459211,4390,25,,non-member,
 Pope Francis,1683.036529000405,4796,26,1,assigned,14
@@ -29,22 +29,22 @@ Natick,1673.8606590071731,4270,27,1,assigned,15
 Waltham,1671.681924617316,4405,28,1,assigned,16
 Framingham,1660.25503021369,4143,29,1,assigned,17
 Westford,1654.2176418308752,4421,30,1,assigned,18
-Belmont,1646.2120523671538,4034,31,1,assigned,19
-ADK United,1641.9035151129478,5149,32,,non-member,
-Phillips Exeter,1632.1967289455533,4311,33,,non-member,
-HPNA,1630.0070522704036,4283,34,1,assigned,20
-Malden Catholic,1615.7242467200613,4228,35,1,assigned,21
-Bishop Feehan,1609.9858892736388,4042,36,1,assigned,22
-Sandwich,1607.201705038469,4340,37,2,assigned,10
-Lexington,1606.6561268439032,4209,38,1,assigned,23
-Falmouth,1606.6041792516905,4134,39,2,assigned,11
-Groton,1592.7429805149811,4544,40,,non-member,
-Shrewsbury,1586.8681709771147,4348,41,1,assigned,24
-Barnstable,1579.6823549036505,4024,42,2,assigned,12
-Rivers,1579.473129831709,4330,43,,non-member,
-Dennis-Yarmouth,1578.4172073400143,4111,44,2,assigned,13
-Hoosac School,1575.418757587789,4688,45,,non-member,
-Holderness,1575.3883990996273,4173,46,,non-member,
+Sandwich,1649.810498953569,4340,31,2,assigned,10
+Belmont,1646.2120523671538,4034,32,1,assigned,19
+ADK United,1641.9035151129478,5149,33,,non-member,
+Phillips Exeter,1632.1967289455533,4311,34,,non-member,
+HPNA,1630.0070522704036,4283,35,1,assigned,20
+Lexington,1606.6561268439032,4209,36,1,assigned,21
+Falmouth,1606.6041792516905,4134,37,2,assigned,11
+Groton,1592.7429805149811,4544,38,,non-member,
+Bishop Feehan,1590.0530890407051,4042,39,1,assigned,22
+Shrewsbury,1586.8681709771147,4348,40,1,assigned,23
+Barnstable,1579.6823549036505,4024,41,2,assigned,12
+Rivers,1579.473129831709,4330,42,,non-member,
+Dennis-Yarmouth,1578.4172073400143,4111,43,2,assigned,13
+Hoosac School,1575.418757587789,4688,44,,non-member,
+Holderness,1575.3883990996273,4173,45,,non-member,
+Malden Catholic,1573.1154528049613,4228,46,1,assigned,24
 Berwick,1569.798825887076,4037,47,,non-member,
 Tilton,1568.779751264467,4391,48,,non-member,
 Norwell,1566.1186821728095,4296,49,,unknown,
@@ -59,23 +59,23 @@ Whitman-Hanson/SL,1535.7219613873992,4427,57,2,assigned,15
 Mount St. Charles (R.I.),1529.897555115387,4488,58,,non-member,
 Worcester Academy,1525.9577859117217,4441,59,,non-member,
 Pomfret,1525.846210620999,4317,60,,non-member,
-Tabor,1515.5152535745997,4384,61,,non-member,
-Grafton,1513.7455984700227,4153,62,,unknown,
-Taft,1511.1964985812378,4386,63,,non-member,
-Gloucester,1510.7699749536184,4150,64,2,assigned,16
-Nauset,1509.0306991653679,4271,65,2,assigned,17
-Deerfield,1506.9818787175338,4110,66,,non-member,
-St. Mark’s,1505.8554738772668,4372,67,,non-member,
-Tewksbury,1502.7555,4389,68,,unknown,
-Vermont Academy,1502.7555,4399,69,,non-member,
+Dedham,1519.7444556167243,4108,61,2,assigned,16
+Tabor,1515.5152535745997,4384,62,,non-member,
+Grafton,1513.7455984700227,4153,63,,unknown,
+Taft,1511.1964985812378,4386,64,,non-member,
+Gloucester,1510.7699749536184,4150,65,2,assigned,17
+Nauset,1509.0306991653679,4271,66,2,assigned,18
+Deerfield,1506.9818787175338,4110,67,,non-member,
+St. Mark’s,1505.8554738772668,4372,68,,non-member,
+Tewksbury,1502.7555,4389,69,,unknown,
 Proctor,1502.7555,4321,70,,non-member,
 Bellows Free Academy (Vt.),1502.7555,4730,71,,unknown,
-Canton (Conn.),1502.7555,4941,72,,unknown,
-Northfield Mt. Hermon,1502.7555,4294,73,,non-member,
+Northfield Mt. Hermon,1502.7555,4294,72,,non-member,
+Canton (Conn.),1502.7555,4941,73,,unknown,
 Millbrook (N.Y.),1502.7555,4616,74,,non-member,
-Arlington,1492.7317477662657,4013,75,1,assigned,26
-Ursuline,1491.0175324200723,4448,76,1,assigned,27
-Walpole,1486.2898206638147,4404,77,2,assigned,18
+Vermont Academy,1502.7555,4399,75,,non-member,
+Arlington,1492.7317477662657,4013,76,1,assigned,26
+Ursuline,1491.0175324200723,4448,77,1,assigned,27
 Wakefield,1485.2416493691462,4402,78,2,assigned,19
 Glens Falls (N.Y.),1484.3641309240745,5247,79,,non-member,
 Oakmont,1484.1640867459685,4299,80,,unknown,
@@ -88,28 +88,28 @@ Greenwich CD (Conn.),1475.712976158649,5041,86,,non-member,
 Marshfield,1475.430933383969,4234,87,2,assigned,21
 Frederick Gunn (Conn.),1474.0969232838925,4161,88,,non-member,
 Berkshire,1472.3151705308235,4036,89,,non-member,
-Dedham,1471.6709542187875,4108,90,2,assigned,22
-Darien (Conn.),1470.9656993168808,4668,91,,non-member,
-Winthrop,1469.6938760827788,4437,92,1,assigned,28
-Central Catholic,1469.1527219354189,4081,93,1,assigned,29
-Plymouth North,1468.4344606943218,4315,94,,unknown,
-Chariho (R.I.),1465.9948597651994,4778,95,,unknown,
-Pingree,1465.825629182311,4312,96,,non-member,
-BB&N,1465.6025615266165,4028,97,,non-member,
-Governor’s Academy,1462.2237860285957,4152,98,,non-member,
-Portsmouth Abbey,1461.556175146914,4320,99,,non-member,
-Melrose,1460.583961298352,4244,100,2,assigned,23
-South County Storm (R.I.).,1459.6468511260514,5089,101,,non-member,
-St. George’s,1453.2400328162828,4367,102,,non-member,
-Boston Latin,1451.6640017025156,4049,103,1,assigned,30
-Newton Country Day,1450.481331626052,4278,104,,non-member,
-Acton-Boxboro,1449.005434230161,4003,105,1,assigned,31
-Longmeadow,1447.8494427819649,4214,106,1,assigned,32
-Cushing,1446.8656657994427,4101,107,,non-member,
-Lawrence Academy,1445.656706963285,4204,108,,non-member,
-Winchester,1444.521824582216,4434,109,1,assigned,33
-Brewster Academy,1443.5880722638067,4052,110,,non-member,
-Weymouth,1439.5453118938492,4425,111,1,assigned,34
+Darien (Conn.),1470.9656993168808,4668,90,,non-member,
+Winthrop,1469.6938760827788,4437,91,1,assigned,28
+Central Catholic,1469.1527219354189,4081,92,1,assigned,29
+Plymouth North,1468.4344606943218,4315,93,,unknown,
+Chariho (R.I.),1465.9948597651994,4778,94,,unknown,
+Pingree,1465.825629182311,4312,95,,non-member,
+BB&N,1465.6025615266165,4028,96,,non-member,
+Governor’s Academy,1462.2237860285957,4152,97,,non-member,
+Portsmouth Abbey,1461.556175146914,4320,98,,non-member,
+Melrose,1460.583961298352,4244,99,2,assigned,22
+South County Storm (R.I.).,1459.6468511260514,5089,100,,non-member,
+St. George’s,1453.2400328162828,4367,101,,non-member,
+Boston Latin,1451.6640017025156,4049,102,1,assigned,30
+Newton Country Day,1450.481331626052,4278,103,,non-member,
+Acton-Boxboro,1449.005434230161,4003,104,1,assigned,31
+Longmeadow,1447.8494427819649,4214,105,1,assigned,32
+Cushing,1446.8656657994427,4101,106,,non-member,
+Lawrence Academy,1445.656706963285,4204,107,,non-member,
+Winchester,1444.521824582216,4434,108,1,assigned,33
+Brewster Academy,1443.5880722638067,4052,109,,non-member,
+Weymouth,1439.5453118938492,4425,110,1,assigned,34
+Walpole,1438.216319265878,4404,111,2,assigned,23
 Andover,1436.0245050621143,4009,112,1,assigned,35
 East Catholic (Conn.),1430.7099791438236,4834,113,,non-member,
 Brooks,1427.6322114336326,4060,114,,non-member,
